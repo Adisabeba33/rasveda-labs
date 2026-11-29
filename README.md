@@ -27,7 +27,7 @@ The portfolio contains nine projects presented in three families on the home pag
 
 | Brand | Category |
 |-------|----------|
-| **Pulse Breaker** | Portrait arcade · Playable web prototype |
+| **[Pulse Breaker](https://pulse-breaker-six.vercel.app)** | Portrait arcade · Playable beta version |
 
 **Art & culture**
 

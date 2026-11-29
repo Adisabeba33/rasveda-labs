@@ -1,5 +1,18 @@
 # HANDOFF — Project state & notes for the next session
 
+## Portfolio card logos — 29 November 2026
+
+Added the existing SŌMA, PULSE and Sianelara assets to their homepage cards.
+Ingredient.help reuses the exact flask SVG from its case-study hero, extracted
+into `assets/ingredients-mark.svg`; no new logo was designed. All marks use the
+shared 80px-high logo treatment, with intrinsic aspect ratios retained for SŌMA
+and Sianelara. The ingredient mark has a light backing for contrast.
+
+Checked the homepage in cloud Chromium: all four logos load and render without
+cropping. Existing links and the Pulse Breaker playable beta remain intact.
+`git diff --check` passes. The raster originals are unchanged.
+
+
 ## Pulse Breaker addition — 29 November 2026
 
 Added the third portfolio family, **Games**, with Pulse Breaker as the ninth project.

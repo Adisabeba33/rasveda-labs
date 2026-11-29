@@ -12,8 +12,10 @@ Content was checked against `Adisabeba33/PulseBreaker` on `main`: README,
 `web/js/breaker-engine.js`. It describes the playable browser prototype, five
 stages/endless continuation, six bonuses, directional strikes, sounds, combo and
 local saves. Energy is shown as informational; Pulse Explosion, native packaging
-and offline cold launch are not presented as shipped. No unverified public game
-URL is linked.
+and offline cold launch are not presented as shipped. The owner subsequently
+supplied `https://pulse-breaker-six.vercel.app` as the public game address. The
+homepage card and case-study CTAs/status now link there with the label
+**Playable beta version**, and the card is tagged Beta.
 
 Assets copied unchanged from that repository:
 - `web/assets/brand/logo.jpg` → `assets/pulse-breaker-logo.jpg`; SHA-256

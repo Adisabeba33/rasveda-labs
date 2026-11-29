@@ -1,5 +1,40 @@
 # HANDOFF — Project state & notes for the next session
 
+## Pulse Breaker addition — 29 November 2026
+
+Added the third portfolio family, **Games**, with Pulse Breaker as the ninth project.
+`brands/pulse-breaker.html` and `styles/pulse-breaker.css` follow the existing
+case-study structure with the game's navy/cyan/violet palette and system font.
+The home card, footer, hero totals, metadata and README are synchronized.
+
+Content was checked against `Adisabeba33/PulseBreaker` on `main`: README,
+`docs/BRAND-AND-HUD.md`, `docs/DEPLOYMENT.md`, `web/css/breaker.css` and
+`web/js/breaker-engine.js`. It describes the playable browser prototype, five
+stages/endless continuation, six bonuses, directional strikes, sounds, combo and
+local saves. Energy is shown as informational; Pulse Explosion, native packaging
+and offline cold launch are not presented as shipped. No unverified public game
+URL is linked.
+
+Assets copied unchanged from that repository:
+- `web/assets/brand/logo.jpg` → `assets/pulse-breaker-logo.jpg`; SHA-256
+  `d08fad708b1f108b3a2f67f95bf85b86084b2b998201a9458cc52518f4f1521f`.
+- `docs/screenshots/combo-energy-390.png` → `assets/pulse-breaker-gameplay.png`.
+  This is an in-engine diagnostic capture with seeded combo/energy values,
+  not a claim about a naturally played score.
+
+Verified in cloud Chromium: desktop page and home card; responsive iframe
+viewports of 320 and 390px; main card/case-study navigation and section anchors.
+The pre-existing 300px grid minimum clipped cards on narrow screens; it now
+shrinks to available width. At the 320px iframe (305px content viewport including
+a browser scrollbar), the game card fits with 20px margins and document
+scrollWidth equals clientWidth. No physical-phone or WebKit verification claimed.
+All 129 local HTML asset/link references resolve; `git diff --check` and
+`node --check scripts/main.js` pass. Preview configuration and the responsive
+review harness are ignored local files, not production source.
+
+---
+
+
 > **Latest addition — PULSE (21 November 2026).** Added `brands/pulse.html`,
 > `styles/pulse.css` and the product's current mint P icon as
 > `assets/pulse-icon.png`. The home card and footer link to the case study;
@@ -76,7 +111,7 @@ styles/<brand>.css      # One stylesheet per brand (its own identity)
 |-------|------|------------------|----------------|
 | **Duke&Lume** | `brands/dukelume.html` · `styles/dukelume.css` | ✅ **New this session.** Repo `Duke-lume`: Next.js 15 · React 19 · Tailwind **v4** · framer-motion · next-view-transitions. **49 works across 8 collections** (counted from `src/content/`; the repo README still says "thirty works" — the data wins). Every route built; Vitest content tests + Playwright e2e at desktop and 320px. Contact via Resend, degrading honestly without a key. Commerce fields exist in the model but are unset, and the artwork page prints only what is set. **Live at `www.dukelume.com`** (confirmed by the founder — the sandbox proxy blocks outbound checks, so liveness cannot be curl-verified from a session) | "Live · dukelume.com" |
 
-**Portfolio count is 8** (seven technology ventures and one art house). Duke&Lume is filed separately on purpose — it is an art
+**Portfolio count is 9** (seven technology ventures, one game and one art house). Duke&Lume is filed separately on purpose — it is an art
 project, not a technology venture, and the two are judged by different measures.
 
 **Why ingredients.help was rewritten.** The old page described the product's *first*

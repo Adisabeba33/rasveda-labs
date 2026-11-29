@@ -9,7 +9,7 @@ intersection of sensory experience, science and everyday wellbeing.
 
 ## Portfolio
 
-The portfolio is presented in two families on the home page.
+The portfolio contains nine projects presented in three families on the home page.
 
 **Technology & consumer ventures**
 
@@ -22,6 +22,12 @@ The portfolio is presented in two families on the home page.
 | **Daybreak** | Voice & AI planner |
 | **Quantara** | Market intelligence |
 | **Sianelara** | Institute of Meaning |
+
+**Games**
+
+| Brand | Category |
+|-------|----------|
+| **Pulse Breaker** | Portrait arcade · Playable web prototype |
 
 **Art & culture**
 

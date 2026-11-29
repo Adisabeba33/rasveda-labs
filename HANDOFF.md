@@ -1,6 +1,16 @@
 # HANDOFF — Project state & notes for the next session
 
-## Portfolio card logos — 29 November 2026
+## Ingredient.help logo correction — 29 November 2026
+
+The owner supplied a screenshot identifying the correct shield-and-leaf logo
+inside an ivory rounded square. Copied the exact original from
+`Adisabeba33/Ingredients.help/public/brand/app-icon-512.png` to
+`assets/ingredients-icon.png`, without raster edits. Replaced the outdated flask
+on both the homepage card and the case-study hero, and removed its unused SVG.
+Removed extra card padding/backing so the original icon fills the same 80px slot
+as other project marks. Versioned the homepage CSS URL to refresh cached styles.
+
+## Portfolio card logos — 29 November 2026 (superseded for Ingredient.help)
 
 Added the existing SŌMA, PULSE and Sianelara assets to their homepage cards.
 Ingredient.help reuses the exact flask SVG from its case-study hero, extracted

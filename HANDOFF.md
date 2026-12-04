@@ -3,7 +3,7 @@
 4 December 2026 (America/New_York). Branch redesign/obsidian-luxury, draft PR35.
 Scoped motion/finish complete; whole-site acceptance and missing materials remain.
 Previous stable checkpoint:46cf81f7cd26f594f2b64983f57d7dcd6f80d5c2.
-Latest verified M06 source commit: recorded in the next checkpoint update.
+Latest verified M06 source commit: 888fe7b71e281d06506bce02c82a09f6229575c4.
 Production/main/domain unchanged; no Vercel/Lighthouse/physical-device claim.
 
 ## Implemented / files

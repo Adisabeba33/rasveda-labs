@@ -1,0 +1,20 @@
+[
+  {
+    "path": "docs/redesign/mobile-reference.jpeg",
+    "width": 1199,
+    "height": 1312,
+    "sha256": "f9aaaa81e642724f999a6ba28d45b392487c28045c552b62f6b72dfb3890fbca"
+  },
+  {
+    "path": "docs/redesign/desktop-reference.jpeg",
+    "width": 1024,
+    "height": 1536,
+    "sha256": "42288cdb0fa2d62e98dbaa979e9b0ce8b3f4c502aae169d9620362b5b432a0df"
+  },
+  {
+    "path": "docs/redesign/supplemental-r-reference.jpeg",
+    "width": 1086,
+    "height": 1448,
+    "sha256": "ee484551514967d32939f9bd227c02c189cf286b2e9ee4cf3b07ee08d20f3bbe"
+  }
+]

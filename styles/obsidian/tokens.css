@@ -1,0 +1,59 @@
+/* Rasveda Labs — Obsidian Luxury Edition. Isolated until M02 integration. */
+@font-face {
+  font-family: 'Obsidian Serif'; font-style: normal; font-weight: 500;
+  font-display: swap; src: url('../../public/fonts/obsidian/cormorant-garamond-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Obsidian Serif'; font-style: italic; font-weight: 500;
+  font-display: swap; src: url('../../public/fonts/obsidian/cormorant-garamond-500-italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Obsidian Sans'; font-style: normal; font-weight: 400;
+  font-display: swap; src: url('../../public/fonts/obsidian/inter-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Obsidian Sans'; font-style: normal; font-weight: 500;
+  font-display: swap; src: url('../../public/fonts/obsidian/inter-500.woff2') format('woff2');
+}
+:root {
+  color-scheme: dark;
+  --obs-black: #080a0c;
+  --obs-charcoal: #101214;
+  --obs-graphite: #191c20;
+  --obs-titanium: #92989f;
+  --obs-gold: #c8a675;
+  --obs-platinum: #c5c8cc;
+  --obs-ivory: #f0ebe2;
+  --obs-secondary: #a5a6a8;
+  --obs-border: #343638;
+  --obs-focus: #f0ebe2;
+  --obs-serif: 'Obsidian Serif', Georgia, 'Times New Roman', serif;
+  --obs-sans: 'Obsidian Sans', system-ui, sans-serif;
+  --obs-body: 1rem;
+  --obs-caption: .75rem;
+  --obs-eyebrow: .8125rem;
+  --obs-tracking: .18em;
+  --obs-display: clamp(2.875rem, 5.1vw, 6rem);
+  --obs-heading: clamp(2.375rem, 4.5vw, 5rem);
+  --obs-leading-display: .99;
+  --obs-leading-body: 1.6;
+  --obs-page-gutter: clamp(1.5rem, 5.5vw, 6.5rem);
+  --obs-content-max: 112rem;
+  --obs-space-1: .25rem;
+  --obs-space-2: .5rem;
+  --obs-space-3: .75rem;
+  --obs-space-4: 1rem;
+  --obs-space-6: 1.5rem;
+  --obs-space-8: 2rem;
+  --obs-space-12: 3rem;
+  --obs-space-16: 4rem;
+  --obs-space-24: 6rem;
+  --obs-card-radius-desktop: 0;
+  --obs-card-radius-mobile: .625rem;
+  --obs-hit-target: 2.75rem;
+  --obs-duration: 220ms;
+  --obs-ease: cubic-bezier(.22, 1, .36, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --obs-duration: 0ms; }
+}

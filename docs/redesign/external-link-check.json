@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-03 America/New_York",
+  "results": [
+    {
+      "url": "https://adisabeba33.github.io/Daybreak/",
+      "status": 200,
+      "final_url": "https://adisabeba33.github.io/Daybreak/",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://ingredient.help",
+      "status": 200,
+      "final_url": "https://ingredient.help",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://lezzgo2.com",
+      "error": "HTTP Error 503: Service Unavailable",
+      "note": "Not verified reachable from this environment; do not infer product status"
+    },
+    {
+      "url": "https://name-laboratory.vercel.app",
+      "status": 200,
+      "final_url": "https://name-laboratory.vercel.app",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://pulse-breaker-six.vercel.app",
+      "status": 200,
+      "final_url": "https://pulse-breaker-six.vercel.app",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://rasveda.dev/",
+      "status": 200,
+      "final_url": "https://rasveda.dev/",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://rasveda.dev/brands/pulse-breaker.html",
+      "status": 200,
+      "final_url": "https://rasveda.dev/brands/pulse-breaker.html",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://rasveda.dev/brands/pulse.html",
+      "status": 200,
+      "final_url": "https://rasveda.dev/brands/pulse.html",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://talkie-pulse-app.fly.dev/",
+      "status": 200,
+      "final_url": "https://talkie-pulse-app.fly.dev/",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://www.dukelume.com",
+      "status": 200,
+      "final_url": "https://dukelume.com/",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://www.somasensory.com",
+      "status": 200,
+      "final_url": "https://www.somasensory.com",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://rasveda.dev/",
+      "status": 200,
+      "final_url": "https://rasveda.dev/",
+      "note": "HTTP response only; not a feature verification"
+    },
+    {
+      "url": "https://pulse-azimuth.vercel.app",
+      "status": 200,
+      "final_url": "https://pulse-azimuth.vercel.app",
+      "note": "HTTP response only; not a feature verification"
+    }
+  ]
+}

@@ -1,3 +1,81 @@
+# CURRENT — Obsidian Luxury Edition / Milestone01
+
+Updated3 December2026 (America/New_York). This section supersedes conflicting
+historical design/deployment advice below; all old notes remain intact.
+
+Repository Adisabeba33/rasveda-labs; branch redesign/obsidian-luxury.
+Stable pre-redesign commit4ce958504fc22848e94624a4c9419fb5f9ad2997.
+Remote recovery branch backup/pre-obsidian-2026-12-03 points exactly there.
+Foundation checkpoint is this branch HEAD; run git log -1 to get its exact SHA.
+No main merge, production deployment or domain change is authorized yet.
+
+## Scope and completed work
+
+M01 source/material preparation implemented. See PROGRESS.md and docs/redesign/.
+All three supplied files preserved as JPEGs: primary orbital desktop, primary
+six-screen mobile and supplemental large-R poster. Do not substitute the poster
+for the orbital hero. Nine legacy projects and case studies remain byte-identical.
+Original glyph/favicon and all production source/config retained.
+
+New files: styles/obsidian tokens/specimen CSS; redesign/foundation.html (noindex,
+real HTML review surface);4 local WOFF2 font files/licenses;4 independent generated
+decorative candidate families/12 WebPs in public/images/obsidian; reference,
+asset/baseline manifests and audit/design/implementation/review documentation;
+scripts/verify-obsidian-foundation.py. Only this HANDOFF was intentionally changed
+among original files. Full historical section starts below.
+
+## Checks and remaining gates
+
+Static validation:45 original files unchanged;11 HTML pages;163 local references;
+zero errors. node --check scripts/main.js and git diff --check pass. Live Chromium
+iframe-width checks360/375/393/414/430/768/1024/1280/1440/1920 show no overflow,
+loaded font set and no broken eager art. Real Explore button reached old portfolio.
+Screenshot docs/redesign/screenshots/foundation-browser.jpg is actual1348×926.
+Required exact1440/1920/393/430 screenshots remain OPEN: full-page/clip calls time
+out; local Chromium executable missing; official Playwright renderer download403.
+Do not rename/resize the native capture to imply those viewports. Browser metrics
+are not substitute screenshots. Restore capture capability before claiming M01 QA.
+
+## Known differences and material dependencies
+
+Fonts are candidates, not an identified exact typeface. First desktop specimen
+wrapped too much; removed13ch limit and reviewed corrected two-line title.
+Hero art still has visible rectangular edge in specimen; final blending is M02.
+Generated ring/engraving, sphere texture, mountain peak and cube-glyph proportions
+are not exact matches. Product/category art remains to be made in M03/M04, real
+product screenshots in M05; see ASSET-PLAN.md. No placeholder final images.
+
+New product copy must reflect current source: Azimuth0.6.3-dev is an Android
+instrument, no route recording/return guidance; Arithmos is foundation development,
+no completed financial modules. Daybreak/Quantara old feature copy needs source
+inspection. Intended portfolio total11 only once both requested new entries exist;
+current website remains9. LezzGo2.com returned503; other probed links200.
+
+## Preview/deployment
+
+Managed preview serves an ignored dist copy of root; source changes need copying
+to dist before refresh. Local ignored .openai/hosting.json points to dist. These
+helpers are not a production build-system migration. Current hosting is GitHub
+Pages on push to main; CNAME rasveda.dev. Vercel rasveda search returned no project
+in connected personal/team scope. Do not migrate production. M07 requires isolated
+Vercel Preview and actual Lighthouse measurement; no scores claimed now.
+
+Direct GitHub shell push lacks credentials; use connected GitHub blob/tree/commit/
+ref tools for authorized branch writes, then fetch and fast-forward local branch.
+Never write a token into source/config. Do not force-push over concurrent work.
+
+## Next concrete task
+
+1. Restore exact-size capture and complete M01's four outstanding screenshots.
+2. Continue M02: integrate only header/desktop orbital hero on redesign branch,
+   tune typography/position/edge blending against desktop reference, preserve all
+   old anchors/content; capture1440 and1920 and update visual review.
+3. Keep next milestones sequential. No production deployment before final approval.
+
+---
+
+# HISTORICAL HANDOFF — preserved below
+
 # HANDOFF — Project state & notes for the next session
 
 ## Ingredient.help logo correction — 29 November 2026

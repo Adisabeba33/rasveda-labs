@@ -1,0 +1,110 @@
+[
+  {
+    "path": "public/images/obsidian/hero/orbital-768.webp",
+    "width": 768,
+    "height": 512,
+    "bytes": 40990,
+    "sha256": "9ff04eaa290d97162c0dec30ec527a1dc4f14d05a7e357ee47459b790378243b",
+    "source": "exec-4cf6387b-d6c0-4b56-ae2d-9fe0be5634a8.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/hero/orbital-1200.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 83848,
+    "sha256": "6eca3099bce02b201afd997341ae3ab4892f513b5fd23e8dba507b1851618143",
+    "source": "exec-4cf6387b-d6c0-4b56-ae2d-9fe0be5634a8.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/hero/orbital-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 125438,
+    "sha256": "72fd6caf6ef905006a1384d91ee1466af749893cc4ee40886ece7cf18900aedc",
+    "source": "exec-4cf6387b-d6c0-4b56-ae2d-9fe0be5634a8.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/hero/sphere-430.webp",
+    "width": 430,
+    "height": 645,
+    "bytes": 15992,
+    "sha256": "266f123d11880881f3c7f5513144d2b3dd11d4d12f711616bb4ec19bbf53c3e9",
+    "source": "exec-0f78dbb6-676a-4c10-8a2a-3b709d5ef873.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/hero/sphere-786.webp",
+    "width": 786,
+    "height": 1179,
+    "bytes": 56154,
+    "sha256": "f0a75c2ce2faf0bb05a3e36874280719a5f6a9bf982d1b420e65fb5d85fefc2b",
+    "source": "exec-0f78dbb6-676a-4c10-8a2a-3b709d5ef873.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/hero/sphere-1024.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 96268,
+    "sha256": "738b55a28698d9a564d8258c02550da518ca2c5695bdb168a0b7a690f18ea7b9",
+    "source": "exec-0f78dbb6-676a-4c10-8a2a-3b709d5ef873.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/sculptures/rasveda-glass-cube-640.webp",
+    "width": 640,
+    "height": 427,
+    "bytes": 23762,
+    "sha256": "62f5fdf165279fc6d1ba40cc393a9df031df7d51bf0aa31ac8bb8349c9bd3ba2",
+    "source": "exec-7ec41a52-c496-4ec1-a9e6-7b528f28d77c.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/sculptures/rasveda-glass-cube-1024.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 51786,
+    "sha256": "e4cf032e1c37571c7a25a1eb7a29eba21f9531d2642e244b576ba73d91ac115a",
+    "source": "exec-7ec41a52-c496-4ec1-a9e6-7b528f28d77c.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/sculptures/rasveda-glass-cube-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 101210,
+    "sha256": "c8a5156696787d5f3b7222ac3959647dffca31dbe4b905b9f06f82e6e9ef2801",
+    "source": "exec-7ec41a52-c496-4ec1-a9e6-7b528f28d77c.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/landscapes/mountain-dawn-640.webp",
+    "width": 640,
+    "height": 427,
+    "bytes": 49790,
+    "sha256": "f7b4b04944bcfd685f10b33d8e70a9315ecf2dd416e855223dfb914327e35f6c",
+    "source": "exec-ce3c9f69-f331-44ca-a4c5-06a1b8d804df.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/landscapes/mountain-dawn-1024.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 110344,
+    "sha256": "5b70d0d2e47a837d8441d8f1e7fecb9a02e846041eeb362faffa4e2ebe3ac94b",
+    "source": "exec-ce3c9f69-f331-44ca-a4c5-06a1b8d804df.png",
+    "status": "generated candidate; visual acceptance pending"
+  },
+  {
+    "path": "public/images/obsidian/landscapes/mountain-dawn-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 206706,
+    "sha256": "94e3732bfceb1403cd797c2a9b4d8004e2faadb182cca2e2fbc6944d3d3f9473",
+    "source": "exec-ce3c9f69-f331-44ca-a4c5-06a1b8d804df.png",
+    "status": "generated candidate; visual acceptance pending"
+  }
+]

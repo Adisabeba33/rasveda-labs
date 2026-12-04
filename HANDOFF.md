@@ -5,7 +5,7 @@ Common product-page implementation complete for all eleven routes; specific
 missing gallery material and final visual differences remain explicitly documented.
 Production/main/domain unchanged. Previous stable checkpoint:
 d9a10b62ecaa719f783005045946502183a6b4de.
-Latest verified M05 source commit: recorded in the next checkpoint update.
+Latest verified M05 source commit: ada4d2d69ab91c5d4518e46c91e514821ca968b3.
 
 ## Implemented / changed files
 

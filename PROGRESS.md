@@ -6,7 +6,8 @@ State: foundation implemented; exact-size screenshot QA gate pending.
 Branch: redesign/obsidian-luxury. Baseline stable commit:
 4ce958504fc22848e94624a4c9419fb5f9ad2997.
 Remote recovery branch: backup/pre-obsidian-2026-12-03.
-Latest foundation checkpoint: current branch HEAD (verify with git log).
+Latest verified foundation source commit: 57b3dcda7db18bb18469473420fa0d2861598f32.
+Subsequent checkpoint commits may record documentation only.
 
 ### Implemented
 

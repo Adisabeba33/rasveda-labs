@@ -6,7 +6,8 @@ historical design/deployment advice below; all old notes remain intact.
 Repository Adisabeba33/rasveda-labs; branch redesign/obsidian-luxury.
 Stable pre-redesign commit4ce958504fc22848e94624a4c9419fb5f9ad2997.
 Remote recovery branch backup/pre-obsidian-2026-12-03 points exactly there.
-Foundation checkpoint is this branch HEAD; run git log -1 to get its exact SHA.
+Latest verified foundation source commit: 57b3dcda7db18bb18469473420fa0d2861598f32.
+Subsequent checkpoint commits may record documentation only.
 No main merge, production deployment or domain change is authorized yet.
 
 ## Scope and completed work

@@ -4,7 +4,7 @@ Updated4 December2026 (America/New_York). Read this section, PROGRESS.md and
 MILESTONE-03.md. Owner approved M02 Hero screenshot; keep it unchanged. One
 primary milestone per session. Branch redesign/obsidian-luxury, draft PR35.
 Previous stable checkpoint98b4c11aa22a7af589c4b4642fdde3577705734b.
-Latest verified M03 source commit: recorded in the next checkpoint update.
+Latest verified M03 source commit: 9802bcf2392c27cf0f9b47673a8b0175d39bb6f8.
 Recovery backup/pre-obsidian-2026-12-03 still points to original4ce9585.
 No production deployment/main merge/domain change before final owner approval.
 

@@ -4,7 +4,7 @@
 Owner approved M02 Hero screenshot. M03 desktop portfolio and scoped QA complete;
 M04 full mobile and M05 common product-page work remain. Production unchanged.
 Previous stable checkpoint:98b4c11aa22a7af589c4b4642fdde3577705734b.
-Latest verified M03 source commit: recorded in the next checkpoint update.
+Latest verified M03 source commit: 9802bcf2392c27cf0f9b47673a8b0175d39bb6f8.
 
 ## Implemented / files
 

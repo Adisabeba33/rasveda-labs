@@ -14,14 +14,20 @@ publication is necessary to establish the design foundation.
 | 06 Motion & Polish | Subtle reveals/hover, image blending/material refinement, reduced motion | Repeated side-by-side visual review; no layout-changing motion |
 | 07 QA & Deployment | Whole responsive matrix, links/accessibility/performance, isolated Vercel Preview | Preview URL plus measured Lighthouse, remaining differences listed; owner review |
 
-## Next concrete task
+## Current state and next concrete task
 
-M02: read HANDOFF and the foundation review, tune the serif candidate against the
-desktop reference, then implement only the header/hero in index.html using
-`orbital-*` assets and namespaced tokens. Fix the candidate's visible rectangular
-edge by compositing/blending against the final page background. Preserve existing
-section IDs and portfolio content while its redesign is pending. Capture1440 and
-1920 again. Do not switch desktop to the supplemental R poster.
+M01 screenshot blocker resolved on4 December2026; four exact-size captures saved.
+M02 header/hero implemented, screenshots and browser QA pass; owner acceptance of
+fine visual differences remains pending. See MILESTONE-02.md and VISUAL-REVIEW.md.
+
+M03: build the desktop asymmetric portfolio using the approved reference. Create
+separate product artwork, start with Azimuth full width and the paired Breaker /
+Arithmos and SŌMA / PULSE rows, then retain the remaining six existing projects.
+Verify current product source before rewriting copy; preserve case-study URLs,
+all original section anchors, and originals in assets/. Add Azimuth/Arithmos
+entries only with factual development labels and real destinations. Update total
+to11 only when both entries exist. Capture1440/1920 and mobile regressions again.
+No production release. Full mobile/product-page work remains M04/M05.
 
 ## Content and image dependencies
 

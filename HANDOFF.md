@@ -1,3 +1,94 @@
+# CURRENT — Obsidian Luxury Edition / Milestone02
+
+Updated4 December2026 (America/New_York). Read this section, PROGRESS.md and
+MILESTONE-02.md before continuing. It supersedes historical capture blockers and
+M02-next-task advice below. One primary milestone per session remains the rule.
+
+Repository Adisabeba33/rasveda-labs. Branch redesign/obsidian-luxury; draft PR35.
+Recovery: backup/pre-obsidian-2026-12-03 →4ce958504fc22848e94624a4c9419fb5f9ad2997.
+Previous stable checkpoint f808f8994a15c5f7737d3e7b86fcc1c9e089cbbf.
+Latest verified M02 source commit: recorded in the next checkpoint update.
+No production deployment/main merge/domain change before owner approval.
+
+## Current implementation
+
+index.html uses the real Obsidian header/desktop hero and mobile-safe fallback.
+Original logo, divider, nav, two-line title, true gold italic, description/rule/CTA,
+responsive photographed orbital sculpture with masked edges. Separate mobile
+sphere/four-line title,9 factual projects/3 existing domains/1 lab/infinite ideas.
+No fake reel. Entire original post-hero HTML unchanged, including every project,
+URL, case-study link, anchor and footer. Later section layouts are not redesigned.
+
+Styles live in styles/obsidian/home.css, scoped through body.obsidian-home. The
+root main.css and all9 case-study sources/styles are unchanged. Home maps old
+palette variables to obsidian/gold and removes old orange CTA effects. Local
+Baskervville400 roman/italic and Libre Caslon Text400 italic improve reference
+proportions; Inter remains the sans. Original Cormorant specimen stays intact.
+Font license/provenance notes are in public/fonts/obsidian/README.md.
+
+main.js now handles menu focus cycling/Escape/selection/resize and enhances the
+body. Visibility must switch immediately; animating visibility caused a focus
+failure after Skip to content. Only opacity transitions now. No-JS mobile menu
+and content stay visible. The real h1 includes whitespace across its two lines.
+
+## Verification and screenshots
+
+M01's exact-size capture blocker is RESOLVED. The shell system Chromium/CDN path
+still does not work, but a separate npm QA runtime supplies Chromium safely.
+Actual foundation1440/1920/393/430 captures are in screenshots/m01/. M02 also has
+all4 required captures plus normalized1024 hero and1440/1920 hero-only clips.
+No screenshot is resized/forged; dimensions verified directly. Evidence lives in
+docs/redesign/screenshots/m02/checks.json and VISUAL-REVIEW.md.
+
+Playwright1.65.2 + @sparticuz/chromium158.0.0 (actual Chromium158.0.8127.0) installed
+outside the repository, under the task's qa-runtime directory. No site package.json
+or runtime dependency/build system was added. Reproduce with OBSIDIAN_QA_RUNTIME
+pointing to the external install and node scripts/qa-obsidian.mjs. Use --foundation
+for the older specimen. See MILESTONE-02.md for complete commands/version pins.
+Screenshots render file:// static source at actual viewports/DPR1. Independent
+managed HTTP preview was also opened and its art/font/nav checked successfully.
+
+11 viewport/height pairs pass:360/375/393/414/430,768 portrait,1024 landscape and
+1024/1280/1440/1920 desktop. No overflow, failed local assets, fonts in error,
+eager broken images or page errors. Skip/menu focus/Tab/Shift+Tab/Escape, real
+navigation, reduced motion and no-JS fallback pass. Unused font faces may stay
+unloaded; required faces must be loaded. Validator permits only explicit original
+index/main.js/HANDOFF edits and checks all other43 inherited files byte-for-byte,
+complete original post-hero HTML, all old anchor IDs and non-font references.
+176 local references across11 HTML pages pass; Node/whitespace checks pass.
+
+## Remaining differences and next concrete task
+
+Ring/base geometry/engraving, sphere veins, exact font letterforms and light/gold
+intensity still differ from the reference. No claim of final pixel-perfect or
+Lighthouse acceptance. M03 must now reconstruct Desktop Portfolio with dedicated
+individual art: Azimuth wide, Breaker/Arithmos, SŌMA/PULSE, then all remaining
+legacy projects. Preserve nine existing entries and add the two requested ones
+with source-verified stages/URLs. Only update count to11 once entries exist.
+
+Current source facts in CONTENT-AUDIT remain binding: Azimuth has no route
+recording/return guidance; Arithmos financial modules unimplemented at last read;
+Daybreak/Quantara feature claims need current source verification. Do not invent
+hardware manufacturing, store links, demos, screenshots, reel or social profiles.
+Full mobile six-screen experience is M04, product shells M05, motion M06, Vercel
+Preview and measured QA M07. Do not publish production as part of those previews.
+
+## Source sync / preview
+
+Direct shell GitHub push lacks credentials. Use connected GitHub blob/tree/commit/
+ref tools, compare the created tree with git write-tree, then fetch and update the
+local branch only when its prior head matches. Never force-push over concurrent
+changes. Update draft PR35 to describe final cumulative scope, not only M01.
+
+Managed preview uses an ignored dist copy/.openai config; sync changed source to
+dist before refresh. No secondary HTTP server is required for screenshot capture.
+Only the original Pages workflow on main deploys the public site. Keep CNAME and
+workflow unchanged. The backup remains available even after this redesign branch.
+
+---
+
+# Historical handoffs (retained)
+
 # CURRENT — Obsidian Luxury Edition / Milestone01
 
 Updated3 December2026 (America/New_York). This section supersedes conflicting

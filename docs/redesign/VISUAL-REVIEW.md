@@ -1,3 +1,61 @@
+# Current visual review — Milestone02
+
+4 December2026. Header/hero implemented and reviewed against both primary
+references. Detailed evidence and remaining differences: MILESTONE-02.md.
+Final whole-site design acceptance remains pending.
+
+## Capture blocker resolved
+
+The M01 exact-size screenshot gate is now closed: actual1440×960,1920×1080,
+393×852 and430×932 images live in screenshots/m01/. Checks confirm no horizontal
+overflow and loaded required fonts. A separate Chromium/Playwright runtime
+renders the actual static source; the site has no new runtime dependencies.
+Historical M01 limitations below describe the earlier session, not current state.
+
+M02 also has all four required images under screenshots/m02/ plus actual
+hero-only captures at1024/1440/1920. No screenshot is resized to fake a viewport.
+Source transport is file://; the separately checked managed HTTP preview loads
+the same HTML/art/fonts and Explore reaches /#brands. No Vercel/Lighthouse claim.
+
+## Direct reference comparison and corrections
+
+| Element | M02 result | Remaining difference |
+| --- | --- | --- |
+| Header | Original glyph and divider; serif wordmark; real horizontal links and terminal hairline | Official glyph includes a droplet absent from generic R in mockup; original identity intentionally preserved |
+| Desktop title | Two lines; refined wider roman face and broad true italic accent | Raster original font not conclusively identified; small letterform/weight differences |
+| Type correction | Replaced narrow Cormorant home display with Baskervville; compared Caslon/Playfair; Libre Caslon italic improves accent width | Final optical tuning can continue with the full composition |
+| Hero positioning | At1024px: left inset56.3px, CTA x56.3px/width245.8px; at1440px left inset79.2px | CTA respects44px minimum height; some source distances are approximate |
+| Photographic sculpture | Source-derived ring/sphere photograph, correct right-side mass; masked edges blend into black | Engraving, veining, ring/base geometry and intensity differ from exact reference |
+| Mobile | Separate sphere; four-line live title; compact logo/menu; factual9/3/1/infinity statistics | Full six-screen implementation and subnav remain M04, not claimed complete |
+| Interactivity | Menu focus/Tab/Escape and working anchors pass | No physical iPhone/Samsung or WebKit result claimed |
+| Existing portfolio | All original post-hero HTML and nine case studies preserved | Its asymmetric visual reconstruction is the next milestone |
+
+## QA results
+
+11 viewport/height pairs pass browser checks:1024×900,1280×900,1440×960,
+1920×1080,768×1024,1024×768,360×800,375×812,393×852,414×896,430×932.
+No layout overflow, failed local asset requests, eager broken images, font errors
+or JavaScript page errors. Keyboard skip/menu/navigation and reduced motion pass;
+393px JavaScript-disabled fallback keeps content/menu visible without overflow.
+176 local references across11 HTML files pass static checks.43 inherited files
+are byte-identical; only approved header/hero/script/handoff edits are allowed.
+The entire inherited post-hero HTML is checked against the recovery commit.
+
+## Screenshot index
+
+- screenshots/m02/home-1440.jpg — full1440×960 viewport.
+- screenshots/m02/home-1920.jpg — full1920×1080 viewport.
+- screenshots/m02/home-393.jpg — full393×852 viewport.
+- screenshots/m02/home-430.jpg — full430×932 viewport.
+- screenshots/m02/hero-1024.jpg — normalized desktop hero for direct comparison.
+- screenshots/m02/hero-1440.jpg and hero-1920.jpg — genuine clips of rendered hero.
+- screenshots/m01/foundation-{1440,1920,393,430}.jpg — resolved foundation captures.
+- screenshots/m01/checks.json and screenshots/m02/checks.json — actual measurements.
+
+---
+
+# Historical M01 review (retained unchanged)
+
 # Visual review — Milestone 01
 
 Date:3 December2026 (America/New_York). Scope: live foundation specimen, not final

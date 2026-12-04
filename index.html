@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Rasveda Labs — A house of sensory &amp; knowledge-driven brands</title>
   <meta name="description" content="Rasveda Labs owns and operates nine projects across technology, games and art — LezzGo2, SŌMA, Ingredient.help, PULSE, Daybreak, Quantara, Sianelara, Pulse Breaker and Duke&amp;Lume." />
-  <meta name="theme-color" content="#0e0c0a" />
+  <meta name="theme-color" content="#080a0c" />
 
   <link rel="canonical" href="https://rasveda.dev/" />
 
@@ -18,62 +18,61 @@
 
   <link rel="icon" type="image/png" href="assets/rasveda-favicon.png?v=3" />
   <link rel="apple-touch-icon" href="assets/rasveda-icon.png?v=3" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" href="public/fonts/obsidian/baskervville-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="public/fonts/obsidian/inter-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles/main.css?v=20261129-logos2" />
+  <link rel="stylesheet" href="styles/obsidian/tokens.css" />
+  <link rel="stylesheet" href="styles/obsidian/home.css?v=obsidian-m02" />
 </head>
-<body>
+<body class="obsidian-home">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" id="top">
     <div class="container header__inner">
       <a class="brand" href="#top" aria-label="Rasveda Labs home">
-        <img class="brand__logo" src="assets/rasveda-glyph.png?v=2" alt="" />
-        <span class="brand__name">Rasveda<span class="brand__labs">Labs</span></span>
+        <span class="brand__symbol"><img class="brand__logo" src="assets/rasveda-glyph.png?v=2" alt="" width="512" height="512" /></span>
+        <span class="brand__name">Rasveda <span class="brand__labs">Labs</span></span>
       </a>
-
       <nav class="nav" aria-label="Primary">
-        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" type="button">
           <span class="sr-only">Menu</span>
           <span class="nav__bars" aria-hidden="true"></span>
         </button>
         <ul class="nav__menu" id="nav-menu">
-          <li><a href="#brands">Brands</a></li>
-          <li><a href="#philosophy">Philosophy</a></li>
-          <li><a href="#approach">Approach</a></li>
-          <li><a class="nav__cta" href="#contact">Contact</a></li>
+          <li><a href="#brands">Portfolio</a></li>
+          <li><a href="#approach">Lab</a></li>
+          <li><a href="#philosophy">About</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <span class="header__line" aria-hidden="true"></span>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero">
+    <!-- OBSIDIAN HERO: independent photography, live HTML copy and navigation -->
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero__art" aria-hidden="true">
+        <source media="(max-width: 760px)" srcset="public/images/obsidian/hero/sphere-430.webp 430w, public/images/obsidian/hero/sphere-786.webp 786w, public/images/obsidian/hero/sphere-1024.webp 1024w" sizes="100vw" />
+        <img src="public/images/obsidian/hero/orbital-1536.webp" srcset="public/images/obsidian/hero/orbital-768.webp 768w, public/images/obsidian/hero/orbital-1200.webp 1200w, public/images/obsidian/hero/orbital-1536.webp 1536w" sizes="85vw" width="1536" height="1024" alt="" fetchpriority="high" decoding="async" />
+      </picture>
       <div class="container hero__inner">
-        <p class="eyebrow reveal">Brand house · Venture studio</p>
-        <h1 class="hero__title reveal">
-          We build brands where <em>the senses</em> meet <em>the science</em>.
-        </h1>
-        <p class="hero__lead reveal">
-          Rasveda Labs owns and operates a growing portfolio of consumer and technology
-          brands — each one designed to make flavour, wellbeing and everyday knowledge
-          feel effortless.
-        </p>
-        <div class="hero__actions reveal">
-          <a class="btn btn--primary" href="#brands">Explore the portfolio</a>
-          <a class="btn btn--ghost" href="#contact">Partner with us</a>
+        <div class="hero__copy">
+          <p class="eyebrow">Independent product &amp; technology studio</p>
+          <h1 class="hero__title" id="hero-title"><span class="hero__line"><span class="hero__word">Where </span><span class="hero__word">intelligence</span></span> <span class="hero__line"><span class="hero__word">meets </span><em>imagination.</em></span></h1>
+          <span class="hero__rule" aria-hidden="true"></span>
+          <p class="hero__lead">We create independent products at the intersection of technology, science, design and human experience.</p>
+          <div class="hero__actions">
+            <a class="hero__button" href="#brands">Explore our work <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.2" /></svg></a>
+          </div>
         </div>
-
-        <dl class="hero__stats reveal" aria-label="At a glance">
-          <div><dt>7</dt><dd>Technology ventures</dd></div>
-          <div><dt>1</dt><dd>Game in development</dd></div>
-          <div><dt>1</dt><dd>Art house</dd></div>
-          <div><dt>∞</dt><dd>Ideas in the lab</dd></div>
+        <dl class="hero__stats" aria-label="Current portfolio at a glance">
+          <div><dt>9</dt><dd>Projects</dd></div>
+          <div><dt>3</dt><dd>Domains</dd></div>
+          <div><dt>1</dt><dd>Lab</dd></div>
+          <div><dt>∞</dt><dd>Ideas</dd></div>
         </dl>
       </div>
-      <div class="hero__glow" aria-hidden="true"></div>
     </section>
 
     <!-- PHILOSOPHY -->

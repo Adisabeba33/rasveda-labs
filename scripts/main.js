@@ -5,31 +5,44 @@
 (function () {
   "use strict";
 
+  document.body.classList.add("enhanced");
+
   /* ---- Mobile nav toggle ---- */
   const toggle = document.querySelector(".nav__toggle");
   const menu = document.getElementById("nav-menu");
 
   if (toggle && menu) {
-    const closeMenu = () => {
-      toggle.setAttribute("aria-expanded", "false");
-      menu.classList.remove("is-open");
+    const mobile = window.matchMedia("(max-width: 760px)");
+    const navLinks = Array.from(menu.querySelectorAll("a"));
+    const setOpen = (open, restoreFocus = false) => {
+      toggle.setAttribute("aria-expanded", String(open));
+      menu.classList.toggle("is-open", open);
+      document.body.classList.toggle("nav-open", open && mobile.matches);
+      if (open && mobile.matches) {
+        if (getComputedStyle(menu).visibility === "visible") navLinks[0]?.focus({ preventScroll: true });
+      }
+      else if (restoreFocus) toggle.focus();
     };
-
+    const closeMenu = () => setOpen(false);
     toggle.addEventListener("click", () => {
-      const open = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!open));
-      menu.classList.toggle("is-open", !open);
+      setOpen(toggle.getAttribute("aria-expanded") !== "true");
     });
-
-    // Close when a link is tapped
-    menu.querySelectorAll("a").forEach((link) =>
-      link.addEventListener("click", closeMenu)
-    );
-
-    // Close on Escape
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeMenu();
+    navLinks.forEach(link => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", event => {
+      const isOpen = toggle.getAttribute("aria-expanded") === "true" && mobile.matches;
+      if (!isOpen) return;
+      if (event.key === "Escape") { event.preventDefault(); setOpen(false, true); }
+      if (event.key === "Tab") {
+        const targets = [toggle, ...navLinks];
+        const first = targets[0], last = targets[targets.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault(); last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault(); first.focus();
+        }
+      }
     });
+    mobile.addEventListener("change", closeMenu);
   }
 
   /* ---- Sticky header shadow on scroll ---- */

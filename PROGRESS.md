@@ -1,3 +1,50 @@
+# Current progress — Milestone02
+
+4 December2026 (America/New_York). Branch redesign/obsidian-luxury; draft PR35.
+M02 header/hero implementation and scoped QA complete; final owner acceptance
+and whole-site reconstruction remain pending. Production/main/domain unchanged.
+Previous stable checkpoint: f808f8994a15c5f7737d3e7b86fcc1c9e089cbbf.
+Latest verified M02 source commit: recorded in the next checkpoint update.
+
+## Implemented / changed files
+
+Real index.html header and hero; styles/obsidian/home.css; self-hosted Baskervville
+and Libre Caslon italic faces/licenses; refined menu/focus handling in main.js;
+scripts/qa-obsidian.mjs; updated preservation validator; new MILESTONE-02 report,
+visual review/spec/plan/font notes; genuine M01/M02 captures and measurements.
+The entire original post-hero HTML and every existing case-study file are intact.
+All original marks, favicon, CNAME and workflow remain byte-identical.
+
+## Checks
+
+M01 capture blocker resolved; actual1440/1920/393/430 screenshots now saved.
+M02 Playwright:11 viewport/height pairs, zero overflow, failed local requests,
+font errors, eager broken images or JS page errors. Menu/Tab/Shift+Tab/Escape,
+skip link, portfolio/hero navigation, reduced motion and no-JS fallback pass.
+Static audit:43 baseline files preserved;176 local references/11 HTML files pass;
+complete inherited post-hero HTML, original IDs and non-font links preserved.
+Node syntax/whitespace checks pass. Managed HTTP preview also reviewed separately.
+Screenshots use actual local static rendering, not Vercel; no Lighthouse score.
+
+## Remaining differences / missing material
+
+Generated sculpture geometry/engraving/veining and light intensity differ from
+the exact raster. Typography is a visual approximation, not an identified font.
+Portfolio image system, product/category materials, full mobile screens and new
+product routes remain for M03–M05. Existing9 projects retained; not yet11.
+Case copy freshness flags from CONTENT-AUDIT still apply. No production approval.
+
+## Next concrete task
+
+M03 Desktop Portfolio: create dedicated imagery and asymmetric selected-work grid,
+preserve all nine legacy entries, add Azimuth/Arithmos with verified development
+labels and real destinations, then re-capture the required widths. Use the now-
+working separate QA runtime; reproduction is in MILESTONE-02.md. Update HANDOFF.
+
+---
+
+# Historical M01 progress (retained)
+
 # Rasveda Labs — Obsidian Luxury Edition progress
 
 ## Milestone01 ·3 December2026

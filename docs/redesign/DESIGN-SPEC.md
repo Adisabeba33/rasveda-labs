@@ -107,3 +107,12 @@ Use real responsive images; first-screen art high priority, later art lazy-loade
 reserve image dimensions; self-host fonts; no heavy animation library needed.
 Respect reduced motion. Lighthouse90/95/95/95 remains a target until measured
 on a real Vercel Preview in M07. No performance score is claimed in M01.
+
+## M02 implementation note —4 December2026
+
+Home typography now uses locally served Baskervville400 for the display/wordmark
+and Libre Caslon Text400 italic for the wider accent, with Inter for text. The
+M01 specimen and its Cormorant candidate stay archived. The header/hero are now
+integrated into the branch homepage; see MILESTONE-02.md for actual captures,
+comparison, verification and remaining differences. Other sections remain content-
+preserved for their own milestones. Current represented project total remains9.

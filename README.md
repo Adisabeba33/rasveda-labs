@@ -127,3 +127,10 @@ All eleven routes use the common luxury product-page system. Genuine available
 galleries, current factual summaries/stages and retained case narratives are
 integrated. See docs/redesign/MILESTONE-05.md for121+44 browser checks, actual
 screenshots and missing gallery material. Homepage and production are unchanged.
+
+## Obsidian finish checkpoint (M06)
+
+Finite motion, reduced-motion/fallback checks, cube edge blending and a genuine
+Ingredient.help UI gallery are implemented. See docs/redesign/MILESTONE-06.md for
+actual captures and validation. Next is isolated Vercel Preview and measured QA;
+production/domain remain unchanged. Six further UI gallery sets remain missing.

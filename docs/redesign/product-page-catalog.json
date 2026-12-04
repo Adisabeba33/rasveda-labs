@@ -110,7 +110,20 @@
       "Rule-based food/pet-food reports; model-assisted cosmetics reports."
     ],
     "note": "Educational information, not medical, dietary or veterinary advice. Reports assess available label information and do not establish that a manufacturer’s claim is false.",
-    "gallery": []
+    "gallery": [
+      [
+        "public/images/obsidian/products/ingredients-ui-home-1080.webp",
+        "Home · interface preview"
+      ],
+      [
+        "public/images/obsidian/products/ingredients-ui-scan-1080.webp",
+        "Scanner · interface preview"
+      ],
+      [
+        "public/images/obsidian/products/ingredients-ui-ingredient-1080.webp",
+        "Ingredient reference · interface preview"
+      ]
+    ]
   },
   "daybreak": {
     "icon": "daybreak-logo.png",

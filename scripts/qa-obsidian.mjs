@@ -12,10 +12,14 @@ const {default:chromium}=await import(pathToFileURL(require.resolve('@sparticuz/
 const {chromium:playwright}=require('playwright-core');
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const foundation=process.argv.includes('--foundation');
-const output=resolve(root,'docs/redesign/screenshots',foundation?'m01':'m04');
+const output=resolve(root,'docs/redesign/screenshots',foundation?'m01':(process.env.OBSIDIAN_QA_MILESTONE||'m04'));
 await mkdir(output,{recursive:true});
 const browser=await playwright.launch({args:chromium.args,executablePath:await chromium.executablePath(),headless:true});
 const report={browser:browser.version(),transport:'file:// local static source; independent HTTP preview checked separately',viewports:[],interactions:[],heroComparisons:[]};
+const settleMotion = page => page.evaluate(async () => {
+ await new Promise(requestAnimationFrame);
+ await Promise.all(document.getAnimations().map(animation => animation.finished.catch(() => {})));
+});
 try {
  const dimensions=foundation?[[1440,960],[1920,1080],[393,852],[430,932]]:[[1024,900],[1280,900],[1440,960],[1920,1080],[768,1024],[1024,768],[360,800],[375,812],[393,852],[414,896],[430,932]];
  for(const [width,height] of dimensions){
@@ -40,9 +44,9 @@ try {
    await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
   }
   if(foundation||[1440,1920,393,430,1024].includes(width)){
-   await page.screenshot({path:resolve(output,`${foundation?'foundation':'home'}-${width}${height===768?'-landscape':''}.jpg`),type:'jpeg',quality:90});
+   await settleMotion(page);await page.screenshot({path:resolve(output,`${foundation?'foundation':'home'}-${width}${height===768?'-landscape':''}.jpg`),type:'jpeg',quality:90});
    if(!foundation&&width>=1024&&height!==768) {
-    const shot=await page.screenshot({path:resolve(output,`hero-${width}.jpg`),type:'jpeg',quality:92,clip:{x:0,y:0,width,height:Math.ceil(metrics.hero.height)}});
+    await settleMotion(page);await page.screenshot({path:resolve(output,`hero-${width}.jpg`),type:'jpeg',quality:92,clip:{x:0,y:0,width,height:Math.ceil(metrics.hero.height)}});
     const prior=await import('node:fs/promises').then(fs=>fs.readFile(resolve(root,`docs/redesign/screenshots/m02/hero-${width}.jpg`)));
     // JPEG/compositor subpixel rounding can change encoded bytes without a layout change.
     const comparison=JSON.parse(execFileSync('python3',['-c',
@@ -53,11 +57,11 @@ try {
    }
    if(!foundation){
     await page.locator('#brands').scrollIntoViewIfNeeded();
-    await page.screenshot({path:resolve(output,`portfolio-${width}${height===768?'-landscape':''}.jpg`),type:'jpeg',quality:90});
+    await settleMotion(page);await page.screenshot({path:resolve(output,`portfolio-${width}${height===768?'-landscape':''}.jpg`),type:'jpeg',quality:90});
     if([1024,1440,1920].includes(width)&&height!==768){
      await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
      const end=await page.locator('.selected-work__grid--featured').evaluate(el=>el.getBoundingClientRect().bottom+window.scrollY);
-     await page.screenshot({path:resolve(output,`selected-${width}.jpg`),type:'jpeg',quality:90,fullPage:true,clip:{x:0,y:0,width,height:Math.ceil(end+32)}});
+     await settleMotion(page);await page.screenshot({path:resolve(output,`selected-${width}.jpg`),type:'jpeg',quality:90,fullPage:true,clip:{x:0,y:0,width,height:Math.ceil(end+32)}});
     }
    }
   }
@@ -66,7 +70,7 @@ try {
     await page.locator(selector).scrollIntoViewIfNeeded();
     for(const img of await page.locator(selector+' img').all()) await img.evaluate(el=>el.decode());
     const box=await page.locator(selector).boundingBox();
-    await page.screenshot({path:resolve(output,`${name}-${width}.jpg`),type:'jpeg',quality:92,fullPage:true,clip:{x:0,y:Math.round(box.y+await page.evaluate(()=>scrollY)),width,height:Math.ceil(box.height)}});
+    await settleMotion(page);await page.screenshot({path:resolve(output,`${name}-${width}.jpg`),type:'jpeg',quality:92,fullPage:true,clip:{x:0,y:Math.round(box.y+await page.evaluate(()=>scrollY)),width,height:Math.ceil(box.height)}});
    }
   }
   report.viewports.push({width,height,metrics,pageErrors:errors,failedRequests:failed});
@@ -132,7 +136,7 @@ try {
   for(const slug of ['pulse-azimuth','arithmos']){
    const context=await browser.newContext({viewport:{width:393,height:852}});const page=await context.newPage();
    await page.goto(pathToFileURL(resolve(root,`brands/${slug}.html`)).href,{waitUntil:'networkidle'});
-   for(const img of await page.locator('img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());}
+   for(const img of await page.locator('.product-intro img,.product-gallery img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());}
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),393);
    assert(await page.locator('h1').innerText());
    await page.getByRole('link',{name:'Back to the portfolio',exact:true}).click();

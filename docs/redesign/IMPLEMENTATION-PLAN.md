@@ -16,14 +16,13 @@ publication is necessary to establish the design foundation.
 
 ## Current state and next concrete task
 
-M01–M04 complete within documented scope. M05 common Screen03 product shell
-implemented for all11 routes, with real available galleries, facts and retained
-case narratives. See MILESTONE-05.md for121+44 browser checks, missing7 gallery
-sets and remaining visual differences.
+M01–M05 complete within documented scope. M06 adds finite motion, robust reduced-
+motion handling, photographic edge blending and genuine Ingredient UI gallery.
+See MILESTONE-06.md for current evidence and remaining six missing gallery sets.
 
-Next:M06 reference refinement/material edge blending and restrained motion,
-reduced-motion QA and genuine gallery-material follow-up. M07 isolated Vercel
-Preview and measured Lighthouse remain. Production unchanged.
+Next:M07 isolated Vercel Preview/review URL, measured Lighthouse/accessibility,
+links and full responsive QA. Production remains untouched until owner approval.
+Do not silently convert unavailable visual materials into invented screenshots.
 
 ## Content and image dependencies
 

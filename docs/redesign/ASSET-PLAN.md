@@ -1,3 +1,14 @@
+# Current M06 material update
+
+Genuine Ingredient.help Home/Scanner/Ingredient-reference captures found in source
+release materials, inspected, optimized proportionally and integrated. Source tree/
+blob evidence:m06-gallery-evidence.json; derivatives:m06-asset-manifest.json.
+Source-file search did not establish usable complete captures for six remaining
+products. PULSE mockup and chassis part rejected as real screenshot substitutes.
+No new generated imagery in M06. Previous material inventories below are historical.
+
+---
+
 # Current M03 artwork state
 
 Ten separate product scenes and30 responsive WebPs are now implemented, with

@@ -1,0 +1,68 @@
+{
+  "browser": "158.0.8127.0",
+  "cases": [
+    {
+      "width": 393,
+      "reducedMotion": "no-preference",
+      "reveals": "opacity only, finite, no Hero",
+      "dynamicReduction": "active effects cancelled and new reveals suppressed"
+    },
+    {
+      "width": 393,
+      "reducedMotion": "reduce",
+      "activeAnimations": 0,
+      "content": "visible"
+    },
+    {
+      "width": 1440,
+      "reducedMotion": "no-preference",
+      "reveals": "opacity only, finite, no Hero",
+      "dynamicReduction": "active effects cancelled and new reveals suppressed"
+    },
+    {
+      "width": 1440,
+      "reducedMotion": "reduce",
+      "activeAnimations": 0,
+      "content": "visible"
+    },
+    {
+      "mode": "no-js",
+      "content": "eleven visible projects",
+      "errors": []
+    },
+    {
+      "mode": "no-observer",
+      "content": "eleven visible projects",
+      "errors": []
+    },
+    {
+      "mode": "no-animate",
+      "content": "eleven visible projects",
+      "errors": []
+    },
+    {
+      "page": "Ingredient.help",
+      "reducedMotion": "no-preference",
+      "realImages": 3,
+      "viewer": "arrow keys, Escape, focus restored"
+    },
+    {
+      "page": "Ingredient.help",
+      "reducedMotion": "reduce",
+      "realImages": 3,
+      "viewer": "arrow keys, Escape, focus restored"
+    },
+    {
+      "reducedMotion": "no-preference",
+      "hover": "arrow response with fixed exhibition bounds; reduced mode suppresses transform"
+    },
+    {
+      "reducedMotion": "reduce",
+      "hover": "arrow response with fixed exhibition bounds; reduced mode suppresses transform"
+    },
+    {
+      "input": "touch emulation",
+      "hover": "desktop photographic zoom disabled by input media query"
+    }
+  ]
+}

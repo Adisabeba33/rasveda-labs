@@ -1,3 +1,18 @@
+# Current visual review — M06
+
+MILESTONE-06.md records current changes/checks and remaining differences. Inspected
+actual selected-1024 alongside desktop-reference.jpeg, and final cube/Ingredient393
+alongside mobile-reference.jpeg. Approved Hero rest source/geometry is preserved;
+cube edges now blend; real light Ingredient UI is shown without recoloring it.
+New effects are finite opacity/hover, suppressible via prefers-reduced-motion,
+with no movement of layout. Screenshot manifest:m06-screenshot-manifest.json.
+All final required viewport captures are actual local renders, not Vercel or
+Lighthouse evidence. Six gallery sets and Arithmos mark/demo URL remain missing;
+material/font/factual-copy differences remain. Final acceptance is pending M07
+and owner review; no final pixel-perfect claim.
+
+---
+
 # Current visual review — M05
 
 See MILESTONE-05.md for current Screen03 comparison, genuine-image provenance,

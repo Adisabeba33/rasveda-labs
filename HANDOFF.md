@@ -1,3 +1,44 @@
+# CURRENT — Obsidian Luxury Edition / Milestone06
+
+4 December 2026 (America/New_York). Branch redesign/obsidian-luxury, draft PR35.
+Scoped motion/finish complete; whole-site acceptance and missing materials remain.
+Previous stable checkpoint:46cf81f7cd26f594f2b64983f57d7dcd6f80d5c2.
+Latest verified M06 source commit: recorded in the next checkpoint update.
+Production/main/domain unchanged; no Vercel/Lighthouse/physical-device claim.
+
+## Implemented / files
+
+New polish.css/motion.js linked on home+11 products:finite below-Hero opacity
+reveals, fine-pointer hover/arrow response, gallery dialog fade, dynamic reduced-
+motion cancellation and robust no-JS/observer/animate fallback. Intersecting cube
+alpha masks blend its background/stone edge. Approved Hero rest composition and
+original home source styles/scripts remain unchanged. No looping/parallax effects.
+Found three genuine Ingredient.help UI captures in its repository; inspected and
+added responsive gallery assets/actions, source evidence/manifest/catalog update.
+Remaining six genuine UI sets:SŌMA, PULSE, Daybreak, LezzGo2, Quantara, Sianelara;
+Arithmos original approved mark/public URL also unavailable. No fabricated filler.
+Exact changed files, findings and differences:docs/redesign/MILESTONE-06.md.
+
+## Verified / visual review
+
+Homepage11 viewport pairs; products121 initial+44 final capture checks,4 focused
+Ingredient widths after caption polish;16 interaction groups,4 no-JS cases;12
+motion cases including live reduced-motion change, fallbacks, hover bounds and
+touch-input media query.507 local refs/13 pages,33 unchanged baseline files,
+11 exact archived cases, asset hashes, syntax and diff checks pass. HTTP preview
+verified real Ingredient gallery. Actual1440/1920/393/430 and product/section shots
+saved under screenshots/m06; direct desktop/mobile reference review documented.
+No final pixel-perfect claim. Original material/font/factual-copy differences remain.
+
+## Next concrete task
+
+M07 QA & Deployment:isolated Vercel Preview with a working review URL, measured
+Lighthouse/accessibility, final links and responsive checks. Follow up genuine
+missing material as available; keep owner acceptance gate explicit. Do not merge,
+publish production, attach/change domain or run production Pages workflow.
+
+---
+
 # CURRENT — Obsidian Luxury Edition / Milestone05
 
 4 December 2026 (America/New_York). Branch redesign/obsidian-luxury, draft PR35.

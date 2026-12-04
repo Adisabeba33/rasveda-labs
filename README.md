@@ -113,3 +113,10 @@ The owner approved the M02 hero screenshot. It is preserved while mobile/categor
 and common product-page work continue. Main/production/domain are unchanged;
 Vercel Preview and measured Lighthouse remain a later milestone. No frontend
 framework, package.json or runtime dependency is introduced.
+
+## Obsidian mobile checkpoint (M04)
+
+Mobile homepage categories/filters, compact portfolio, craft and mountain closing
+are implemented on the redesign branch. See docs/redesign/MILESTONE-04.md for
+actual screenshots, tests and remaining differences. Common product pages are
+next (M05). Production is unchanged.

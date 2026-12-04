@@ -66,7 +66,7 @@ m02 = subprocess.check_output(['git','show','98b4c11aa22a7af589c4b4642fdde357770
 current = (ROOT / 'index.html').read_text()
 header = '  <header class="site-header"'
 old_top = m02[m02.index(header):m02.index('    <!-- PHILOSOPHY -->')]
-new_top = current[current.index(header):current.index('    <!-- SELECTED WORK')]
+new_top = current[current.index(header):current.index('    <!-- MOBILE WORK')]
 if old_top.replace('<dt>9</dt><dd>Projects', '<dt>11</dt><dd>Projects') != new_top:
     errors.append('Approved header/hero changed beyond project count')
 for name in ['styles/obsidian/home.css','scripts/main.js']:
@@ -75,7 +75,7 @@ for name in ['styles/obsidian/home.css','scripts/main.js']:
 # Main philosophy/approach/contact copy is moved, not rewritten.
 philosophy = original[original.index('    <!-- PHILOSOPHY -->'):original.index('    <!-- BRANDS -->')]
 if philosophy not in current: errors.append('Original philosophy HTML changed')
-remaining = original[original.index('    <!-- APPROACH -->'):original.index('  </main>')]
+remaining = original[original.index('    <!-- APPROACH -->'):original.index('  </main>')].replace('id="approach"', 'id="approach-background"').replace('id="contact"','id="contact-background"')
 if remaining not in current: errors.append('Original approach/contact HTML changed')
 
 old_page = Page(ROOT / 'index.html')
@@ -95,7 +95,7 @@ for path, p in pages.items():
 for path in sorted((ROOT / 'styles').rglob('*.css')):
     for match in re.finditer(r'''url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)''', path.read_text()):
         check(path, next(value for value in match.groups() if value is not None).strip())
-for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()):
+for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()) + json.loads((BASE / 'category-asset-manifest.json').read_text()):
     path = ROOT / entry['path']
     if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != entry['sha256']:
         errors.append(f'Artwork manifest mismatch: {entry["path"]}')

@@ -1,3 +1,17 @@
+# Current visual review — M04
+
+See MILESTONE-04.md for the final current comparison, fixes and honest remaining
+reference differences. Actual captures: screenshots/m04; manifest:
+m04-screenshot-manifest.json. Directly inspected Our Work/Featured/Craft/Next/Home
+at393, plus Our Work/Craft at430 against saved mobile-reference.jpeg. Desktop
+Hero regression at1024/1440/1920 passes documented tiny JPEG/compositor tolerance.
+All required final viewport widths have new real captures; these are local source
+captures, not a Vercel Preview/Lighthouse measurement. Screen03 remains M05.
+No new brand social handles/legal claims/reel were invented. Full site acceptance
+is pending product pages, visual polish, preview QA and owner approval.
+
+---
+
 # Current visual review — Milestone03
 
 4 December2026. Owner approved the preceding Hero screenshot; its actual source

@@ -12,7 +12,7 @@ const {default:chromium}=await import(pathToFileURL(require.resolve('@sparticuz/
 const {chromium:playwright}=require('playwright-core');
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const foundation=process.argv.includes('--foundation');
-const output=resolve(root,'docs/redesign/screenshots',foundation?'m01':'m03');
+const output=resolve(root,'docs/redesign/screenshots',foundation?'m01':'m04');
 await mkdir(output,{recursive:true});
 const browser=await playwright.launch({args:chromium.args,executablePath:await chromium.executablePath(),headless:true});
 const report={browser:browser.version(),transport:'file:// local static source; independent HTTP preview checked separately',viewports:[],interactions:[],heroComparisons:[]};
@@ -25,7 +25,7 @@ try {
   page.on('pageerror',e=>errors.push(String(e)));
   page.on('requestfailed',r=>failed.push({url:r.url(),error:r.failure()?.errorText}));
   await page.goto(pathToFileURL(resolve(root,foundation?'redesign/foundation.html':'index.html')).href,{waitUntil:'networkidle'});
-  await page.evaluate(()=>document.fonts.ready);
+  await page.evaluate(async()=>{await document.fonts.ready;await Promise.all(['400 24px "Obsidian Display"','italic 400 24px "Obsidian Display"','400 16px "Obsidian Sans"'].map(font=>document.fonts.load(font)));});
   const metrics=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth,fonts:Array.from(document.fonts).map(f=>({family:f.family,status:f.status,weight:f.weight,style:f.style})),brokenEager:Array.from(document.images).filter(i=>i.loading!=='lazy'&&(!i.complete||!i.naturalWidth)).map(i=>i.src),heroSource:document.querySelector('.hero__art img')?.currentSrc,hero:document.querySelector('.hero')?.getBoundingClientRect().toJSON(),heading:document.querySelector('h1')?.getBoundingClientRect().toJSON(),paragraph:document.querySelector('.hero__lead')?.getBoundingClientRect().toJSON(),button:document.querySelector('.hero__button')?.getBoundingClientRect().toJSON(),eyebrow:document.querySelector('.hero .eyebrow')?.getBoundingClientRect().toJSON()}));
   assert.equal(metrics.scrollWidth,metrics.clientWidth,`overflow at ${width}`);
   assert.deepEqual(metrics.brokenEager,[],`broken image at ${width}`);
@@ -36,7 +36,7 @@ try {
   assert(await page.evaluate(family=>document.fonts.check(`400 24px "${family}"`)&&document.fonts.check(`italic 400 24px "${family}"`)&&document.fonts.check('400 16px "Obsidian Sans"'),foundation?'Obsidian Serif':'Obsidian Display'),`required font not ready at ${width}`);
   if(!foundation){
    assert.equal(await page.locator('.exhibit').count(),11);
-   for(const image of await page.locator('.exhibit__art').all()){await image.scrollIntoViewIfNeeded();await image.evaluate(img=>img.decode());}
+   for(const image of await page.locator('.exhibit__art,.direction img,.lab-craft img,.lab-next img').all()){if(await image.isVisible()){await image.scrollIntoViewIfNeeded();await image.evaluate(img=>img.decode());}}
    await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
   }
   if(foundation||[1440,1920,393,430,1024].includes(width)){
@@ -61,8 +61,17 @@ try {
     }
    }
   }
+  if(!foundation&&[393,430].includes(width)) {
+   for(const [name,selector] of [['our-work','#our-work'],['featured','#brands'],['craft','#approach'],['next','#contact']]) {
+    await page.locator(selector).scrollIntoViewIfNeeded();
+    for(const img of await page.locator(selector+' img').all()) await img.evaluate(el=>el.decode());
+    const box=await page.locator(selector).boundingBox();
+    await page.screenshot({path:resolve(output,`${name}-${width}.jpg`),type:'jpeg',quality:92,fullPage:true,clip:{x:0,y:Math.round(box.y+await page.evaluate(()=>scrollY)),width,height:Math.ceil(box.height)}});
+   }
+  }
   report.viewports.push({width,height,metrics,pageErrors:errors,failedRequests:failed});
   if(!foundation&&width===393){
+   await page.goto(pathToFileURL(resolve(root,'index.html')).href,{waitUntil:'networkidle'});
    await page.keyboard.press('Tab');
    assert.equal(await page.locator(':focus').innerText(),'Skip to content');
    await page.keyboard.press('Enter');assert(page.url().endsWith('#main'));
@@ -90,6 +99,21 @@ try {
    await page.getByRole('link',{name:'Explore our work',exact:true}).click();
    assert(page.url().endsWith('#brands'));
    report.interactions.push('Hero action reaches existing portfolio');
+   for (const link of await page.locator('[data-direction]').all()) {
+    const domain=await link.getAttribute('data-direction');await link.click();
+    const visible=page.locator('.exhibit:not([hidden])'); assert((await visible.count())>0);
+    for(const el of await visible.all()) assert.equal(await el.getAttribute('data-domain'),domain);
+    assert.equal(await link.getAttribute('aria-current'),'true');
+    await page.getByRole('button',{name:'Show all projects',exact:true}).click();
+    assert.equal(await visible.count(),11);
+   }
+   report.interactions.push('All six category filters and Show all work; eleven projects retained');
+   await page.locator('.mobile-chapters a[href="#philosophy"]').click();
+   assert(await page.locator('.company-background').evaluate(el=>el.open));
+   assert(await page.locator('#philosophy').isVisible());
+   report.interactions.push('Preserved About anchor opens company disclosure');
+   assert((await page.getByRole('link',{name:'Pitch us',exact:true}).last().getAttribute('href')).startsWith('mailto:hello@rasveda.com?subject='));
+   assert((await page.getByRole('link',{name:'Join the Lab',exact:true}).getAttribute('href')).startsWith('mailto:hello@rasveda.com?subject='));
    await page.emulateMedia({reducedMotion:'reduce'});
    const duration=await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--obs-duration').trim());
    assert.equal(duration,'0ms');report.interactions.push('Reduced motion token resolves to 0ms');

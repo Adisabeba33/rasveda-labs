@@ -1,0 +1,184 @@
+[
+  {
+    "path": "docs/redesign/screenshots/m04/craft-393.jpg",
+    "width": 393,
+    "height": 692,
+    "sha256": "cb8cab15617e3e29afb51e33e91c77afefb45bc768475cd39466d0cbfa8f45e8",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/craft-430.jpg",
+    "width": 430,
+    "height": 675,
+    "sha256": "24c23b572e5e2bd75a314cbfec9dbef8a948e7e9379f8804d82b35db10b45d7a",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/featured-393.jpg",
+    "width": 393,
+    "height": 1059,
+    "sha256": "52c11428a40e66414e5fb12ef111a96b28363b7f1e07f91d856badc1bcd1f62a",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/featured-430.jpg",
+    "width": 430,
+    "height": 1091,
+    "sha256": "7cddc315c1e2a7fbfe3d340b219aaa61fdcc1f45484363b5c3e688aad619512e",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/hero-1024.jpg",
+    "width": 1024,
+    "height": 518,
+    "sha256": "5a6d85c6b39a81446231d6dbd5014f5a48533de19dc0c8fa2843f4b053152aad",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/hero-1440.jpg",
+    "width": 1440,
+    "height": 728,
+    "sha256": "24905620c991e5b2a7c91c2cf0da012ba280016685a03bce9a12a03088ea1756",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/hero-1920.jpg",
+    "width": 1920,
+    "height": 970,
+    "sha256": "1440e04b00ecfa947b3fe16460704a279e6640c486046d337e9ecd8b8102a6e9",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/home-1024-landscape.jpg",
+    "width": 1024,
+    "height": 768,
+    "sha256": "a4f4a7c0afd04cef37216fc74d1f497708b6f4c0231d4a7a8b2258edeaeaf870",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/home-1024.jpg",
+    "width": 1024,
+    "height": 900,
+    "sha256": "f7f870da17db7659ce526e3c6b88a18dd2d8a3f4d0df462d03f23a1cdc6e9c42",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/home-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "ea5995c701cb44d6851e744254e7dd4663d7f3f6990ef9d0e74966bf620fbd97",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/home-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "cb6ac90b74c0e2042e3834702d95b217a8722c562c5d852def59f8ea6018c583",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/home-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d60c7deafbe781e5932abdaf1079ac21e9b7a86347d8a9260803790e627c9248",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/home-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "9d26365d1d7031958c31b86609bf358626c3b28afffa57f7b3de95416e550524",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/next-393.jpg",
+    "width": 393,
+    "height": 580,
+    "sha256": "1764b700d61cf92322957eab108437878df9f396684bfb4295e74b038c787a67",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/next-430.jpg",
+    "width": 430,
+    "height": 580,
+    "sha256": "fd652ddfad690bcec23639db3f43cc4658ce1187bf5d442421f3b5ac61123e17",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/our-work-393.jpg",
+    "width": 393,
+    "height": 585,
+    "sha256": "6aece22c3fab0233527c3e2f441ccffc084fad1e1f436fb15b48d66e2ef1dd85",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/our-work-430.jpg",
+    "width": 430,
+    "height": 604,
+    "sha256": "f51295b2641302375500a65691762f67b3cb6f0f4b539fd9bea50f122670cc21",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/portfolio-1024-landscape.jpg",
+    "width": 1024,
+    "height": 768,
+    "sha256": "9043b70ef2e6807512dbd7c334f3856c6d151b85d560d6d15317ae2456e7b82b",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/portfolio-1024.jpg",
+    "width": 1024,
+    "height": 900,
+    "sha256": "c12040a46e345e2192e7e5bd657b5ca818dd0e59bc4074adc0e9eced74faff93",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/portfolio-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "83648b9e205fb4dd5360404d106135c3efed0ffdd9b299c42075ae48418ea86e",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/portfolio-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "fdb36aba526e05b3599966e82311a3096f57aabf0dbe2477d800d8f23326c876",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/portfolio-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d71c94dea8089e0a8bab2a15cd5bfa43b14391c29ac1b2d18958ab4595671dfc",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/portfolio-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "ea03f0b18c56af1ac4910bc6c2bdbb2f42566873e8b82ce6620d96659f961e04",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/selected-1024.jpg",
+    "width": 1024,
+    "height": 1452,
+    "sha256": "dfbb378e4a4a1748af86fa96028e3a2c5513b30fbb981e1467e477a06365bccf",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/selected-1440.jpg",
+    "width": 1440,
+    "height": 2028,
+    "sha256": "009807c54126eb1a171d06bad80e825ba1b3d48e3a2b0fcaac34716f2d3d0c5e",
+    "role": "Actual rendered interface; local static source, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m04/selected-1920.jpg",
+    "width": 1920,
+    "height": 2694,
+    "sha256": "7c6f4a8731c59fd4dbf5f29e5ee09bd01229a3bb7a2e286b62b2ee361c16aa74",
+    "role": "Actual rendered interface; local static source, DPR1"
+  }
+]

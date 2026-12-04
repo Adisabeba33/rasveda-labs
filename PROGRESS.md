@@ -1,3 +1,36 @@
+# Current progress — Milestone04
+
+4 December 2026 (America/New_York). Branch redesign/obsidian-luxury, draft PR35.
+Mobile homepage compositions implemented and verified. Product Screen03/common
+shell remains explicitly M05. Production/main/domain unchanged.
+Previous stable checkpoint:335c477afba6dfb22bd78e8887a42d7c932031c7.
+Latest verified M04 source commit: recorded in the next checkpoint update.
+
+## Implemented / files / verification
+
+Six independent category scenes/12 WebPs and real filters, compact11-project
+mobile exhibitions, chapter navigation, R/glass-cube craft rows, mountain closing,
+real email actions and compact accessible footer. All original content/links remain;
+old company copy retained in disclosures and archived. Exact files, tests, remaining
+visual differences and missing materials:docs/redesign/MILESTONE-04.md.
+Approved desktop Hero and nine original case files remain unchanged. Static276
+references/13 pages pass. Chromium/Playwright matrix passes11 sizes including360,
+375,393,414,430 and tablet/Desktop. No overflow, errors or broken local assets.
+Six filters/reset, menu keyboard, About anchor, reduced-motion/no-JS, two existing
+new product routes pass. Actual1440/1920/393/430 and section captures saved in
+screenshots/m04, with manifests. Reviewed actual393/430 screenshots against reference;
+corrected category overflow, long name clipping and concatenated labels.
+No final pixel-perfect/Lighthouse/Vercel/physical-device claim.
+
+## Next concrete task
+
+M05 Product Pages: reproduce reference Screen03 with original product marks,
+verified real interface galleries, common luxury shell for all11 products;
+verify old case feature/status drift against source. Keep current desktop Hero
+and M04 mobile compositions. M06 visual refinement, M07 preview/performance remain.
+
+---
+
 # Current progress — Milestone03
 
 4 December2026 (America/New_York). Branch redesign/obsidian-luxury; draft PR35.

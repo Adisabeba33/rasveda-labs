@@ -1,0 +1,146 @@
+[
+  {
+    "path": "docs/redesign/screenshots/m03/hero-1024.jpg",
+    "width": 1024,
+    "height": 518,
+    "bytes": 114951,
+    "sha256": "5a6d85c6b39a81446231d6dbd5014f5a48533de19dc0c8fa2843f4b053152aad",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/hero-1440.jpg",
+    "width": 1440,
+    "height": 728,
+    "bytes": 192501,
+    "sha256": "24905620c991e5b2a7c91c2cf0da012ba280016685a03bce9a12a03088ea1756",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/hero-1920.jpg",
+    "width": 1920,
+    "height": 970,
+    "bytes": 286217,
+    "sha256": "1440e04b00ecfa947b3fe16460704a279e6640c486046d337e9ecd8b8102a6e9",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/home-1024-landscape.jpg",
+    "width": 1024,
+    "height": 768,
+    "bytes": 154890,
+    "sha256": "a4f4a7c0afd04cef37216fc74d1f497708b6f4c0231d4a7a8b2258edeaeaf870",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/home-1024.jpg",
+    "width": 1024,
+    "height": 900,
+    "bytes": 193397,
+    "sha256": "f7f870da17db7659ce526e3c6b88a18dd2d8a3f4d0df462d03f23a1cdc6e9c42",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/home-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 217546,
+    "sha256": "ea5995c701cb44d6851e744254e7dd4663d7f3f6990ef9d0e74966bf620fbd97",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/home-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 272235,
+    "sha256": "cb6ac90b74c0e2042e3834702d95b217a8722c562c5d852def59f8ea6018c583",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/home-393.jpg",
+    "width": 393,
+    "height": 852,
+    "bytes": 67479,
+    "sha256": "a78661fb088530a22ea9a6d0fc1ea274462861b12959ef81f52141abf70c36ed",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/home-430.jpg",
+    "width": 430,
+    "height": 932,
+    "bytes": 85687,
+    "sha256": "30e282015fec31ebaeea254b7b520c0137f42ad4ca12e3ff1e094c4ad0bfb739",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/portfolio-1024-landscape.jpg",
+    "width": 1024,
+    "height": 768,
+    "bytes": 165463,
+    "sha256": "9043b70ef2e6807512dbd7c334f3856c6d151b85d560d6d15317ae2456e7b82b",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/portfolio-1024.jpg",
+    "width": 1024,
+    "height": 900,
+    "bytes": 206903,
+    "sha256": "c12040a46e345e2192e7e5bd657b5ca818dd0e59bc4074adc0e9eced74faff93",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/portfolio-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 256352,
+    "sha256": "83648b9e205fb4dd5360404d106135c3efed0ffdd9b299c42075ae48418ea86e",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/portfolio-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 309557,
+    "sha256": "d13c1785434e48eb392bb21963b02d4612244d98e0fa7e3c7de6f00c4d1a1aa6",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/portfolio-393.jpg",
+    "width": 393,
+    "height": 852,
+    "bytes": 75031,
+    "sha256": "7ff8b28a089ea5ff4396910e274937a83b454d3b6856ce52e7b9d827295b84ab",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/portfolio-430.jpg",
+    "width": 430,
+    "height": 932,
+    "bytes": 85884,
+    "sha256": "25add95c0c4f0ba3a285cdf727c66aa9ebef5383965fe07424ef3881f7e78982",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/selected-1024.jpg",
+    "width": 1024,
+    "height": 1452,
+    "bytes": 318998,
+    "sha256": "dfbb378e4a4a1748af86fa96028e3a2c5513b30fbb981e1467e477a06365bccf",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/selected-1440.jpg",
+    "width": 1440,
+    "height": 2028,
+    "bytes": 530079,
+    "sha256": "009807c54126eb1a171d06bad80e825ba1b3d48e3a2b0fcaac34716f2d3d0c5e",
+    "kind": "actual unscaled browser capture"
+  },
+  {
+    "path": "docs/redesign/screenshots/m03/selected-1920.jpg",
+    "width": 1920,
+    "height": 2694,
+    "bytes": 782413,
+    "sha256": "be01c5ee5e0d2f0424687def5eeea29e7b70e8651088cc2dceb38fed72fc0846",
+    "kind": "actual unscaled browser capture"
+  }
+]

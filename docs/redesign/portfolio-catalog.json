@@ -1,0 +1,90 @@
+[
+  {
+    "key": "azimuth",
+    "name": "Pulse Azimuth",
+    "slug": "pulse-azimuth",
+    "category": "Intelligent navigation<br>Android software",
+    "stage": "Android development build",
+    "url": "https://pulse-azimuth.vercel.app"
+  },
+  {
+    "key": "breaker",
+    "name": "Pulse Breaker",
+    "slug": "pulse-breaker",
+    "category": "Interactive<br>Entertainment",
+    "stage": "Playable beta",
+    "url": "https://pulse-breaker-six.vercel.app"
+  },
+  {
+    "key": "arithmos",
+    "name": "Arithmos",
+    "slug": "arithmos",
+    "category": "Personal<br>Finance systems",
+    "stage": "Personal PWA beta",
+    "url": null
+  },
+  {
+    "key": "soma",
+    "name": "SŌMA",
+    "slug": "soma",
+    "category": "Sensory<br>Intelligence",
+    "stage": "Functional MVP",
+    "url": "https://www.somasensory.com"
+  },
+  {
+    "key": "pulse",
+    "name": "PULSE",
+    "slug": "pulse",
+    "category": "Human communication<br>Walkie-talkie app",
+    "stage": "Web prototype",
+    "url": "https://talkie-pulse-app.fly.dev/"
+  },
+  {
+    "key": "ingredients",
+    "name": "Ingredient.help",
+    "slug": "ingredients",
+    "category": "Scan &amp; verdict",
+    "stage": "Working product",
+    "url": "https://ingredient.help"
+  },
+  {
+    "key": "daybreak",
+    "name": "Daybreak",
+    "slug": "daybreak",
+    "category": "Personal planning",
+    "stage": "MVP in testing",
+    "url": "https://adisabeba33.github.io/Daybreak/"
+  },
+  {
+    "key": "lezzgo2",
+    "name": "LezzGo2",
+    "slug": "lezzgo2",
+    "category": "Live-map social",
+    "stage": "Web MVP",
+    "url": "https://lezzgo2.com"
+  },
+  {
+    "key": "quantara",
+    "name": "Quantara",
+    "slug": "quantara",
+    "category": "Market intelligence",
+    "stage": "In development",
+    "url": null
+  },
+  {
+    "key": "sianelara",
+    "name": "Sianelara",
+    "slug": "sianelara",
+    "category": "Language &amp; meaning",
+    "stage": "Engine prototype",
+    "url": "https://name-laboratory.vercel.app"
+  },
+  {
+    "key": "dukelume",
+    "name": "Duke&Lume",
+    "slug": "dukelume",
+    "category": "Art &amp; culture",
+    "stage": "Digital art gallery",
+    "url": "https://www.dukelume.com"
+  }
+]

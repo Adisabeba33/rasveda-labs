@@ -4,6 +4,7 @@ import {pathToFileURL, fileURLToPath} from 'node:url';
 import {resolve, dirname} from 'node:path';
 import {mkdir, writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
 const runtime=process.env.OBSIDIAN_QA_RUNTIME;
 if(!runtime) throw Error('Set OBSIDIAN_QA_RUNTIME to a separate directory with playwright-core and @sparticuz/chromium installed.');
 const require=createRequire(resolve(runtime,'qa-loader.cjs'));
@@ -11,10 +12,10 @@ const {default:chromium}=await import(pathToFileURL(require.resolve('@sparticuz/
 const {chromium:playwright}=require('playwright-core');
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const foundation=process.argv.includes('--foundation');
-const output=resolve(root,'docs/redesign/screenshots',foundation?'m01':'m02');
+const output=resolve(root,'docs/redesign/screenshots',foundation?'m01':'m03');
 await mkdir(output,{recursive:true});
 const browser=await playwright.launch({args:chromium.args,executablePath:await chromium.executablePath(),headless:true});
-const report={browser:browser.version(),transport:'file:// local static source; independent HTTP preview checked separately',viewports:[],interactions:[]};
+const report={browser:browser.version(),transport:'file:// local static source; independent HTTP preview checked separately',viewports:[],interactions:[],heroComparisons:[]};
 try {
  const dimensions=foundation?[[1440,960],[1920,1080],[393,852],[430,932]]:[[1024,900],[1280,900],[1440,960],[1920,1080],[768,1024],[1024,768],[360,800],[375,812],[393,852],[414,896],[430,932]];
  for(const [width,height] of dimensions){
@@ -33,9 +34,32 @@ try {
   assert.deepEqual(failed,[],`failed local assets at ${width}`);
   assert(metrics.fonts.every(f=>f.status!=='error'),`font loading failure at ${width}`);
   assert(await page.evaluate(family=>document.fonts.check(`400 24px "${family}"`)&&document.fonts.check(`italic 400 24px "${family}"`)&&document.fonts.check('400 16px "Obsidian Sans"'),foundation?'Obsidian Serif':'Obsidian Display'),`required font not ready at ${width}`);
+  if(!foundation){
+   assert.equal(await page.locator('.exhibit').count(),11);
+   for(const image of await page.locator('.exhibit__art').all()){await image.scrollIntoViewIfNeeded();await image.evaluate(img=>img.decode());}
+   await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+  }
   if(foundation||[1440,1920,393,430,1024].includes(width)){
    await page.screenshot({path:resolve(output,`${foundation?'foundation':'home'}-${width}${height===768?'-landscape':''}.jpg`),type:'jpeg',quality:90});
-   if(!foundation&&width>=1024&&height!==768) await page.screenshot({path:resolve(output,`hero-${width}.jpg`),type:'jpeg',quality:92,clip:{x:0,y:0,width,height:Math.ceil(metrics.hero.height)}});
+   if(!foundation&&width>=1024&&height!==768) {
+    const shot=await page.screenshot({path:resolve(output,`hero-${width}.jpg`),type:'jpeg',quality:92,clip:{x:0,y:0,width,height:Math.ceil(metrics.hero.height)}});
+    const prior=await import('node:fs/promises').then(fs=>fs.readFile(resolve(root,`docs/redesign/screenshots/m02/hero-${width}.jpg`)));
+    // JPEG/compositor subpixel rounding can change encoded bytes without a layout change.
+    const comparison=JSON.parse(execFileSync('python3',['-c',
+      'from PIL import Image,ImageChops,ImageStat; import sys,json; a=Image.open(sys.argv[1]).convert("RGB"); b=Image.open(sys.argv[2]).convert("RGB"); assert a.size==b.size; d=ImageChops.difference(a,b); v=[max(p) for p in d.get_flattened_data()]; print(json.dumps({"meanDelta":max(ImageStat.Stat(d).mean),"strongPixelFraction":sum(p>16 for p in v)/len(v)}))',
+      resolve(root,`docs/redesign/screenshots/m02/hero-${width}.jpg`),resolve(output,`hero-${width}.jpg`)],{encoding:'utf8'}));
+    assert(comparison.meanDelta<.1&&comparison.strongPixelFraction<.0002,`approved hero visually changed at ${width}: ${JSON.stringify(comparison)}`);
+    report.heroComparisons.push({width,...comparison});
+   }
+   if(!foundation){
+    await page.locator('#brands').scrollIntoViewIfNeeded();
+    await page.screenshot({path:resolve(output,`portfolio-${width}${height===768?'-landscape':''}.jpg`),type:'jpeg',quality:90});
+    if([1024,1440,1920].includes(width)&&height!==768){
+     await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+     const end=await page.locator('.selected-work__grid--featured').evaluate(el=>el.getBoundingClientRect().bottom+window.scrollY);
+     await page.screenshot({path:resolve(output,`selected-${width}.jpg`),type:'jpeg',quality:90,fullPage:true,clip:{x:0,y:0,width,height:Math.ceil(end+32)}});
+    }
+   }
   }
   report.viewports.push({width,height,metrics,pageErrors:errors,failedRequests:failed});
   if(!foundation&&width===393){
@@ -78,6 +102,19 @@ try {
   const nojs=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth,menu:getComputedStyle(document.querySelector('#nav-menu')).visibility,hero:getComputedStyle(document.querySelector('h1')).opacity}));
   assert.equal(nojs.scroll,nojs.width);assert.equal(nojs.menu,'visible');assert.equal(nojs.hero,'1');
   report.noJavaScript=nojs;await context.close();
+ }
+ if(!foundation){
+  report.projectRoutes=[];
+  for(const slug of ['pulse-azimuth','arithmos']){
+   const context=await browser.newContext({viewport:{width:393,height:852}});const page=await context.newPage();
+   await page.goto(pathToFileURL(resolve(root,`brands/${slug}.html`)).href,{waitUntil:'networkidle'});
+   for(const img of await page.locator('img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());}
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),393);
+   assert(await page.locator('h1').innerText());
+   await page.getByRole('link',{name:'Back to the portfolio',exact:true}).click();
+   assert(page.url().endsWith('#brands'));
+   report.projectRoutes.push({slug,images:'loaded',overflow:false,returnLink:'passed'});await context.close();
+  }
  }
  await writeFile(resolve(output,'checks.json'),JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify({browser:report.browser,viewports:report.viewports.length,interactions:report.interactions,output}));

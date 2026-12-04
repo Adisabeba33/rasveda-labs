@@ -1,3 +1,43 @@
+# Current visual review — Milestone03
+
+4 December2026. Owner approved the preceding Hero screenshot; its actual source
+and styles are preserved, with only the factual project count9→11 allowed.
+M03 implements the asymmetric portfolio and working Azimuth/Arithmos pages.
+
+## Comparison and corrections
+
+| Area | Result | Remaining difference |
+| --- | --- | --- |
+| Order/hierarchy | Wide Azimuth; Breaker/Arithmos; SŌMA/PULSE, then six additional projects | Extra projects extend beyond five-item reference as required |
+| Layout | Hairline image panels, individual photography, live serif names/categories/actions | Generated compass/brick/glass/device detail differs in microgeometry |
+| Heading | Enlarged serif/italic title and adjusted lower spacing against1024px reference | Exact raster font and lighting not asserted identical |
+| Arithmos | Real PWA demo rendered; actual screenshot supports illustrative phone mockup | Uses truthful current UI instead of concept graph; public demo URL not verified |
+| Facts | Software categories and small real stages; no physical manufacturing claim | Deeper old case copy/count audit remains M05 |
+| Tablet fix | Explicit card width prevents aspect-ratio/min-height inflating tracks at768px | None observed in tested matrix |
+| Hero regression | Exact M02 source/style guard and tight JPEG pixel tolerance pass | Tiny compositor/JPEG differences measured, not falsely called byte-identical |
+| Mobile | Readable one-column portfolio fallback with all11 links | Six-screen mobile reconstruction remains M04 |
+
+## Evidence
+
+Actual unscaled screenshots in screenshots/m03/: home/portfolio at1440,1920,
+393,430 plus normalized1024 and full-height selected-work captures. Dimensions
+and hashes in m03-screenshot-manifest.json. First-five captures include real HTML
+hero and portfolio, not generated page mockups. Image concepts are separate files.
+
+11 viewport/height pairs pass: no overflow or asset/font/script failure. All11
+exhibit images decode. Menu focus/Tab/Escape, skip link, portfolio action, reduced
+motion, no-JS fallback and both new route returns pass.239 local references in13
+HTML files pass.42 baseline files unchanged; all9 original cases and brand files
+preserved; legacy URLs retained. Actual measurements in screenshots/m03/checks.json.
+
+Rendered file:// source at exact viewports; independent managed HTTP preview
+also verifies actual portfolio, Arithmos route and return. No Vercel/Lighthouse or
+physical-phone result claimed. MILESTONE-03.md gives scope/provenance/limitations.
+
+---
+
+# Historical M02 review (retained)
+
 # Current visual review — Milestone02
 
 4 December2026. Header/hero implemented and reviewed against both primary

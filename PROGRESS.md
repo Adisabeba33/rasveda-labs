@@ -1,3 +1,58 @@
+# Current progress — Milestone03
+
+4 December2026 (America/New_York). Branch redesign/obsidian-luxury; draft PR35.
+Owner approved M02 Hero screenshot. M03 desktop portfolio and scoped QA complete;
+M04 full mobile and M05 common product-page work remain. Production unchanged.
+Previous stable checkpoint:98b4c11aa22a7af589c4b4642fdde3577705734b.
+Latest verified M03 source commit: recorded in the next checkpoint update.
+
+## Implemented / files
+
+index.html now contains11 individual photographic project exhibitions in the
+reference hierarchy; philosophy moved below portfolio without losing its content.
+Approved hero/header source/styles preserved except factual count11. All original
+URLs retained in footer directory,9 original cases unchanged. Added two real
+Azimuth/Arithmos routes with current facts and real interface material.
+
+Ten generated scenes/30 responsive WebPs and original Duke&Lume artwork; genuine
+Arithmos synthetic-demo screenshot and original Azimuth Android-renderer image.
+New portfolio/product styles, catalog/provenance/asset/screenshot manifests,
+original portfolio archive, M03 report, updated audit/plan/review and README.
+Updated QA checks approved Hero, all11 images and new routes across11 sizes.
+
+## Verification
+
+239 local references in13 HTML files pass;42 baseline files unchanged; all9 case
+sources, original marks/favicon/CNAME/workflow preserved. Approved home.css and
+main.js are identical to M02. Hero markup allows only the factual9→11 counter.
+11 viewport/height pairs pass: no overflow, failed asset/font/page checks. All11
+exhibit images decode. Keyboard/menu/focus/Escape, real anchors, reduced motion,
+no-JS fallback and both new route returns pass. HTTP preview also checked.
+Actual screenshots at1440/1920/393/430 plus full selected-work1024/1440/1920.
+JPEG/compositor tolerance is documented; Hero is not falsely claimed encoded-byte
+identical. Syntax and git diff --check pass. No Lighthouse/physical-phone claim.
+
+## Findings / remaining differences
+
+Arithmos PWA beta0.6.0 is separate from the early native Flutter foundation;
+actual unchanged PWA source rendered in synthetic demo, no personal data.
+No verified public PWA URL, so no fabricated Demo action. Azimuth still has no
+route recording/return navigation claimed. Old case feature/count drift remains
+for M05; old Breaker five-stage count is not repeated in new homepage copy.
+Generated material/microgeometry differs from references. Software stage/category
+labels are factual additions. Full mobile six-screen layout remains M04.
+
+## Next concrete task
+
+M04 Mobile Experience: categories/art, compact featured grid, How We Build rows,
+R/glass-cube scene and mountain closing/footer, all real links. Preserve approved
+Desktop Hero and existing11 project routes. Use external QA runtime and write
+new m04 captures; keep m01/m02/m03 evidence. Update HANDOFF and PR35.
+
+---
+
+# Historical M02 progress (retained)
+
 # Current progress — Milestone02
 
 4 December2026 (America/New_York). Branch redesign/obsidian-luxury; draft PR35.

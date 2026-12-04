@@ -1,3 +1,30 @@
+# Current M03 content update —4 December2026
+
+All11 project READMEs freshly read; source blob SHAs saved in
+m03-source-evidence.json. Current portfolio now contains11 working local product
+routes, including the two requested additions. Original9 case-study sources stay
+unchanged; their deeper feature/count audit remains M05. No stale numeric feature
+count was copied into the new visual portfolio.
+
+Arithmos has TWO distinct tracks. Its root README still describes the native
+Flutter foundation, but preview/README.md and actual preview/dist modules implement
+personal PWA beta0.6.0. Rendered the actual unchanged browser source in synthetic
+demo mode and captured its real interface. Current Arithmos label is Personal PWA
+beta / native foundation in development. Earlier statements below about absent
+native financial modules do not mean the separate PWA has no financial interface.
+No public PWA URL was verified, so no fake live-demo button is created.
+
+Azimuth remains Android development software with no route recording/return
+navigation claimed. Real Android-renderer material is captioned design-demo with
+simulated bearing. Pulse Breaker has newer0.5.1 source notes; its legacy case's
+five-stage count is flagged for M05 correction, not repeated in new homepage copy.
+Daybreak is neutrally labeled personal planning; Quantara stays in development.
+Legacy external destinations all remain in the compact footer project directory.
+
+---
+
+# Historical M01 audit (retained)
+
 # Portfolio and truthfulness audit
 
 M01: source inventory, not a fresh certification of every product's implementation.

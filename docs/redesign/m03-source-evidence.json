@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-04 America/New_York",
+  "sources": [
+    {
+      "repository": "Adisabeba33/pulse-azimuth-",
+      "path": "README.md",
+      "sha": "90174c3e8038187d84d36a9e7e2722dc697363ba"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "README.md",
+      "sha": "a94504fed2bea0a82ca90d87fd8b5668aba0837e"
+    },
+    {
+      "repository": "Adisabeba33/PulseBreaker",
+      "path": "README.md",
+      "sha": "0e907d68eaf039c0dc21985d21b2fc6a95920b49"
+    },
+    {
+      "repository": "Adisabeba33/talkie-pulse-",
+      "path": "README.md",
+      "sha": "186573c21c56b47fdf70a30adf36bd82693702a4"
+    },
+    {
+      "repository": "Adisabeba33/Soma",
+      "path": "README.md",
+      "sha": "c698b80a40ba0161170a7ed1238af014a06c683e"
+    },
+    {
+      "repository": "Adisabeba33/Ingredients.help",
+      "path": "README.md",
+      "sha": "c13427c07611216dd35aeb80ae4f3cdaf9e85e1a"
+    },
+    {
+      "repository": "Adisabeba33/Daybreak",
+      "path": "README.md",
+      "sha": "745da52f1749379f69ac9762b5b2f77560079586"
+    },
+    {
+      "repository": "Adisabeba33/lezzgo2",
+      "path": "README.md",
+      "sha": "341dae730ebda3960893efe7951042ee314666c9"
+    },
+    {
+      "repository": "Adisabeba33/Quantara",
+      "path": "README.md",
+      "sha": "e7512170afaf91c03b8ea4645a1ba040178df36a"
+    },
+    {
+      "repository": "Adisabeba33/name-laboratory",
+      "path": "README.md",
+      "sha": "d56d01b961329f530bad4515d3a268d3a9590812"
+    },
+    {
+      "repository": "Adisabeba33/Duke-lume",
+      "path": "README.md",
+      "sha": "83cc3140f8d9dd6b2373b7ea3a19628a2975ec4b"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/README.md",
+      "sha": "184fb5645231307ec256217b551931e9e8cfdfb1"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/index.html",
+      "sha": "0c1324df563566012f6d6e147d4b2c3ee52dc4f0"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/app.mjs",
+      "sha": "40997af381389e631420a935b901382dcf8e7c44"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/cost.mjs",
+      "sha": "350602b34ae431b13bd5f13e11f784f9aec0778f"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/icons.mjs",
+      "sha": "db8739a3e49c582eacdb4df788e6359ed4bbd562"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/living-view.mjs",
+      "sha": "b2035ad68212a92b2c6bee1fdbfa0cc3b8771443"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/model.mjs",
+      "sha": "fe40a5e083056bea8ece5aed1b923bfd809b9f95"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/storage.mjs",
+      "sha": "1089511af6aa9e41303dba7eeda06023422f48cc"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/style.css",
+      "sha": "03106d35a2ed0131b274eb29b1a1dd93d9d5316d"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/views.mjs",
+      "sha": "17c55d06385ab661d72eef72358ae21581f10360"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/dist/icon.svg",
+      "sha": "74ae86c1124c3b0cc5a7ba93d9ad62159e436214"
+    }
+  ]
+}

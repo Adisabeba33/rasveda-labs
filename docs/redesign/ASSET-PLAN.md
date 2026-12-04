@@ -1,3 +1,17 @@
+# Current M03 artwork state
+
+Ten separate product scenes and30 responsive WebPs are now implemented, with
+original Duke&Lume art as the11th product's image. product-asset-manifest.json and
+PRODUCT-IMAGE-PROMPTS.md record provenance. Genuine Arithmos demo PNG and original
+Azimuth Android-renderer preview support new product pages. Decorative phone/
+compass/radio images are software visualizations and never labeled screenshots.
+Hero source and official original logos remain unchanged. Six category images
+remain for M04; broader product galleries remain M05.
+
+---
+
+# Historical M01 asset plan (retained)
+
 # Artwork preparation and provenance
 
 M01 prepares four primary decorative candidates and12 responsive WebP derivatives.

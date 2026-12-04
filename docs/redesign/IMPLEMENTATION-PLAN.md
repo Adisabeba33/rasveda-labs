@@ -16,18 +16,17 @@ publication is necessary to establish the design foundation.
 
 ## Current state and next concrete task
 
-M01 screenshot blocker resolved on4 December2026; four exact-size captures saved.
-M02 header/hero implemented, screenshots and browser QA pass; owner acceptance of
-fine visual differences remains pending. See MILESTONE-02.md and VISUAL-REVIEW.md.
+M01 exact-size captures resolved. Owner approved M02 hero screenshot. M03 portfolio
+implemented:11 individual exhibitions,30 responsive art derivatives, two working
+new product routes, factual Arithmos PWA/native distinction. Source and screenshot
+checks protect approved Hero and original9 case-study files.
 
-M03: build the desktop asymmetric portfolio using the approved reference. Create
-separate product artwork, start with Azimuth full width and the paired Breaker /
-Arithmos and SŌMA / PULSE rows, then retain the remaining six existing projects.
-Verify current product source before rewriting copy; preserve case-study URLs,
-all original section anchors, and originals in assets/. Add Azimuth/Arithmos
-entries only with factual development labels and real destinations. Update total
-to11 only when both entries exist. Capture1440/1920 and mobile regressions again.
-No production release. Full mobile/product-page work remains M04/M05.
+Next is M04 Mobile Experience: reproduce the six reference screens' mobile content
+structure, separate category artwork, compact featured-project grid, How We Build
+rows with glass-cube sculpture, and mountain closing/contact/footer. Preserve the
+approved desktop header/hero. Mobile draft currently uses a readable single-column
+portfolio fallback, not the finished six-screen design. All real project links and
+source facts remain binding. No production release; product-shell work is M05.
 
 ## Content and image dependencies
 

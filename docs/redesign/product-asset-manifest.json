@@ -1,0 +1,290 @@
+[
+  {
+    "path": "public/images/obsidian/products/azimuth-640.webp",
+    "width": 640,
+    "height": 213,
+    "bytes": 28212,
+    "sha256": "e7ed16811e7a0fab9c431a5832c1749e3ba415c2bb76d5d33fddd746d2fea887",
+    "source": "exec-d001eece-3341-4b3c-80ee-0f023de9ecb8.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/azimuth-1200.webp",
+    "width": 1200,
+    "height": 400,
+    "bytes": 75094,
+    "sha256": "9586badb38e3ddc0deefd0ad7d4837731b58bf902e46b5b3af3c1a1b4bd6be27",
+    "source": "exec-d001eece-3341-4b3c-80ee-0f023de9ecb8.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/azimuth-1920.webp",
+    "width": 1920,
+    "height": 640,
+    "bytes": 147728,
+    "sha256": "7bc9d39a0884ac5041ab32afead99437000b144a7edcbc3296ba06aa2f870349",
+    "source": "exec-d001eece-3341-4b3c-80ee-0f023de9ecb8.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/breaker-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 12270,
+    "sha256": "597d90a91a057c1d6ee376238aef540fbd163e0cec370471393e6081a479f76f",
+    "source": "exec-6de49fe0-1a02-4ce7-9018-6d15da2d36de.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/breaker-960.webp",
+    "width": 960,
+    "height": 436,
+    "bytes": 37548,
+    "sha256": "41658f09e483c1343dcd592420764c25679f1dbf272c9c6c6b9e5adc7f120243",
+    "source": "exec-6de49fe0-1a02-4ce7-9018-6d15da2d36de.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/breaker-1440.webp",
+    "width": 1440,
+    "height": 654,
+    "bytes": 71792,
+    "sha256": "ade9a158d52bae23bee0b227be49f53a0860ec903cae2f7a9655d6c4184c7bab",
+    "source": "exec-6de49fe0-1a02-4ce7-9018-6d15da2d36de.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/soma-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 19764,
+    "sha256": "6c93ec448d162790fd4f09800b4e929251c96551c7e80d2df24601e8fc1e5257",
+    "source": "exec-dc2c2b39-d2fc-40bf-ab3c-4f5eeb960e41.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/soma-960.webp",
+    "width": 960,
+    "height": 437,
+    "bytes": 61126,
+    "sha256": "c2aff580277de13cd860d357801d1b7b791874ed5397f6742a228367bd10b6a6",
+    "source": "exec-dc2c2b39-d2fc-40bf-ab3c-4f5eeb960e41.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/soma-1440.webp",
+    "width": 1440,
+    "height": 655,
+    "bytes": 113752,
+    "sha256": "bdf77211b6ac9dbaf7b293409cfbbe65fe016ba5102c28d6616212bb582f3419",
+    "source": "exec-dc2c2b39-d2fc-40bf-ab3c-4f5eeb960e41.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/pulse-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 11246,
+    "sha256": "d638d322720b98af36cfc261dea8daa2757a8d5b452e7556e30747dfeaa675e0",
+    "source": "exec-9377b7bf-88b1-4d11-a7b9-f01c940e7894.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/pulse-960.webp",
+    "width": 960,
+    "height": 437,
+    "bytes": 32256,
+    "sha256": "f21d65a7106e273349d5725a47d29887b947f659cef51ba160de897b46e25f24",
+    "source": "exec-9377b7bf-88b1-4d11-a7b9-f01c940e7894.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/pulse-1440.webp",
+    "width": 1440,
+    "height": 655,
+    "bytes": 58722,
+    "sha256": "e68fb3aa83fb91ec36fc7fa61d5308872b1cc997a52e0b9523c2331ab4ee5cdf",
+    "source": "exec-9377b7bf-88b1-4d11-a7b9-f01c940e7894.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/ingredients-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 13766,
+    "sha256": "7002ac16b3beeef6bb4683e6edd454210a0927715bb8d3b0399f28e0f81fb9a9",
+    "source": "exec-00a61219-48a7-4760-95a5-77b7e252450d.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/ingredients-960.webp",
+    "width": 960,
+    "height": 437,
+    "bytes": 39528,
+    "sha256": "38914a1aa07d363018ba04805221cc037a4334441fa557b0bf6f0780882dbbe7",
+    "source": "exec-00a61219-48a7-4760-95a5-77b7e252450d.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/ingredients-1440.webp",
+    "width": 1440,
+    "height": 655,
+    "bytes": 70874,
+    "sha256": "4f0a44356195e1a015e44318fa1474d17f2364f9a301fc56ac9f45c19c960693",
+    "source": "exec-00a61219-48a7-4760-95a5-77b7e252450d.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/lezzgo2-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 18276,
+    "sha256": "a780657f384df23a6f83f7e0dce88ce041b8a5ef2b1bf778ad9b62d2f18b78dc",
+    "source": "exec-36d6ef3c-0eff-41f9-b69e-30723c14c39f.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/lezzgo2-960.webp",
+    "width": 960,
+    "height": 437,
+    "bytes": 54096,
+    "sha256": "6adeb60b1def8d0972ce91c6a203f7493c2dc7055dcbbcb7789b676bc29bb4ee",
+    "source": "exec-36d6ef3c-0eff-41f9-b69e-30723c14c39f.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/lezzgo2-1440.webp",
+    "width": 1440,
+    "height": 655,
+    "bytes": 98708,
+    "sha256": "4d5e7afb7bb31a7272c3b87499920dc13076bb9ddfd724e3ae92dc3affebc43d",
+    "source": "exec-36d6ef3c-0eff-41f9-b69e-30723c14c39f.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/daybreak-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 14732,
+    "sha256": "02427ab24fabebab2aa08d170abce9bd80e4669cfb5e732de5da69162585dc64",
+    "source": "exec-a1e89f63-da8c-4db5-9c95-7d18837e721f.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/daybreak-960.webp",
+    "width": 960,
+    "height": 437,
+    "bytes": 46382,
+    "sha256": "6d0762b52f8916bcdb1cbff754bfbfeb0ea4cabe941766eac08d13c799e37f2a",
+    "source": "exec-a1e89f63-da8c-4db5-9c95-7d18837e721f.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/daybreak-1440.webp",
+    "width": 1440,
+    "height": 655,
+    "bytes": 90214,
+    "sha256": "9954b9ad86b19abbad449c166ce95071e326f551e8405d5948329589d184ae7d",
+    "source": "exec-a1e89f63-da8c-4db5-9c95-7d18837e721f.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/quantara-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 10454,
+    "sha256": "7975f53ff8f6910ad28d085af7ca21565fe48b4b05d73ab592ef74d3ed73d226",
+    "source": "exec-57acd04d-ab66-4389-884a-50ae975b38ea.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/quantara-960.webp",
+    "width": 960,
+    "height": 437,
+    "bytes": 33340,
+    "sha256": "247eab94306fa05c9f94e47e6d78624fbadf8102f676e7194585e0f9801e1b0f",
+    "source": "exec-57acd04d-ab66-4389-884a-50ae975b38ea.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/quantara-1440.webp",
+    "width": 1440,
+    "height": 655,
+    "bytes": 64526,
+    "sha256": "0495bb2825fcb3fc9918dde4f9e18502f66968aa2150749921030ce2fc4c0270",
+    "source": "exec-57acd04d-ab66-4389-884a-50ae975b38ea.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/sianelara-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 12432,
+    "sha256": "27bf20bff52f32457efeba277a9cfd9600de598e4c4365bd6070900f288bb56a",
+    "source": "exec-de49a81f-c33a-4e65-8269-27105362df5a.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/sianelara-960.webp",
+    "width": 960,
+    "height": 436,
+    "bytes": 36338,
+    "sha256": "2153f579ee5368b8eb047e721ddac1e818da85109b76905b7c243806107047f3",
+    "source": "exec-de49a81f-c33a-4e65-8269-27105362df5a.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/sianelara-1440.webp",
+    "width": 1440,
+    "height": 653,
+    "bytes": 68912,
+    "sha256": "091ed08279c1866c5cc7a5f6d8cb1dd1ec7642ba831daed2436c6195524acf09",
+    "source": "exec-de49a81f-c33a-4e65-8269-27105362df5a.png",
+    "role": "conceptual decorative product visualization; not a screenshot"
+  },
+  {
+    "path": "public/images/obsidian/products/arithmos-480.webp",
+    "width": 480,
+    "height": 218,
+    "bytes": 12968,
+    "sha256": "c46c00d3ead96aac574820a17c6b292e76b724286bfc5e5e9e94967d91eafbcd",
+    "source": "exec-135ac87a-2950-4a29-a89d-ffc1dc78e689.png",
+    "role": "illustrative phone mockup based on actual synthetic-demo interface"
+  },
+  {
+    "path": "public/images/obsidian/products/arithmos-960.webp",
+    "width": 960,
+    "height": 437,
+    "bytes": 40010,
+    "sha256": "3fcf5c60df85431de9026c885b196ffda67efe51ad81a9ee61338a7ee248011a",
+    "source": "exec-135ac87a-2950-4a29-a89d-ffc1dc78e689.png",
+    "role": "illustrative phone mockup based on actual synthetic-demo interface"
+  },
+  {
+    "path": "public/images/obsidian/products/arithmos-1440.webp",
+    "width": 1440,
+    "height": 655,
+    "bytes": 74298,
+    "sha256": "9dfdaaea146ec27f52cc764da1258c3db04a171d518414350f01ebe89464efc2",
+    "source": "exec-135ac87a-2950-4a29-a89d-ffc1dc78e689.png",
+    "role": "illustrative phone mockup based on actual synthetic-demo interface"
+  },
+  {
+    "path": "public/images/obsidian/products/arithmos-real-demo.png",
+    "width": 786,
+    "height": 1704,
+    "bytes": 344073,
+    "sha256": "f2aeed5df8be7ffdb890c828f13a2a9a9436243b3f309fd29caa640d248e42d7",
+    "source": "Adisabeba33/arithmos preview/dist actual renderer; synthetic memory-only demo",
+    "role": "genuine browser screenshot; not generated"
+  },
+  {
+    "path": "assets/azimuth-android-design-demo.webp",
+    "width": 768,
+    "height": 1664,
+    "bytes": 185766,
+    "sha256": "ff1176e2727f1daf2883a449c4f4f0001f625c444159271d4d70d10a30b50520",
+    "source": "https://pulse-azimuth.vercel.app/assets/compass-preview-0.6.3.webp",
+    "role": "actual Android renderer in explicitly simulated Design demo mode"
+  }
+]

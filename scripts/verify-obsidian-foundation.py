@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check approved M02 scope, inherited content/assets, local routes and CSS URLs."""
+"""Check approved M03 scope, inherited content/assets, local routes and CSS URLs."""
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
@@ -15,7 +15,7 @@ errors = []
 checked = 0
 baseline = json.loads((BASE / 'baseline-files.json').read_text())
 # Explicit M02 edits; all other inherited files must stay byte-identical.
-intentional = {'HANDOFF.md', 'index.html', 'scripts/main.js'}
+intentional = {'HANDOFF.md', 'README.md', 'index.html', 'scripts/main.js'}
 for name, digest in baseline.items():
     if name in intentional:
         continue
@@ -27,10 +27,13 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.path, self.links, self.ids = path, [], set()
+        self.destinations = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if 'id' in attrs:
             self.ids.add(attrs['id'])
+        if 'href' in attrs:
+            self.destinations.append(attrs['href'])
         for attr in ('href', 'src'):
             if attr in attrs:
                 self.links.append(attrs[attr])
@@ -57,21 +60,30 @@ def check(source, href):
     elif url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
         errors.append(f'Missing anchor {source.relative_to(ROOT)}: {href}')
 
-# The entire original post-hero document is preserved, including all nine projects,
-# case-study URLs, footer, and the original section IDs used by deep links.
-original = subprocess.check_output([
-    'git', 'show', '4ce958504fc22848e94624a4c9419fb5f9ad2997:index.html'
-], cwd=ROOT, text=True)
+# Protect the owner-approved M02 header/hero, allowing only the factual project count.
+original = subprocess.check_output(['git','show','4ce958504fc22848e94624a4c9419fb5f9ad2997:index.html'], cwd=ROOT, text=True)
+m02 = subprocess.check_output(['git','show','98b4c11aa22a7af589c4b4642fdde3577705734b:index.html'], cwd=ROOT, text=True)
 current = (ROOT / 'index.html').read_text()
-marker = '    <!-- PHILOSOPHY -->'
-if original[original.index(marker):] != current[current.index(marker):]:
-    errors.append('Inherited post-hero HTML changed unexpectedly')
+header = '  <header class="site-header"'
+old_top = m02[m02.index(header):m02.index('    <!-- PHILOSOPHY -->')]
+new_top = current[current.index(header):current.index('    <!-- SELECTED WORK')]
+if old_top.replace('<dt>9</dt><dd>Projects', '<dt>11</dt><dd>Projects') != new_top:
+    errors.append('Approved header/hero changed beyond project count')
+for name in ['styles/obsidian/home.css','scripts/main.js']:
+    saved = subprocess.check_output(['git','show','98b4c11aa22a7af589c4b4642fdde3577705734b:'+name], cwd=ROOT)
+    if saved != (ROOT/name).read_bytes(): errors.append('Approved M02 file changed: '+name)
+# Main philosophy/approach/contact copy is moved, not rewritten.
+philosophy = original[original.index('    <!-- PHILOSOPHY -->'):original.index('    <!-- BRANDS -->')]
+if philosophy not in current: errors.append('Original philosophy HTML changed')
+remaining = original[original.index('    <!-- APPROACH -->'):original.index('  </main>')]
+if remaining not in current: errors.append('Original approach/contact HTML changed')
+
 old_page = Page(ROOT / 'index.html')
 old_page.feed(original)
 new_page = pages[(ROOT / 'index.html').resolve()]
 if not old_page.ids <= new_page.ids:
     errors.append('Original homepage anchor removed')
-for href in set(old_page.links):
+for href in set(old_page.destinations):
     if urlsplit(href).netloc in {'fonts.googleapis.com', 'fonts.gstatic.com'}:
         continue  # Home fonts are now served locally.
     if href not in new_page.links:
@@ -83,9 +95,9 @@ for path, p in pages.items():
 for path in sorted((ROOT / 'styles').rglob('*.css')):
     for match in re.finditer(r'''url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)''', path.read_text()):
         check(path, next(value for value in match.groups() if value is not None).strip())
-for entry in json.loads((BASE / 'asset-manifest.json').read_text()):
+for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()):
     path = ROOT / entry['path']
     if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != entry['sha256']:
         errors.append(f'Artwork manifest mismatch: {entry["path"]}')
-print(json.dumps({'baseline_files_preserved': len(baseline)-len(intentional), 'intentional_baseline_updates': sorted(intentional), 'post_hero_html_preserved': True, 'html_pages':len(pages), 'local_references_checked':checked, 'errors': errors}, indent=2))
+print(json.dumps({'baseline_files_preserved': len(baseline)-len(intentional), 'intentional_baseline_updates': sorted(intentional), 'approved_hero_preserved': True, 'legacy_case_studies_preserved': 9, 'html_pages':len(pages), 'local_references_checked':checked, 'errors': errors}, indent=2))
 sys.exit(bool(errors))

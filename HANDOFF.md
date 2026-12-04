@@ -1,3 +1,108 @@
+# CURRENT — Obsidian Luxury Edition / Milestone03
+
+Updated4 December2026 (America/New_York). Read this section, PROGRESS.md and
+MILESTONE-03.md. Owner approved M02 Hero screenshot; keep it unchanged. One
+primary milestone per session. Branch redesign/obsidian-luxury, draft PR35.
+Previous stable checkpoint98b4c11aa22a7af589c4b4642fdde3577705734b.
+Latest verified M03 source commit: recorded in the next checkpoint update.
+Recovery backup/pre-obsidian-2026-12-03 still points to original4ce9585.
+No production deployment/main merge/domain change before final owner approval.
+
+## Current implementation
+
+Header/Hero remains M02 with only a factual9→11 project count. The portfolio now
+follows Hero, before the preserved philosophy section. Five selected projects use
+the exact requested hierarchy: Azimuth wide; Breaker/Arithmos; SŌMA/PULSE. Six more
+individual image-led exhibitions keep Ingredients, Daybreak, LezzGo2, Quantara,
+Sianelara, Duke&Lume. Original9 case files/styles/marks stay byte-identical. All old
+IDs survive; games now belongs to the Breaker article. All legacy external URLs
+stay in the compact footer directory; new Azimuth/Arithmos links are added.
+
+New styles/obsidian/portfolio.css and product.css are isolated from approved home
+styles. M03 desktop heading was optically tuned. Tablet overflow caused by min-
+height/aspect-ratio inflating auto item width was fixed with explicit100% width.
+Mobile is currently a legible one-column fallback; do NOT call it finished M04.
+
+Ten product scenes were generated separately and optimized to30 responsive WebPs.
+Duke&Lume uses an original painting, no generated replacement. Source/reference/
+role/hash inventory: product-asset-manifest.json, PRODUCT-IMAGE-PROMPTS.md. Official
+assets were not recolored/replaced. Compass/radio/phone imagery is software
+visualization, not hardware manufacturing or a real screenshot claim.
+
+## New routes and source discovery
+
+brands/pulse-azimuth.html and brands/arithmos.html are functioning product pages,
+not dead links. Current features/status, actual interface images, meaningful
+available actions and return links are present. Their common/full M05 shell and
+larger galleries are future work. No fake store, demo, reel or social links.
+
+Arithmos root README describes NATIVE foundation, while preview/README.md and
+preview/dist implement personal PWA beta0.6.0. Both tracks are now distinguished.
+Unchanged PWA modules were fetched via GitHub and rendered in a locally routed
+Playwright fixture; entered only its synthetic memory-only demo, not a real vault.
+Actual screenshot: public/images/obsidian/products/arithmos-real-demo.png. Its
+illustrative phone scene uses that image as input and is captioned as a mockup.
+Source blob SHAs and demo text: m03-source-evidence.json/arithmos-demo-evidence.json.
+The scratch arithmos-capture.mjs helper and downloaded modules are in qa-runtime;
+no private source modules or real financial data were copied into public site.
+No public PWA URL verified; the project page offers actual interface/contact only.
+
+Azimuth real image was copied from its distribution-site compass-preview-0.6.3.
+Caption says Android renderer / Design demo / simulated bearing. Route recording
+and return guidance are not shipped claims. All11 project READMEs were freshly
+read, but legacy case content is preserved for M05 audit. In particular, Breaker
+old case mentions five stages while current README0.5.1 covers newer campaign;
+do not copy outdated counts. Daybreak/Quantara code-claim audit still pending.
+
+## QA / screenshots
+
+239 local references /13 HTML files pass.42 baseline files byte-identical after
+explicit README/index/main.js/HANDOFF exceptions. M02 home.css/main.js checked
+exactly, header/hero markup checked except factual counter. All9 original cases
+remain exact. Philosophy/approach/contact source and original links/IDs retained.
+Original main portfolio source is archived in docs/redesign/archive/.
+
+Playwright QA passes11 viewport/height pairs, no overflow/assets/font/page errors;
+all11 exhibition images decode. Menu/focus/Tab/Escape, skip link, navigation,
+reduced motion, no-JS fallback and both new project route returns pass. Separate
+managed HTTP preview also verified Arithmos and the11-item return directory.
+Screenshots use actual local source via file://; they are not Vercel/Lighthouse.
+Actual viewports1440/1920/393/430 and normalized first-five full-height selected-
+work images1024/1440/1920 live under screenshots/m03/. M03 screenshot manifest
+records dimensions/hashes. Full-page+clip captures are needed to include the tall
+featured composition; viewport-only capture clips silently to viewport height.
+
+Hero JPEG checks permit mean channel delta<0.1/255 and fraction>16-delta pixels
+<0.0002 due tiny compositor/JPEG rounding, while strict source guards prevent real
+approved-design changes. Measured values are in m03/checks.json. Encoded bytes
+are not asserted identical. Node syntax, asset hash checks and whitespace pass.
+QA runtime remains external playwright-core1.65.2/@sparticuz/chromium158.0.0.
+Default scripts/qa-obsidian.mjs output now m03; --foundation remains m01. For M04,
+change output deliberately and retain older evidence. No frontend deps added.
+
+## Next concrete task
+
+M04 Mobile Experience: reproduce category grid with6 separate artworks, compact
+featured-project composition, How We Build compact rows with glass R cube, and
+mountain What's Next/contact/footer. Base cube/mountain art exists from M01.
+Keep approved Desktop Hero,11 working routes/URLs and truthful stages. No further
+unrequested products. All contact/social/reel actions need real destinations.
+Product unification/galleries/case-copy audits are M05; motion M06; full QA and
+Vercel Preview with measured Lighthouse M07. Final production requires approval.
+
+## Sync and recovery
+
+Use connected GitHub blob/tree/commit/ref tools; direct shell push has no token.
+Compare remote tree to git write-tree, lease-check prior branch SHA, fetch and
+update only our clean matching branch. Do not force over concurrent changes.
+Managed preview uses ignored dist/.openai config; sync source there before HTTP
+review. No secondary HTTP server needed for screenshot QA. Preserve backup/main/
+CNAME/Pages workflow. Update PR35 to cumulative actual scope, keep it draft.
+
+---
+
+# Historical handoffs (retained)
+
 # CURRENT — Obsidian Luxury Edition / Milestone02
 
 Updated4 December2026 (America/New_York). Read this section, PROGRESS.md and

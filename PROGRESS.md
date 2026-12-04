@@ -4,7 +4,7 @@
 Mobile homepage compositions implemented and verified. Product Screen03/common
 shell remains explicitly M05. Production/main/domain unchanged.
 Previous stable checkpoint:335c477afba6dfb22bd78e8887a42d7c932031c7.
-Latest verified M04 source commit: recorded in the next checkpoint update.
+Latest verified M04 source commit: 7181e6a8ce1e8fe1b26951f86bc7cb849ac97eab.
 
 ## Implemented / files / verification
 

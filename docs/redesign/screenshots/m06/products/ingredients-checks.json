@@ -1,0 +1,68 @@
+{
+  "browser": "158.0.8127.0",
+  "transport": "Actual file:// static source; HTTP preview checked separately",
+  "pages": [
+    {
+      "slug": "ingredients",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    }
+  ],
+  "interactions": [
+    "ingredients: real image viewer, keyboard/Escape/focus restoration",
+    "ingredients: menu and return to eleven projects"
+  ],
+  "noJavaScript": [
+    {
+      "slug": "pulse-azimuth",
+      "story": "accessible",
+      "imageLink": "native file link where available",
+      "overflow": false
+    },
+    {
+      "slug": "arithmos",
+      "story": "accessible",
+      "imageLink": "native file link where available",
+      "overflow": false
+    },
+    {
+      "slug": "pulse-breaker",
+      "story": "accessible",
+      "imageLink": "native file link where available",
+      "overflow": false
+    },
+    {
+      "slug": "soma",
+      "story": "accessible",
+      "imageLink": "native file link where available",
+      "overflow": false
+    }
+  ]
+}

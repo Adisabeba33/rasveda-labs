@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-04 America/New_York",
+  "sources": [
+    {
+      "repository": "Adisabeba33/pulse-azimuth-",
+      "path": "README.md",
+      "sha": "90174c3e8038187d84d36a9e7e2722dc697363ba"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "README.md",
+      "sha": "a94504fed2bea0a82ca90d87fd8b5668aba0837e"
+    },
+    {
+      "repository": "Adisabeba33/PulseBreaker",
+      "path": "README.md",
+      "sha": "0e907d68eaf039c0dc21985d21b2fc6a95920b49"
+    },
+    {
+      "repository": "Adisabeba33/talkie-pulse-",
+      "path": "README.md",
+      "sha": "186573c21c56b47fdf70a30adf36bd82693702a4"
+    },
+    {
+      "repository": "Adisabeba33/Soma",
+      "path": "README.md",
+      "sha": "c698b80a40ba0161170a7ed1238af014a06c683e"
+    },
+    {
+      "repository": "Adisabeba33/Ingredients.help",
+      "path": "README.md",
+      "sha": "c13427c07611216dd35aeb80ae4f3cdaf9e85e1a"
+    },
+    {
+      "repository": "Adisabeba33/Daybreak",
+      "path": "README.md",
+      "sha": "745da52f1749379f69ac9762b5b2f77560079586"
+    },
+    {
+      "repository": "Adisabeba33/lezzgo2",
+      "path": "README.md",
+      "sha": "341dae730ebda3960893efe7951042ee314666c9"
+    },
+    {
+      "repository": "Adisabeba33/Quantara",
+      "path": "README.md",
+      "sha": "e7512170afaf91c03b8ea4645a1ba040178df36a"
+    },
+    {
+      "repository": "Adisabeba33/name-laboratory",
+      "path": "README.md",
+      "sha": "d56d01b961329f530bad4515d3a268d3a9590812"
+    },
+    {
+      "repository": "Adisabeba33/Duke-lume",
+      "path": "README.md",
+      "sha": "83cc3140f8d9dd6b2373b7ea3a19628a2975ec4b"
+    },
+    {
+      "repository": "Adisabeba33/Quantara",
+      "path": "README.md",
+      "ref": "009f5d608a50fb8e746d6c6fad6c1d74329ecf1b",
+      "sha": "39f27ceeedc4cf452eebdc8b7fb8278766bae3cf"
+    },
+    {
+      "repository": "Adisabeba33/Daybreak",
+      "path": "src/views/MorningView.tsx",
+      "sha": "cc909351495ad2e1111f02396e54f44761fbbe5d"
+    },
+    {
+      "repository": "Adisabeba33/Daybreak",
+      "path": "src/lib/ai.ts",
+      "sha": "0a564b0788181f0f01e6bfc259a98ca0f46367a5"
+    },
+    {
+      "repository": "Adisabeba33/Daybreak",
+      "path": "src/views/DayView.tsx",
+      "sha": "626e6077efbe312d99e324d492b14ad2bf7c15f3"
+    },
+    {
+      "repository": "Adisabeba33/Quantara",
+      "path": "src/engines/state/engine.ts",
+      "sha": "24151000b106bd48732d3dce5010e09f34712cb3",
+      "ref": "009f5d608a50fb8e746d6c6fad6c1d74329ecf1b"
+    },
+    {
+      "repository": "Adisabeba33/Quantara",
+      "path": "src/engines/narrative/engine.ts",
+      "sha": "9c02b96ce04436344b489c8bd5be4f646227b765",
+      "ref": "009f5d608a50fb8e746d6c6fad6c1d74329ecf1b"
+    },
+    {
+      "repository": "Adisabeba33/pulse-azimuth-",
+      "path": "web/favicon.svg",
+      "sha": "be0fda2c642b67c8ef068ad5db54390d0fe3f797"
+    },
+    {
+      "repository": "Adisabeba33/arithmos",
+      "path": "preview/README.md",
+      "sha": "184fb5645231307ec256217b551931e9e8cfdfb1"
+    },
+    {
+      "path": "docs/visual-review/controls-unavailable-native-0.6.3.webp",
+      "sha": "9be88da051c4bdca7439852d8175fcfb7285eb26",
+      "repository": "Adisabeba33/pulse-azimuth-"
+    },
+    {
+      "path": "docs/visual-review/sensors-control-native-0.6.3.webp",
+      "sha": "fb074c5ffecb328fc156ea0cf5ffcfdcfffb7557",
+      "repository": "Adisabeba33/pulse-azimuth-"
+    }
+  ],
+  "limits": "Source inspection and documented status, not independent product runtime verification. Genuine UI captures are clearly captioned; no personal data used."
+}

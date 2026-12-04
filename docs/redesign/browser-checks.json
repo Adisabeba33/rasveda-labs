@@ -1,0 +1,122 @@
+[
+  {
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 1905,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/orbital-1200.webp",
+    "scrollWidth": 1905,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 1425,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/orbital-768.webp",
+    "scrollWidth": 1425,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 1265,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/orbital-768.webp",
+    "scrollWidth": 1265,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 1009,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/orbital-768.webp",
+    "scrollWidth": 1009,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 753,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/orbital-768.webp",
+    "scrollWidth": 753,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 430,
+      "height": 932
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 415,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/sphere-430.webp",
+    "scrollWidth": 415,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 414,
+      "height": 896
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 399,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/sphere-430.webp",
+    "scrollWidth": 399,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 393,
+      "height": 852
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 378,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/sphere-430.webp",
+    "scrollWidth": 378,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 375,
+      "height": 812
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 360,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/sphere-430.webp",
+    "scrollWidth": 360,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  },
+  {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "brokenEagerImages": [],
+    "clientWidth": 345,
+    "fontStatus": "loaded",
+    "imageSource": "http://127.0.0.1:4173/public/images/obsidian/hero/sphere-430.webp",
+    "scrollWidth": 345,
+    "title": "Obsidian Luxury — Foundation Review · Rasveda Labs"
+  }
+]

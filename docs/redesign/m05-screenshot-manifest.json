@@ -1,0 +1,212 @@
+[
+  {
+    "path": "docs/redesign/screenshots/m05/arithmos-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "be7641fda50a8bd78d86eff42894a5b5d7e486aa1fc6217b079e9f4806f9af14",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/arithmos-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "88ef25622bd74078bfe59c8fb04314bdd47a53aa7ff45bfdedc5498b53f5722f",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/arithmos-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d82935d32d0e87d760e78170b4f9014e55c184d6b3944b6c924115e31881fe8e",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/arithmos-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "6ee4a37f122687129cbb759e97356cb1d26412db5e9aa51668c5dd7e019fa1c2",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/daybreak-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d891694995e91741e8b0fb42e36fb64eebd50d9723717f3fc2708d7789012f71",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/daybreak-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "6f7a55c36b8122f8184af19d92e1f912388b2d82927fc15e770649fa6edd063b",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/dukelume-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "62a8daad9c3261cb6186cdb751d02221e01b2c192f9b1e6613344e1035a6835c",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/dukelume-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "7f14ab3b4c603cd5c34ad3a1402fd5842317cf0792068f08c20ad2b15a2d491c",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/ingredients-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "09767b845e6ab3a1b5bb207cc5454dcb4456d4535cebf21aa4857ed0d8ef7b60",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/ingredients-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "b993b51d26aad954b316654d11c2252505a99be10bc52a96c9d0ff507e6d02f5",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/lezzgo2-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "6d7bf555cb54dc2b914d06d2bff368fe498ba2b082a148f5e30216c0c91aefb2",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/lezzgo2-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "c861e4160571b27308dc29c4c850152d7e4f523abdd7d2a49fa029ec4cb0821e",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "11ab42acfbe842f4b729c2b2970dbc2bbe4a4884cd3bdb20edf88612a1dfa281",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "c87a267fddc1d99a3f22400645528e7ed310c2ce9a44bcac59f577f7c2510857",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-azimuth-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "d3ab47a9389bc18a3e38001f98de7eaaa9329497deb62a2a2c3722ff87859940",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-azimuth-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "e6155d6e35e9393f68664986a1e58dbb1b4546a7823acf9b2fae0da36cb0696e",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-azimuth-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "84464dd048cd235d76296b42f108da97c9b1c9f347a58894c7cd2a7d87676988",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-azimuth-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "82842dd8748ef382fe063abd7391f2dc05a8d3b94a77dffd60a532bcf8322f4c",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-azimuth-gallery-393.jpg",
+    "width": 393,
+    "height": 896,
+    "sha256": "887acfc415331cb03b974c6c6628048722ce25ebfb2350e176fa9893bd01b1c0",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-azimuth-gallery-430.jpg",
+    "width": 430,
+    "height": 883,
+    "sha256": "5d8512295887e17557fd447c5146cd5158d74e89fbaead09b794b64bb5a7e852",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-breaker-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "9df049f414dece9b8565539777e04effb02f047031abe186b3414ac66d584a07",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-breaker-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "ef9ff06f64d25ca9095bfac4afcc8fb36866b428ee4681d26dac3603007990a0",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-breaker-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "201f6d5239f16c122330a542aa134f6333ba8c889795abde1782b1c9e70dd289",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/pulse-breaker-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "4724da487cca6bb40b46fd302f036cffca6056f87c04e5aa2c48fdc1d2cd3146",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/quantara-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d7254a6ae6c269e32c4c87944346bf0032000a5f229f9fd6278af731f9cda2fd",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/quantara-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "742e1e948a388109cd71f062608419aaef4b963c0b4beaaffe8e12309dc1803e",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/sianelara-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "61212951994a3df8c3c60d90828ea03dc4a5118f34f4861a1356216dfb79b696",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/sianelara-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "2358bb6dd95e3995c84bd740d39cfa68443e2c10a04b78f52aaf1277ace60221",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/soma-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "31d7d4bbd57fb824857b8081f036a6b0f1fb6c60534de74843fc5570e4b8e1a2",
+    "role": "Actual running local static interface, DPR1"
+  },
+  {
+    "path": "docs/redesign/screenshots/m05/soma-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "b4a0ff8fcb000ff13a77fab0d7733a17e0318ab29c21a91aaa38f8cdee700953",
+    "role": "Actual running local static interface, DPR1"
+  }
+]

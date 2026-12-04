@@ -1,0 +1,44 @@
+[
+  {
+    "path": "public/images/obsidian/products/ingredients-ui-home-540.webp",
+    "width": 540,
+    "height": 960,
+    "sha256": "7dd0a8ae07550f262a58651e6e90489ac2d4c4bcba9cd13429c31f8d8ec45b7c",
+    "role": "Actual source-repository UI capture, proportional resize/WebP conversion only"
+  },
+  {
+    "path": "public/images/obsidian/products/ingredients-ui-home-1080.webp",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "2def6ecc9ffa4c3e314b2b3c50458b6ba6e9c64deb364ad60d1bbf41e8988bb6",
+    "role": "Actual source-repository UI capture, proportional resize/WebP conversion only"
+  },
+  {
+    "path": "public/images/obsidian/products/ingredients-ui-ingredient-540.webp",
+    "width": 540,
+    "height": 960,
+    "sha256": "452b13e9ce1460ad4aeee858ff1c3e58270cbfe7f5d5fc16c881ee006af56e85",
+    "role": "Actual source-repository UI capture, proportional resize/WebP conversion only"
+  },
+  {
+    "path": "public/images/obsidian/products/ingredients-ui-ingredient-1080.webp",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "59b289518e68fb4e8754c48461da83ffa4fba4394babc7b236cea1632c2d1eaf",
+    "role": "Actual source-repository UI capture, proportional resize/WebP conversion only"
+  },
+  {
+    "path": "public/images/obsidian/products/ingredients-ui-scan-540.webp",
+    "width": 540,
+    "height": 960,
+    "sha256": "68a1382775742083f830bc7fa66f93116550ead035d981993ccd71095f74098b",
+    "role": "Actual source-repository UI capture, proportional resize/WebP conversion only"
+  },
+  {
+    "path": "public/images/obsidian/products/ingredients-ui-scan-1080.webp",
+    "width": 1080,
+    "height": 1920,
+    "sha256": "b6a13fc765d7b4062061fec4f3931160e1494e459db68999b61de888c2860eea",
+    "role": "Actual source-repository UI capture, proportional resize/WebP conversion only"
+  }
+]

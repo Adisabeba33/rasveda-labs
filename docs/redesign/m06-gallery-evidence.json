@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-04 America/New_York",
+  "searchScope": "Source repository trees for existing screenshot/capture/visual-review image filenames. Absence in this limited search does not mean the product cannot be captured live.",
+  "repositories": [
+    {
+      "repository": "Adisabeba33/Soma",
+      "ref": "main",
+      "tree": "370b17e77442007cec0b77afe36658d6d55b8c25",
+      "candidates": [],
+      "truncated": false
+    },
+    {
+      "repository": "Adisabeba33/talkie-pulse-",
+      "ref": "main",
+      "tree": "091cfb8817ecc1fbb627f9be80a8abee7a349e3c",
+      "candidates": [
+        {
+          "path": "docs/design/screens-v1.png",
+          "sha": "2947c1b5a8f58d580fcabd037de0db18aa39694d",
+          "size": 1831098
+        },
+        {
+          "path": "web/img/walkies/lcd/chassis-fullscreen.webp",
+          "sha": "08276488df0b34ff13b161a16582267b0ff4cc1e",
+          "size": 123232
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "repository": "Adisabeba33/Ingredients.help",
+      "ref": "main",
+      "tree": "eca70bba45d74225e8d39b07e99aa85458bbc1b8",
+      "candidates": [
+        {
+          "path": "docs/play-store/graphics/screenshot-01-home.jpg",
+          "sha": "f9e9e02f25927c9216183006e8dc48dce1ed3e55",
+          "size": 167005
+        },
+        {
+          "path": "docs/play-store/graphics/screenshot-02-report.jpg",
+          "sha": "6c27965e968a1c7c40df8c7024be9efb6dfec0ac",
+          "size": 218346
+        },
+        {
+          "path": "docs/play-store/graphics/screenshot-03-compare.jpg",
+          "sha": "9fb55e4e26c2cecd84cb1a8b19f856b605ce9e1e",
+          "size": 164927
+        },
+        {
+          "path": "docs/play-store/graphics/screenshot-04-diary.jpg",
+          "sha": "cb360b12a8545c5225fd09d273a8c287775b34fc",
+          "size": 175406
+        },
+        {
+          "path": "docs/play-store/graphics/screenshot-05-ingredient.jpg",
+          "sha": "5003add74e7f80eea9ac4e92df38ba608253ca4b",
+          "size": 141709
+        },
+        {
+          "path": "docs/play-store/graphics/screenshot-06-scan.jpg",
+          "sha": "eadcf15ef7531984e5673108f72421b1e710ebf0",
+          "size": 140875
+        },
+        {
+          "path": "docs/tasks/T26/screens/01-coca-cola-360.png",
+          "sha": "e10f8f8fc09911750af24e51a32a539c104fe98d",
+          "size": 152519
+        },
+        {
+          "path": "docs/tasks/T26/screens/01-coca-cola-full-page-folds-open.png",
+          "sha": "6c21d408c82eeae72de2ec1e14cc9b854b85469b",
+          "size": 996296
+        },
+        {
+          "path": "docs/tasks/T26/screens/01-coca-cola.png",
+          "sha": "888923b995e9783008ceaa56c34ab9d6bc14944b",
+          "size": 165186
+        },
+        {
+          "path": "docs/tasks/T26/screens/02-diet-coke.png",
+          "sha": "f5c2b8052f8af1f56a83252c06465185bf838350",
+          "size": 162799
+        },
+        {
+          "path": "docs/tasks/T26/screens/03-plain-oats.png",
+          "sha": "6182d01077bbd951e823737dbb59094a2e6209ff",
+          "size": 132363
+        },
+        {
+          "path": "docs/tasks/T26/screens/04-greek-yoghurt.png",
+          "sha": "da833184c74b79564e70d8574dcb88ab2c678221",
+          "size": 166069
+        },
+        {
+          "path": "docs/tasks/T26/screens/05-cheddar.png",
+          "sha": "393a0fd41d0afe543547313f4435ca13af5ae920",
+          "size": 155368
+        },
+        {
+          "path": "docs/tasks/T26/screens/06-white-bread.png",
+          "sha": "495bcb74ae0bd0beace10ec02ef01300c27ad82e",
+          "size": 159593
+        },
+        {
+          "path": "docs/tasks/T26/screens/07-cured-frankfurters-360.png",
+          "sha": "357974307f4758cdabc850b0ae4e190822c174bd",
+          "size": 151368
+        },
+        {
+          "path": "docs/tasks/T26/screens/07-cured-frankfurters.png",
+          "sha": "1fad5213e0cc737568eb18a19794f893ca6edea3",
+          "size": 165131
+        },
+        {
+          "path": "docs/tasks/T26/screens/08-cured-chorizo.png",
+          "sha": "1e23cd64e5ef745411b5ebe7fd09b39ddd21cf79",
+          "size": 139139
+        },
+        {
+          "path": "docs/tasks/T26/screens/09-energy-drink-red-bull.png",
+          "sha": "10b876ee1970f1db1546659575a78342f9c65a09",
+          "size": 149679
+        },
+        {
+          "path": "docs/tasks/T26/screens/10-energy-drink-monster-ultra.png",
+          "sha": "6fdef39ca519d8b79eec2e2c6b749d935b298de0",
+          "size": 148995
+        },
+        {
+          "path": "docs/tasks/T26/screens/11-snickers-pho.png",
+          "sha": "1131e1ae4cc1840657f52e07fbf6e9998aaed202",
+          "size": 151962
+        },
+        {
+          "path": "docs/tasks/T26/screens/12-cream-cheese-limited.png",
+          "sha": "ce5a2cf40e4320dbaa767461bcf19800fcfde98f",
+          "size": 165019
+        },
+        {
+          "path": "docs/tasks/T26/screens/13-not-scored-infant-formula.png",
+          "sha": "712cb2c050e584a7c8872f5a88aaad2f06538060",
+          "size": 142040
+        },
+        {
+          "path": "docs/tasks/T26/screens/14-not-scored-salt.png",
+          "sha": "e33dc3bce87abd966ffc996f960b2258af7f35cb",
+          "size": 138787
+        },
+        {
+          "path": "docs/tasks/T26/screens/15-not-scored-panel-doubt.png",
+          "sha": "f43bc9cd18b3d2f2e60b542d6246c5026518d19e",
+          "size": 135543
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "repository": "Adisabeba33/Daybreak",
+      "ref": "main",
+      "tree": "2769294feb4e05c9798a163f128fd731d0e9115c",
+      "candidates": [],
+      "truncated": false
+    },
+    {
+      "repository": "Adisabeba33/lezzgo2",
+      "ref": "main",
+      "tree": "9e5008b2a1a679c1004473957d99ed3b34898f7a",
+      "candidates": [],
+      "truncated": false
+    },
+    {
+      "repository": "Adisabeba33/Quantara",
+      "ref": "009f5d608a50fb8e746d6c6fad6c1d74329ecf1b",
+      "tree": "009f5d608a50fb8e746d6c6fad6c1d74329ecf1b",
+      "candidates": [],
+      "truncated": false
+    },
+    {
+      "repository": "Adisabeba33/name-laboratory",
+      "ref": "main",
+      "tree": "0a0b80ab14213eeb1064599f5421e8b59631906e",
+      "candidates": [],
+      "truncated": false
+    }
+  ],
+  "accepted": [
+    {
+      "repository": "Adisabeba33/Ingredients.help",
+      "path": "docs/play-store/graphics/screenshot-01-home.jpg",
+      "sha": "f9e9e02f25927c9216183006e8dc48dce1ed3e55"
+    },
+    {
+      "repository": "Adisabeba33/Ingredients.help",
+      "path": "docs/play-store/graphics/screenshot-05-ingredient.jpg",
+      "sha": "5003add74e7f80eea9ac4e92df38ba608253ca4b"
+    },
+    {
+      "repository": "Adisabeba33/Ingredients.help",
+      "path": "docs/play-store/graphics/screenshot-06-scan.jpg",
+      "sha": "eadcf15ef7531984e5673108f72421b1e710ebf0"
+    }
+  ],
+  "provenance": {
+    "repository": "Adisabeba33/Ingredients.help",
+    "path": "docs/play-store/README.md",
+    "sha": "1f1616e0ac0155b4c5f788e93fbba9a09b1fab68"
+  },
+  "rejected": {
+    "PULSE": "screens-v1 is labeled a mockup by the README; chassis-fullscreen is a UI part, not a real complete interface screenshot."
+  }
+}

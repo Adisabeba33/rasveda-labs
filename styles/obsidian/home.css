@@ -1,0 +1,216 @@
+@font-face { font-family: 'Obsidian Accent'; font-weight: 400; font-style: italic; font-display: swap; src: url('../../public/fonts/obsidian/libre-caslon-text-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Obsidian Display'; font-weight: 400; font-style: normal; font-display: swap; src: url('../../public/fonts/obsidian/baskervville-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Obsidian Display'; font-weight: 400; font-style: italic; font-display: swap; src: url('../../public/fonts/obsidian/baskervville-400-italic.woff2') format('woff2'); }
+/* M02: actual home header and hero. Later sections retain their content/layout. */
+.obsidian-home {
+  --obs-serif: 'Obsidian Display', Georgia, 'Times New Roman', serif;
+  --bg: var(--obs-black);
+  --bg-elev: var(--obs-charcoal);
+  --bg-card: var(--obs-graphite);
+  --text: var(--obs-ivory);
+  --text-muted: var(--obs-secondary);
+  --text-dim: var(--obs-titanium);
+  --accent: var(--obs-gold);
+  --accent-warm: var(--obs-gold);
+  --font-serif: var(--obs-serif);
+  --font-sans: var(--obs-sans);
+  background: var(--obs-black);
+  overflow-x: visible;
+}
+.obsidian-home a:focus-visible, .obsidian-home button:focus-visible {
+  outline: 2px solid var(--obs-focus);
+  outline-offset: 5px;
+}
+.obsidian-home .site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 20;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.obsidian-home .header__inner {
+  max-width: 1920px;
+  height: clamp(82px, 8.2vw, 158px);
+  padding-inline: 5.5%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  column-gap: 3.5vw;
+}
+.obsidian-home .brand { gap: 0; font-weight: 500; }
+.obsidian-home .brand__symbol {
+  position: relative;
+  width: clamp(61px, 6vw, 115px);
+  height: clamp(38px, 3.7vw, 71px);
+  border-right: 1px solid #7a756b;
+  margin-right: clamp(27px, 2.7vw, 52px);
+  flex-shrink: 0;
+}
+.obsidian-home .brand__logo {
+  position: absolute;
+  width: clamp(57px, 5.6vw, 108px);
+  height: auto;
+  max-width: none;
+  inset-inline-start: -22%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.obsidian-home .brand__name {
+  font: 400 clamp(31px, 3.2vw, 61px)/1 var(--obs-serif);
+  letter-spacing: -.045em;
+  white-space: nowrap;
+}
+.obsidian-home .brand__labs { margin-left: 0; color: var(--obs-gold); }
+.obsidian-home .nav { justify-self: center; transform: translateX(-2.7vw); }
+.obsidian-home .nav__menu { gap: clamp(24px, 3.6vw, 69px); }
+.obsidian-home .nav__menu a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font: 400 clamp(11px, 1.1vw, 21px)/1 var(--obs-sans);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--obs-platinum);
+  transition: color var(--obs-duration) var(--obs-ease);
+}
+.obsidian-home .nav__menu a:hover { color: var(--obs-gold); }
+.header__line { width: clamp(37px, 3.7vw, 71px); height: 1px; background: var(--obs-platinum); }
+.obsidian-home .hero {
+  min-height: 50.5vw;
+  max-width: 1920px;
+  margin-inline: auto;
+  padding: 0;
+  overflow: clip;
+  isolation: isolate;
+}
+.hero__art {
+  position: absolute;
+  display: block;
+  z-index: -1;
+  top: .75vw;
+  right: 1.3%;
+  width: 85.3%;
+  pointer-events: none;
+  /* Alpha masks blend the photographic edges, without adding colored decoration. */
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 15%, #000 97%, transparent), linear-gradient(180deg, transparent, #000 9%, #000 78%, transparent 91%);
+  mask-image: linear-gradient(90deg, transparent, #000 15%, #000 97%, transparent), linear-gradient(180deg, transparent, #000 9%, #000 78%, transparent 91%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+.hero__art img { display: block; width: 100%; height: auto; }
+.obsidian-home .hero__inner {
+  max-width: none;
+  z-index: auto;
+  padding: min(13.8vw, 265px) 5.5% 0;
+}
+.hero__copy { position: relative; max-width: 52%; }
+.obsidian-home .hero .eyebrow {
+  color: var(--obs-platinum);
+  font: 400 clamp(12px, 1.25vw, 24px)/1.4 var(--obs-sans);
+  letter-spacing: .16em;
+  margin: 0 0 min(2vw, 38px);
+  white-space: nowrap;
+}
+.obsidian-home .hero__title {
+  font: 400 clamp(53px, 5.25vw, 101px)/.99 var(--obs-serif);
+  letter-spacing: -.025em;
+  margin: 0;
+}
+.hero__line { display: block; white-space: nowrap; }
+.obsidian-home .hero__title em { color: var(--obs-gold); font: italic 400 1.025em/.99 'Obsidian Accent', var(--obs-serif); }
+.hero__rule { display: block; height: 1px; width: 6.1vw; max-width: 117px; background: var(--obs-platinum); margin: min(2.5vw, 48px) 0 min(2.55vw, 49px); }
+.obsidian-home .hero__lead {
+  font: 400 clamp(16px, 1.55vw, 30px)/1.6 var(--obs-sans);
+  max-width: 41vw;
+  color: var(--obs-secondary);
+  margin: 0;
+}
+.obsidian-home .hero__actions { margin-top: min(3.1vw, 60px); }
+.hero__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2em;
+  min-height: max(44px, 4vw);
+  width: min(24vw, 461px);
+  padding: .5em 1em;
+  border: 1px solid #92908a;
+  color: var(--obs-ivory);
+  font: 400 clamp(11px, 1.1vw, 21px)/1.3 var(--obs-sans);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  background: transparent;
+  transition: border-color var(--obs-duration) var(--obs-ease), background var(--obs-duration) var(--obs-ease);
+}
+.hero__button svg { width: 1.4em; height: 1.4em; flex-shrink: 0; }
+.hero__button:hover { border-color: var(--obs-gold); background: rgb(200 166 117 / .06); }
+.obsidian-home .hero__stats { display: none; }
+/* Keep inherited sections readable while their layout is reconstructed later. */
+.obsidian-home .section--cta { background: var(--obs-charcoal); }
+.obsidian-home .btn--primary { background: var(--obs-gold); box-shadow: none; }
+.obsidian-home .btn--primary:hover { box-shadow: none; }
+/* Progressive enhancement: content remains visible if JavaScript is unavailable. */
+.obsidian-home:not(.enhanced) .reveal { opacity: 1; transform: none; }
+@media (min-width: 1920px) {
+  .obsidian-home .hero { min-height: 970px; }
+  .hero__art { top: 14px; }
+  .hero__button { min-height: 77px; }
+}
+@media (min-width: 761px) and (max-width: 1023px) {
+  .obsidian-home .header__inner { column-gap: 2vw; }
+  .obsidian-home .nav__menu { gap: 22px; }
+  .obsidian-home .brand__name { font-size: 30px; }
+  .obsidian-home .hero__title { font-size: 5.25vw; }
+  .obsidian-home .hero__lead { font-size: 1.55vw; }
+  .obsidian-home .hero { min-height: 54vw; }
+}
+@media (max-width: 760px) {
+  .obsidian-home .header__inner { height: 76px; display: flex; padding-inline: 24px; gap: 0; }
+  .obsidian-home .brand__symbol { width: 36px; height: 38px; border: 0; margin-right: 5px; }
+  .obsidian-home .brand__logo { width: 55px; inset-inline-start: -14px; }
+  .obsidian-home .brand__name { font-size: 26px; letter-spacing: -.04em; }
+  .header__line { display: none; }
+  .obsidian-home .nav { transform: none; }
+  .obsidian-home .nav__toggle { display: none; border: 0; border-radius: 0; background: transparent; }
+  .obsidian-home.enhanced .nav__toggle { display: inline-flex; }
+  .obsidian-home .nav__bars, .obsidian-home .nav__bars::before, .obsidian-home .nav__bars::after { width: 22px; height: 1px; }
+  .obsidian-home .nav__menu {
+    position: fixed; inset: 0; background: var(--obs-black);
+    gap: .5rem; padding-top: calc(env(safe-area-inset-top, 0px) + 96px);
+    visibility: hidden; opacity: 0; transform: none;
+    transition: opacity var(--obs-duration) var(--obs-ease);
+  }
+  .obsidian-home .nav__menu.is-open { visibility: visible; opacity: 1; }
+  .obsidian-home .nav__menu a { justify-content: center; font: 500 34px/1.3 var(--obs-serif); letter-spacing: 0; text-transform: none; padding: 12px; }
+  .obsidian-home .nav__menu li:last-child { margin-top: 0; }
+  .obsidian-home .hero { min-height: 675px; padding-bottom: 32px; }
+  .hero__art {
+    width: 100%; right: 0; top: 65px;
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 10%, #000 72%, transparent);
+    mask-image: linear-gradient(180deg, transparent, #000 10%, #000 72%, transparent);
+  }
+  .hero__art img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+  .obsidian-home .hero__inner { padding: calc(env(safe-area-inset-top, 0px) + 126px) 24px 0; }
+  .hero__copy { max-width: none; }
+  .obsidian-home .hero .eyebrow { font-size: 11px; line-height: 1.6; letter-spacing: .17em; white-space: normal; max-width: 240px; margin-bottom: 22px; }
+  .obsidian-home .hero__title { font-size: clamp(45px, 12.3vw, 58px); line-height: .93; letter-spacing: -.025em; }
+  .hero__line { display: contents; white-space: normal; }
+  .hero__word, .obsidian-home .hero__title em { display: block; }
+  .hero__rule { display: none; }
+  .obsidian-home .hero__lead { font-size: 14px; max-width: 280px; line-height: 1.4; margin-top: 27px; }
+  .obsidian-home .hero__actions { margin-top: 24px; }
+  .hero__button { min-height: 44px; width: auto; max-width: 100%; border-radius: 30px; background: var(--obs-gold); border-color: var(--obs-gold); color: var(--obs-black); text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 500; padding-inline: 24px; gap: 18px; }
+  .hero__button:hover { background: var(--obs-ivory); }
+  .obsidian-home .hero__stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 42px 0 0; padding: 0; border: 0; }
+  .obsidian-home .hero__stats dt { font: 500 34px/1 var(--obs-serif); }
+  .obsidian-home .hero__stats dd { font-size: 10px; margin-top: 5px; color: var(--obs-platinum); letter-spacing: .1em; }
+  .obsidian-home:not(.enhanced) .site-header { position: relative; }
+  .obsidian-home:not(.enhanced) .header__inner { height: auto; flex-wrap: wrap; }
+  .obsidian-home:not(.enhanced) .nav { width: 100%; }
+  .obsidian-home:not(.enhanced) .nav__menu { position: static; flex-direction: row; flex-wrap: wrap; padding: 0; opacity: 1; visibility: visible; gap: 16px; }
+  .obsidian-home:not(.enhanced) .nav__menu li { width: auto; border: 0; }
+  .obsidian-home:not(.enhanced) .nav__menu a { font: 400 12px/1 var(--obs-sans); padding: 8px 0; }
+  .obsidian-home:not(.enhanced) .hero__inner { padding-top: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .obsidian-home .nav__menu { transition: none; }
+}
+@media (max-width: 760px) { .obsidian-home.nav-open { overflow: hidden; } }

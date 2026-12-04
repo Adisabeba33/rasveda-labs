@@ -1,0 +1,216 @@
+{
+  "azimuth": {
+    "icon": "azimuth-original-favicon.svg",
+    "category": "Android instrument",
+    "tagline": "Find your direction.",
+    "desc": "A native Android compass and sensor instrument, designed for the phone you already carry.",
+    "stage": "Android development build · 0.6.3-dev",
+    "features": [
+      "Foreground magnetic heading with freshness and quality states.",
+      "Optional GPS coordinates and explicitly saved local points.",
+      "Pressure, relative altitude history and calibrated walking estimates.",
+      "Offline sunrise/sunset estimates and phone-plane tilt where inputs are available."
+    ],
+    "note": "Route recording and return guidance remain planned. Sensor availability depends on phone hardware and permissions; physical appearance and accuracy acceptance are pending. This development build does not provide expedition navigation.",
+    "gallery": [
+      [
+        "assets/azimuth-android-design-demo.webp",
+        "Compass · Android-renderer design demo with simulated bearing"
+      ],
+      [
+        "public/images/obsidian/products/azimuth-controls.webp",
+        "Controls · native renderer with measurements unavailable"
+      ],
+      [
+        "public/images/obsidian/products/azimuth-sensors.webp",
+        "Sensors · native renderer waiting for real sensor data"
+      ]
+    ]
+  },
+  "breaker": {
+    "icon": "pulse-breaker-logo.jpg",
+    "category": "Interactive entertainment",
+    "tagline": "Break the rules. Not just the bricks.",
+    "desc": "A standalone portrait arcade beta with crystal targets, directional strikes and a dedicated touch surface below the arena.",
+    "stage": "Playable web beta · 0.5.1",
+    "features": [
+      "Twenty authored stages followed by Endless from level 21.",
+      "Directional strikes, local run saves and explicit pause/resume.",
+      "Charge, Pulse Explosion, Sniper aiming and eleven testable bonuses.",
+      "Separate immortal training arena, level selection and A/B scale examples."
+    ],
+    "note": "The web beta is in development. Native packaging, music/haptics and offline cold launch are future work. The earlier arena image below predates the latest campaign changes.",
+    "gallery": [
+      [
+        "assets/pulse-breaker-gameplay.png",
+        "Actual in-engine Crystal arena capture · earlier visual checkpoint"
+      ]
+    ]
+  },
+  "arithmos": {
+    "icon": null,
+    "category": "Personal finance",
+    "tagline": "Your money. Your data. Your control.",
+    "desc": "A personal financial system for recording expenses, income, obligations and reserves. Built around manual entry and local control.",
+    "stage": "Personal PWA beta · Native foundation in development",
+    "features": [
+      "Manual-entry income, expenses and dated cash balances.",
+      "Recurring bills, salary schedules and virtual reserves.",
+      "Cost-of-living analysis and variable-pay records.",
+      "A separate synthetic demo without personal financial records."
+    ],
+    "note": "The PWA and native Flutter foundation are separate tracks. Bank connections, payment services and audited native security are not shipped claims. A public PWA demo URL has not been verified.",
+    "gallery": [
+      [
+        "public/images/obsidian/products/arithmos-real-demo.png",
+        "Actual PWA 0.6.0 · synthetic memory-only demo; fictional values"
+      ]
+    ]
+  },
+  "pulse": {
+    "icon": "pulse-icon.png",
+    "category": "Communication",
+    "tagline": "Your people. One frequency.",
+    "desc": "Hold the button and your people hear you. Internet push-to-talk, a pager, a team map and public waves in one application.",
+    "stage": "Working web prototype · Installable PWA",
+    "features": [
+      "Shared frequency/code and server-controlled push-to-talk.",
+      "Group and personal messaging between live transmissions.",
+      "Channel maps and SOS with the required access-code controls.",
+      "Public conversations, radio and optional speaker video."
+    ],
+    "note": "PULSE is software using an internet connection. Browser audio routing, background behavior and video support depend on the device. The radio-like scene is conceptual, not manufactured equipment.",
+    "gallery": []
+  },
+  "soma": {
+    "icon": "soma-logo.png",
+    "category": "Sensory intelligence",
+    "tagline": "A language for your senses.",
+    "desc": "A sensory matching application that compares a personal taste profile with strain information and explains the fit.",
+    "stage": "Functional MVP · Real-menu validation pending",
+    "features": [
+      "Personal sensory profiles for aroma, flavor and effects.",
+      "Deterministic taste matching with per-sense explanations.",
+      "Strain comparison and saved recommendations with feedback.",
+      "An optional AI explanation layer that does not change the scores."
+    ],
+    "note": "A sensory match is not a guarantee of quality. Grower, freshness and storage matter; thin data stays explicit. This is an application, not a physical laboratory product.",
+    "gallery": []
+  },
+  "ingredients": {
+    "icon": "ingredients-icon.png",
+    "category": "Ingredient intelligence",
+    "tagline": "Scan. Understand. Decide.",
+    "desc": "Scan a barcode or ingredient list, or search a product, to understand what its label says and why it received a score.",
+    "stage": "Working product · Catalog expanding",
+    "features": [
+      "Food, cosmetics and pet-food label reports.",
+      "Scores, short verdicts and an explanation of the rated factors.",
+      "Ingredient reference pages behind the scanner.",
+      "Rule-based food/pet-food reports; model-assisted cosmetics reports."
+    ],
+    "note": "Educational information, not medical, dietary or veterinary advice. Reports assess available label information and do not establish that a manufacturer’s claim is false.",
+    "gallery": [
+      [
+        "public/images/obsidian/products/ingredients-ui-home-1080.webp",
+        "Home · interface preview"
+      ],
+      [
+        "public/images/obsidian/products/ingredients-ui-scan-1080.webp",
+        "Scanner · interface preview"
+      ],
+      [
+        "public/images/obsidian/products/ingredients-ui-ingredient-1080.webp",
+        "Ingredient reference · interface preview"
+      ]
+    ]
+  },
+  "daybreak": {
+    "icon": "daybreak-logo.png",
+    "category": "Personal planning",
+    "tagline": "A little clarity. Every day.",
+    "desc": "A morning plan, a daytime checklist and an evening recap — designed to make planning a habit.",
+    "stage": "MVP · Personal testing",
+    "features": [
+      "Typed task entry and carry-over of unfinished tasks.",
+      "Checklist, progress ring, evening wrap-up and streaks.",
+      "Voice-capture code is present for supported browsers.",
+      "Optional speech-to-task parsing for personal testing."
+    ],
+    "note": "The current source includes voice despite the older README. AI task parsing requires a user-supplied key and a network call; the test client stores that key in browser storage. A public launch needs a backend proxy. Push reminders and cloud sync are future work.",
+    "gallery": []
+  },
+  "lezzgo2": {
+    "icon": "lezzgo2-logo.png",
+    "category": "Live-map social",
+    "tagline": "The city is alive right now.",
+    "desc": "A social city layer organized around neighborhoods, local boards and a map of recent human activity.",
+    "stage": "Web MVP · NYC and Westchester",
+    "features": [
+      "Neighborhood, borough and city layers.",
+      "Local reports, events, moments, notes, market posts and alerts.",
+      "Profile, district-board and map publishing modes.",
+      "Client-side neighborhood resolution; exact GPS is not stored."
+    ],
+    "note": "Map and account features depend on configured services. Source notes contain mixed roadmap statements for rooms, push and reporter tools; these are not promoted here as universally available.",
+    "gallery": []
+  },
+  "quantara": {
+    "icon": "quantara-logo.png",
+    "category": "Market intelligence",
+    "tagline": "Read the state. Understand the change.",
+    "desc": "An in-development market behavior engine that turns candle events into an explainable state model and a narrative of that state.",
+    "stage": "Development prototype · Not publicly released",
+    "features": [
+      "Candle-event detection and per-timeframe state transitions.",
+      "Append-only event memory and state reconstruction.",
+      "A read-only multi-timeframe aggregator.",
+      "Template narrative, with an optional server-side AI backend."
+    ],
+    "note": "The implementation is on a development branch, not the minimal main branch. Source inspection establishes code presence, not a successful independent validation run or production service. No forecasts, trading recommendations or return claims are made.",
+    "gallery": []
+  },
+  "sianelara": {
+    "icon": "sianelara-mark.png",
+    "category": "Language and meaning",
+    "tagline": "Meaning first. Word last.",
+    "desc": "A language laboratory that interprets a brief, explores sound families and constructs words with an explainable phonetic identity.",
+    "stage": "Engine prototype · Optional AI analysis",
+    "features": [
+      "Meaning analysis and concept networks.",
+      "Distinct language families with phonetic genomes.",
+      "Word passports with pronunciation and emotional attributes.",
+      "Deterministic fallback when optional server-side AI is unavailable."
+    ],
+    "note": "Invented-word meanings are creative outputs, not historical etymologies. Real dictionary, trademark and domain clearance are future work; the existing novelty check uses a curated blocklist.",
+    "gallery": []
+  },
+  "dukelume": {
+    "icon": "dukelume-mark.svg",
+    "category": "Art and culture",
+    "tagline": "Art is our language.",
+    "desc": "An independent digital gallery where the works lead and the interface stays quiet.",
+    "stage": "Digital art gallery",
+    "features": [
+      "Exhibition and archive views.",
+      "Collections and individual artwork pages.",
+      "A full-screen artwork viewer.",
+      "Contact and inquiry paths."
+    ],
+    "note": "The works shown here are original portfolio assets, not generated replacements. Contact delivery on the gallery depends on its configured email service.",
+    "gallery": [
+      [
+        "assets/dukelume-the-sovereign.jpg",
+        "The Sovereign · original portfolio artwork"
+      ],
+      [
+        "assets/dukelume-porcelain-requiem.jpg",
+        "Porcelain Requiem · original portfolio artwork"
+      ],
+      [
+        "assets/dukelume-the-long-field.jpg",
+        "The Long Field · original portfolio artwork"
+      ]
+    ]
+  }
+}

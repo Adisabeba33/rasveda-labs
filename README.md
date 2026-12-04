@@ -9,7 +9,7 @@ intersection of sensory experience, science and everyday wellbeing.
 
 ## Portfolio
 
-The portfolio contains nine projects presented in three families on the home page.
+The portfolio contains eleven projects presented in three families on the home page.
 
 **Technology & consumer ventures**
 
@@ -22,6 +22,8 @@ The portfolio contains nine projects presented in three families on the home pag
 | **Daybreak** | Voice & AI planner |
 | **Quantara** | Market intelligence |
 | **Sianelara** | Institute of Meaning |
+| **Pulse Azimuth** | Android compass & sensor instrument · in development |
+| **Arithmos** | Personal finance PWA beta · native foundation in development |
 
 **Games**
 
@@ -49,7 +51,7 @@ host (GitHub Pages, Netlify, Cloudflare Pages, etc.).
 ├── index.html            # Home: hero, philosophy, portfolio grid, approach, contact
 ├── brands/<brand>.html   # One case-study page per brand
 ├── styles/
-│   ├── main.css          # Home-page styles (dark saffron theme)
+│   ├── main.css          # Legacy base styles; Obsidian overrides in styles/obsidian/
 │   └── <brand>.css       # One stylesheet per brand — its own identity
 ├── scripts/
 │   └── main.js           # Mobile nav, scroll reveal, small enhancements
@@ -98,3 +100,37 @@ processing.
 > When a repo and its case-study page disagree, the code wins. Label the real
 > stage plainly (concept / prototype / MVP / working product) and never claim a
 > feature the code doesn't have. See `HANDOFF.md` for the last verification pass.
+
+## Obsidian Luxury redesign branch
+
+The header/hero and asymmetric11-project portfolio are implemented on
+`redesign/obsidian-luxury` (draft PR35). Existing9 case-study pages remain intact;
+Azimuth/Arithmos have working local pages and factual development labels. Source,
+asset provenance, actual screenshots and remaining differences are documented in
+`docs/redesign/MILESTONE-03.md`, `VISUAL-REVIEW.md`, PROGRESS.md and HANDOFF.md.
+
+The owner approved the M02 hero screenshot. It is preserved while mobile/category
+and common product-page work continue. Main/production/domain are unchanged;
+Vercel Preview and measured Lighthouse remain a later milestone. No frontend
+framework, package.json or runtime dependency is introduced.
+
+## Obsidian mobile checkpoint (M04)
+
+Mobile homepage categories/filters, compact portfolio, craft and mountain closing
+are implemented on the redesign branch. See docs/redesign/MILESTONE-04.md for
+actual screenshots, tests and remaining differences. Common product pages are
+next (M05). Production is unchanged.
+
+## Obsidian product-page checkpoint (M05)
+
+All eleven routes use the common luxury product-page system. Genuine available
+galleries, current factual summaries/stages and retained case narratives are
+integrated. See docs/redesign/MILESTONE-05.md for121+44 browser checks, actual
+screenshots and missing gallery material. Homepage and production are unchanged.
+
+## Obsidian finish checkpoint (M06)
+
+Finite motion, reduced-motion/fallback checks, cube edge blending and a genuine
+Ingredient.help UI gallery are implemented. See docs/redesign/MILESTONE-06.md for
+actual captures and validation. Next is isolated Vercel Preview and measured QA;
+production/domain remain unchanged. Six further UI gallery sets remain missing.

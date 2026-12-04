@@ -1,0 +1,39 @@
+/* M06: composition-preserving finish. No ambient/looping light or Hero motion. */
+:root { --obs-polish-time: 260ms; --obs-polish-ease: cubic-bezier(.22, 1, .36, 1); }
+/* Blend the independent sculpture's photographic edges into the same stone-black. */
+.lab-craft__intro>img {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 25%, #000 96%, transparent), linear-gradient(180deg, transparent, #000 10%, #000 87%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 25%, #000 96%, transparent), linear-gradient(180deg, transparent, #000 10%, #000 87%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+/* The underlying touch targets and layout never change size. */
+.direction, .gallery-image, .product-primary, .product-secondary, .join-button,
+.pitch-button, .product-menu nav a, .mobile-chapters a {
+  transition: color var(--obs-polish-time) var(--obs-polish-ease),
+    background-color var(--obs-polish-time) var(--obs-polish-ease),
+    border-color var(--obs-polish-time) var(--obs-polish-ease);
+}
+.direction img { transition: transform 420ms var(--obs-polish-ease); }
+.hero__button svg, .exhibit__link svg, .pitch-button>span, .product-primary>span {
+  transition: transform var(--obs-polish-time) var(--obs-polish-ease);
+}
+.gallery-image:hover, .gallery-image:focus-visible { border-color: var(--obs-gold); }
+/* Keep long technical captions legible without altering the approved hierarchy. */
+.gallery-image:focus-visible { outline-offset: 4px; }
+@media (hover:hover) and (pointer:fine) {
+  .direction:hover img { transform: scale(1.025); }
+  .hero__button:hover svg, .exhibit__link:hover svg,
+  .pitch-button:hover>span, .product-primary:hover>span { transform: translateX(3px); }
+}
+.image-viewer[open] { animation: obsidian-viewer-in 180ms var(--obs-polish-ease); }
+@keyframes obsidian-viewer-in { from { opacity: .65; } to { opacity: 1; } }
+@media (prefers-reduced-motion:reduce) {
+  :root { --obs-polish-time: 0ms; }
+  .direction img, .hero__button svg, .exhibit__link svg,
+  .pitch-button>span, .product-primary>span { transition:none; }
+  .direction:hover img, .hero__button:hover svg, .exhibit__link:hover svg,
+  .pitch-button:hover>span, .product-primary:hover>span { transform:none; }
+  .image-viewer[open] { animation:none; }
+  .obsidian-home .reveal { transition:none; transform:none; opacity:1; }
+}

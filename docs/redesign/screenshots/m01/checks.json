@@ -1,0 +1,199 @@
+{
+  "browser": "158.0.8127.0",
+  "transport": "file:// local static source; independent HTTP preview checked separately",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 960,
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "loaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "brokenEager": [],
+        "heading": {
+          "x": 79.1875,
+          "y": 263.90625,
+          "width": 568,
+          "height": 145.40625,
+          "top": 263.90625,
+          "right": 647.1875,
+          "bottom": 409.3125,
+          "left": 79.1875
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "clientWidth": 1920,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "loaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "brokenEager": [],
+        "heading": {
+          "x": 168,
+          "y": 296.546875,
+          "width": 705.453125,
+          "height": 190.0625,
+          "top": 296.546875,
+          "right": 873.453125,
+          "bottom": 486.609375,
+          "left": 168
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "metrics": {
+        "width": 393,
+        "scrollWidth": 393,
+        "clientWidth": 393,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "loaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "brokenEager": [],
+        "heading": {
+          "x": 24,
+          "y": 179.59375,
+          "width": 345,
+          "height": 91.0625,
+          "top": 179.59375,
+          "right": 369,
+          "bottom": 270.65625,
+          "left": 24
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "metrics": {
+        "width": 430,
+        "scrollWidth": 430,
+        "clientWidth": 430,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "loaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          }
+        ],
+        "brokenEager": [],
+        "heading": {
+          "x": 24,
+          "y": 179.59375,
+          "width": 382,
+          "height": 91.0625,
+          "top": 179.59375,
+          "right": 406,
+          "bottom": 270.65625,
+          "left": 24
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "interactions": []
+}

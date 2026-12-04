@@ -1,0 +1,1229 @@
+{
+  "browser": "158.0.8127.0",
+  "transport": "file:// local static source; independent HTTP preview checked separately",
+  "viewports": [
+    {
+      "width": 1024,
+      "height": 900,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/orbital-1200.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 517.109375,
+          "top": 0,
+          "right": 1024,
+          "bottom": 517.109375,
+          "left": 0
+        },
+        "heading": {
+          "x": 56.3125,
+          "y": 179.671875,
+          "width": 473.90625,
+          "height": 107.765625,
+          "top": 179.671875,
+          "right": 530.21875,
+          "bottom": 287.4375,
+          "left": 56.3125
+        },
+        "paragraph": {
+          "x": 56.3125,
+          "y": 340.140625,
+          "width": 419.828125,
+          "height": 51.1875,
+          "top": 340.140625,
+          "right": 476.140625,
+          "bottom": 391.328125,
+          "left": 56.3125
+        },
+        "button": {
+          "x": 56.3125,
+          "y": 423.0625,
+          "width": 245.75,
+          "height": 44,
+          "top": 423.0625,
+          "right": 302.0625,
+          "bottom": 467.0625,
+          "left": 56.3125
+        },
+        "eyebrow": {
+          "x": 56.3125,
+          "y": 141.296875,
+          "width": 473.90625,
+          "height": 17.90625,
+          "top": 141.296875,
+          "right": 530.21875,
+          "bottom": 159.203125,
+          "left": 56.3125
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "metrics": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/orbital-1200.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 646.390625,
+          "top": 0,
+          "right": 1280,
+          "bottom": 646.390625,
+          "left": 0
+        },
+        "heading": {
+          "x": 70.390625,
+          "y": 224.609375,
+          "width": 592.390625,
+          "height": 135.03125,
+          "top": 224.609375,
+          "right": 662.78125,
+          "bottom": 359.640625,
+          "left": 70.390625
+        },
+        "paragraph": {
+          "x": 70.390625,
+          "y": 425.265625,
+          "width": 524.796875,
+          "height": 63.5,
+          "top": 425.265625,
+          "right": 595.1875,
+          "bottom": 488.765625,
+          "left": 70.390625
+        },
+        "button": {
+          "x": 70.390625,
+          "y": 528.4375,
+          "width": 307.1875,
+          "height": 51.1875,
+          "top": 528.4375,
+          "right": 377.578125,
+          "bottom": 579.625,
+          "left": 70.390625
+        },
+        "eyebrow": {
+          "x": 70.390625,
+          "y": 176.625,
+          "width": 592.390625,
+          "height": 22.390625,
+          "top": 176.625,
+          "right": 662.78125,
+          "bottom": 199.015625,
+          "left": 70.390625
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/orbital-1536.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 727.1875,
+          "top": 0,
+          "right": 1440,
+          "bottom": 727.1875,
+          "left": 0
+        },
+        "heading": {
+          "x": 79.1875,
+          "y": 252.703125,
+          "width": 666.4375,
+          "height": 151.65625,
+          "top": 252.703125,
+          "right": 745.625,
+          "bottom": 404.359375,
+          "left": 79.1875
+        },
+        "paragraph": {
+          "x": 79.1875,
+          "y": 478.078125,
+          "width": 590.390625,
+          "height": 71.375,
+          "top": 478.078125,
+          "right": 669.578125,
+          "bottom": 549.453125,
+          "left": 79.1875
+        },
+        "button": {
+          "x": 79.1875,
+          "y": 594.078125,
+          "width": 345.59375,
+          "height": 57.59375,
+          "top": 594.078125,
+          "right": 424.78125,
+          "bottom": 651.671875,
+          "left": 79.1875
+        },
+        "eyebrow": {
+          "x": 79.1875,
+          "y": 198.71875,
+          "width": 666.4375,
+          "height": 25.1875,
+          "top": 198.71875,
+          "right": 745.625,
+          "bottom": 223.90625,
+          "left": 79.1875
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "width": 1920,
+        "scrollWidth": 1920,
+        "clientWidth": 1920,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/orbital-1536.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 970,
+          "top": 0,
+          "right": 1920,
+          "bottom": 970,
+          "left": 0
+        },
+        "heading": {
+          "x": 105.59375,
+          "y": 336.546875,
+          "width": 888.578125,
+          "height": 202.046875,
+          "top": 336.546875,
+          "right": 994.171875,
+          "bottom": 538.59375,
+          "left": 105.59375
+        },
+        "paragraph": {
+          "x": 105.59375,
+          "y": 636.546875,
+          "width": 787.1875,
+          "height": 95.25,
+          "top": 636.546875,
+          "right": 892.78125,
+          "bottom": 731.796875,
+          "left": 105.59375
+        },
+        "button": {
+          "x": 105.59375,
+          "y": 791.3125,
+          "width": 460.796875,
+          "height": 77,
+          "top": 791.3125,
+          "right": 566.390625,
+          "bottom": 868.3125,
+          "left": 105.59375
+        },
+        "eyebrow": {
+          "x": 105.59375,
+          "y": 264.953125,
+          "width": 888.578125,
+          "height": 33.59375,
+          "top": 264.953125,
+          "right": 994.171875,
+          "bottom": 298.546875,
+          "left": 105.59375
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "width": 768,
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/orbital-768.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 414.71875,
+          "top": 0,
+          "right": 768,
+          "bottom": 414.71875,
+          "left": 0
+        },
+        "heading": {
+          "x": 42.234375,
+          "y": 138.125,
+          "width": 355.421875,
+          "height": 80.8125,
+          "top": 138.125,
+          "right": 397.65625,
+          "bottom": 218.9375,
+          "left": 42.234375
+        },
+        "paragraph": {
+          "x": 42.234375,
+          "y": 258.703125,
+          "width": 314.875,
+          "height": 38.09375,
+          "top": 258.703125,
+          "right": 357.109375,
+          "bottom": 296.796875,
+          "left": 42.234375
+        },
+        "button": {
+          "x": 42.234375,
+          "y": 320.59375,
+          "width": 184.3125,
+          "height": 44,
+          "top": 320.59375,
+          "right": 226.546875,
+          "bottom": 364.59375,
+          "left": 42.234375
+        },
+        "eyebrow": {
+          "x": 42.234375,
+          "y": 105.96875,
+          "width": 355.421875,
+          "height": 16.796875,
+          "top": 105.96875,
+          "right": 397.65625,
+          "bottom": 122.765625,
+          "left": 42.234375
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "width": 1024,
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/orbital-1200.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 517.109375,
+          "top": 0,
+          "right": 1024,
+          "bottom": 517.109375,
+          "left": 0
+        },
+        "heading": {
+          "x": 56.3125,
+          "y": 179.671875,
+          "width": 473.90625,
+          "height": 107.765625,
+          "top": 179.671875,
+          "right": 530.21875,
+          "bottom": 287.4375,
+          "left": 56.3125
+        },
+        "paragraph": {
+          "x": 56.3125,
+          "y": 340.140625,
+          "width": 419.828125,
+          "height": 51.1875,
+          "top": 340.140625,
+          "right": 476.140625,
+          "bottom": 391.328125,
+          "left": 56.3125
+        },
+        "button": {
+          "x": 56.3125,
+          "y": 423.0625,
+          "width": 245.75,
+          "height": 44,
+          "top": 423.0625,
+          "right": 302.0625,
+          "bottom": 467.0625,
+          "left": 56.3125
+        },
+        "eyebrow": {
+          "x": 56.3125,
+          "y": 141.296875,
+          "width": 473.90625,
+          "height": 17.90625,
+          "top": 141.296875,
+          "right": 530.21875,
+          "bottom": 159.203125,
+          "left": 56.3125
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "metrics": {
+        "width": 360,
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/sphere-430.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 675,
+          "top": 0,
+          "right": 360,
+          "bottom": 675,
+          "left": 0
+        },
+        "heading": {
+          "x": 24,
+          "y": 197.1875,
+          "width": 312,
+          "height": 171.1875,
+          "top": 197.1875,
+          "right": 336,
+          "bottom": 368.375,
+          "left": 24
+        },
+        "paragraph": {
+          "x": 24,
+          "y": 395.375,
+          "width": 280,
+          "height": 58.78125,
+          "top": 395.375,
+          "right": 304,
+          "bottom": 454.15625,
+          "left": 24
+        },
+        "button": {
+          "x": 24,
+          "y": 478.15625,
+          "width": 191.40625,
+          "height": 44,
+          "top": 478.15625,
+          "right": 215.40625,
+          "bottom": 522.15625,
+          "left": 24
+        },
+        "eyebrow": {
+          "x": 24,
+          "y": 140,
+          "width": 240,
+          "height": 35.1875,
+          "top": 140,
+          "right": 264,
+          "bottom": 175.1875,
+          "left": 24
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "metrics": {
+        "width": 375,
+        "scrollWidth": 375,
+        "clientWidth": 375,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/sphere-430.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 675,
+          "top": 0,
+          "right": 375,
+          "bottom": 675,
+          "left": 0
+        },
+        "heading": {
+          "x": 24,
+          "y": 197.1875,
+          "width": 327,
+          "height": 175.46875,
+          "top": 197.1875,
+          "right": 351,
+          "bottom": 372.65625,
+          "left": 24
+        },
+        "paragraph": {
+          "x": 24,
+          "y": 399.65625,
+          "width": 280,
+          "height": 58.78125,
+          "top": 399.65625,
+          "right": 304,
+          "bottom": 458.4375,
+          "left": 24
+        },
+        "button": {
+          "x": 24,
+          "y": 482.4375,
+          "width": 191.40625,
+          "height": 44,
+          "top": 482.4375,
+          "right": 215.40625,
+          "bottom": 526.4375,
+          "left": 24
+        },
+        "eyebrow": {
+          "x": 24,
+          "y": 140,
+          "width": 240,
+          "height": 35.1875,
+          "top": 140,
+          "right": 264,
+          "bottom": 175.1875,
+          "left": 24
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "metrics": {
+        "width": 393,
+        "scrollWidth": 393,
+        "clientWidth": 393,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/sphere-430.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 393,
+          "height": 675,
+          "top": 0,
+          "right": 393,
+          "bottom": 675,
+          "left": 0
+        },
+        "heading": {
+          "x": 24,
+          "y": 197.1875,
+          "width": 345,
+          "height": 183.90625,
+          "top": 197.1875,
+          "right": 369,
+          "bottom": 381.09375,
+          "left": 24
+        },
+        "paragraph": {
+          "x": 24,
+          "y": 408.09375,
+          "width": 280,
+          "height": 58.78125,
+          "top": 408.09375,
+          "right": 304,
+          "bottom": 466.875,
+          "left": 24
+        },
+        "button": {
+          "x": 24,
+          "y": 490.875,
+          "width": 191.40625,
+          "height": 44,
+          "top": 490.875,
+          "right": 215.40625,
+          "bottom": 534.875,
+          "left": 24
+        },
+        "eyebrow": {
+          "x": 24,
+          "y": 140,
+          "width": 240,
+          "height": 35.1875,
+          "top": 140,
+          "right": 264,
+          "bottom": 175.1875,
+          "left": 24
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "metrics": {
+        "width": 414,
+        "scrollWidth": 414,
+        "clientWidth": 414,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/sphere-430.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 414,
+          "height": 675,
+          "top": 0,
+          "right": 414,
+          "bottom": 675,
+          "left": 0
+        },
+        "heading": {
+          "x": 24,
+          "y": 197.1875,
+          "width": 366,
+          "height": 193.6875,
+          "top": 197.1875,
+          "right": 390,
+          "bottom": 390.875,
+          "left": 24
+        },
+        "paragraph": {
+          "x": 24,
+          "y": 417.875,
+          "width": 280,
+          "height": 58.78125,
+          "top": 417.875,
+          "right": 304,
+          "bottom": 476.65625,
+          "left": 24
+        },
+        "button": {
+          "x": 24,
+          "y": 500.65625,
+          "width": 191.40625,
+          "height": 44,
+          "top": 500.65625,
+          "right": 215.40625,
+          "bottom": 544.65625,
+          "left": 24
+        },
+        "eyebrow": {
+          "x": 24,
+          "y": 140,
+          "width": 240,
+          "height": 35.1875,
+          "top": 140,
+          "right": 264,
+          "bottom": 175.1875,
+          "left": 24
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "metrics": {
+        "width": 430,
+        "scrollWidth": 430,
+        "clientWidth": 430,
+        "fonts": [
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Serif",
+            "status": "unloaded",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Sans",
+            "status": "loaded",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Accent",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "family": "Obsidian Display",
+            "status": "loaded",
+            "weight": "400",
+            "style": "italic"
+          }
+        ],
+        "brokenEager": [],
+        "heroSource": "file:///workspace/scratch/a0f3da8f8bef/rasveda-labs/public/images/obsidian/hero/sphere-430.webp",
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 681.703125,
+          "top": 0,
+          "right": 430,
+          "bottom": 681.703125,
+          "left": 0
+        },
+        "heading": {
+          "x": 24,
+          "y": 197.1875,
+          "width": 382,
+          "height": 201.234375,
+          "top": 197.1875,
+          "right": 406,
+          "bottom": 398.421875,
+          "left": 24
+        },
+        "paragraph": {
+          "x": 24,
+          "y": 425.421875,
+          "width": 280,
+          "height": 58.78125,
+          "top": 425.421875,
+          "right": 304,
+          "bottom": 484.203125,
+          "left": 24
+        },
+        "button": {
+          "x": 24,
+          "y": 508.203125,
+          "width": 191.40625,
+          "height": 44,
+          "top": 508.203125,
+          "right": 215.40625,
+          "bottom": 552.203125,
+          "left": 24
+        },
+        "eyebrow": {
+          "x": 24,
+          "y": 140,
+          "width": 240,
+          "height": 35.1875,
+          "top": 140,
+          "right": 264,
+          "bottom": 175.1875,
+          "left": 24
+        }
+      },
+      "pageErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "interactions": [
+    "Keyboard skip link reaches main",
+    "Mobile menu opens, focus cycles, Escape closes and restores toggle focus",
+    "Mobile portfolio link closes menu and reaches preserved portfolio",
+    "Hero action reaches existing portfolio",
+    "All six category filters and Show all work; eleven projects retained",
+    "Preserved About anchor opens company disclosure",
+    "Reduced motion token resolves to 0ms"
+  ],
+  "heroComparisons": [
+    {
+      "width": 1024,
+      "meanDelta": 0.01363605513996139,
+      "strongPixelFraction": 0.00003581986003861004
+    },
+    {
+      "width": 1440,
+      "meanDelta": 0.012277739621489621,
+      "strongPixelFraction": 0
+    },
+    {
+      "width": 1920,
+      "meanDelta": 0.006381550687285223,
+      "strongPixelFraction": 0.0000016108247422680413
+    }
+  ],
+  "noJavaScript": {
+    "scroll": 393,
+    "width": 393,
+    "menu": "visible",
+    "hero": "1"
+  },
+  "projectRoutes": [
+    {
+      "slug": "pulse-azimuth",
+      "images": "loaded",
+      "overflow": false,
+      "returnLink": "passed"
+    },
+    {
+      "slug": "arithmos",
+      "images": "loaded",
+      "overflow": false,
+      "returnLink": "passed"
+    }
+  ]
+}

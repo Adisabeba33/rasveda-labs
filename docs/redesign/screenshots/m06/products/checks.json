@@ -1,0 +1,1018 @@
+{
+  "browser": "158.0.8127.0",
+  "transport": "Actual file:// static source; HTTP preview checked separately",
+  "pages": [
+    {
+      "slug": "pulse-azimuth",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-azimuth",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse-breaker",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "arithmos",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "soma",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "pulse",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "ingredients",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "daybreak",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "lezzgo2",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "quantara",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "sianelara",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    },
+    {
+      "slug": "dukelume",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "assets": "decoded",
+      "errors": []
+    }
+  ],
+  "interactions": [
+    "pulse-azimuth: real image viewer, keyboard/Escape/focus restoration",
+    "pulse-azimuth: menu and return to eleven projects",
+    "pulse-breaker: real image viewer, keyboard/Escape/focus restoration",
+    "pulse-breaker: menu and return to eleven projects",
+    "arithmos: real image viewer, keyboard/Escape/focus restoration",
+    "arithmos: menu and return to eleven projects",
+    "soma: menu and return to eleven projects",
+    "pulse: menu and return to eleven projects",
+    "ingredients: real image viewer, keyboard/Escape/focus restoration",
+    "ingredients: menu and return to eleven projects",
+    "daybreak: menu and return to eleven projects",
+    "lezzgo2: menu and return to eleven projects",
+    "quantara: menu and return to eleven projects",
+    "sianelara: menu and return to eleven projects",
+    "dukelume: real image viewer, keyboard/Escape/focus restoration",
+    "dukelume: menu and return to eleven projects"
+  ],
+  "noJavaScript": [
+    {
+      "slug": "pulse-azimuth",
+      "story": "accessible",
+      "imageLink": "native file link where available",
+      "overflow": false
+    },
+    {
+      "slug": "arithmos",
+      "story": "accessible",
+      "imageLink": "native file link where available",
+      "overflow": false
+    },
+    {
+      "slug": "pulse-breaker",
+      "story": "accessible",
+      "imageLink": "native file link where available",
+      "overflow": false
+    },
+    {
+      "slug": "soma",
+      "story": "accessible",
+      "imageLink": "native file link where available",
+      "overflow": false
+    }
+  ]
+}

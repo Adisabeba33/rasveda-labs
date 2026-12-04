@@ -1,0 +1,408 @@
+[
+  {
+    "path": "docs/redesign/screenshots/m06/craft-393.jpg",
+    "width": 393,
+    "height": 692,
+    "sha256": "5906cac66b532af0807e43c626488b8a18368143920c4b0c1253566bd85bfe76",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/craft-430.jpg",
+    "width": 430,
+    "height": 675,
+    "sha256": "1b664d7cdb951abcda675715268677116106ff247f1e0e8ca3ad78681b968c98",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/featured-393.jpg",
+    "width": 393,
+    "height": 1059,
+    "sha256": "52c11428a40e66414e5fb12ef111a96b28363b7f1e07f91d856badc1bcd1f62a",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/featured-430.jpg",
+    "width": 430,
+    "height": 1091,
+    "sha256": "7cddc315c1e2a7fbfe3d340b219aaa61fdcc1f45484363b5c3e688aad619512e",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/hero-1024.jpg",
+    "width": 1024,
+    "height": 518,
+    "sha256": "5a6d85c6b39a81446231d6dbd5014f5a48533de19dc0c8fa2843f4b053152aad",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/hero-1440.jpg",
+    "width": 1440,
+    "height": 728,
+    "sha256": "24905620c991e5b2a7c91c2cf0da012ba280016685a03bce9a12a03088ea1756",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/hero-1920.jpg",
+    "width": 1920,
+    "height": 970,
+    "sha256": "1440e04b00ecfa947b3fe16460704a279e6640c486046d337e9ecd8b8102a6e9",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/home-1024-landscape.jpg",
+    "width": 1024,
+    "height": 768,
+    "sha256": "a4f4a7c0afd04cef37216fc74d1f497708b6f4c0231d4a7a8b2258edeaeaf870",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/home-1024.jpg",
+    "width": 1024,
+    "height": 900,
+    "sha256": "f7f870da17db7659ce526e3c6b88a18dd2d8a3f4d0df462d03f23a1cdc6e9c42",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/home-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "ea5995c701cb44d6851e744254e7dd4663d7f3f6990ef9d0e74966bf620fbd97",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/home-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "cb6ac90b74c0e2042e3834702d95b217a8722c562c5d852def59f8ea6018c583",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/home-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d60c7deafbe781e5932abdaf1079ac21e9b7a86347d8a9260803790e627c9248",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/home-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "91d93941d15e6abaad46d2a23329d5cca86a04d57d24acd9a62356e4485808fb",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/next-393.jpg",
+    "width": 393,
+    "height": 580,
+    "sha256": "1764b700d61cf92322957eab108437878df9f396684bfb4295e74b038c787a67",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/next-430.jpg",
+    "width": 430,
+    "height": 580,
+    "sha256": "f255ea40545726ec1cdb1e2f08144994345e5fe0f906b56aa7a4ee364b18564b",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/our-work-393.jpg",
+    "width": 393,
+    "height": 585,
+    "sha256": "f6d32019900eb9badf45220f4421e5f01e31ef506e7f8aaee8a84526874691ec",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/our-work-430.jpg",
+    "width": 430,
+    "height": 604,
+    "sha256": "68621fe44514542c034ba8eb912485bf32ef854a627deaf4880b91b711163e1c",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/portfolio-1024-landscape.jpg",
+    "width": 1024,
+    "height": 768,
+    "sha256": "91462210dd464ff3296d68e35596de96036eb344ca08c198c98ef3302457c145",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/portfolio-1024.jpg",
+    "width": 1024,
+    "height": 900,
+    "sha256": "c12040a46e345e2192e7e5bd657b5ca818dd0e59bc4074adc0e9eced74faff93",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/portfolio-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "83648b9e205fb4dd5360404d106135c3efed0ffdd9b299c42075ae48418ea86e",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/portfolio-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "fdb36aba526e05b3599966e82311a3096f57aabf0dbe2477d800d8f23326c876",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/portfolio-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d71c94dea8089e0a8bab2a15cd5bfa43b14391c29ac1b2d18958ab4595671dfc",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/portfolio-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "ea03f0b18c56af1ac4910bc6c2bdbb2f42566873e8b82ce6620d96659f961e04",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/arithmos-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "1a92fa6c07548e5cafd4a199ee1f53ef2427b49d38c6a677f7e5fdb3778eb284",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/arithmos-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "82d1f20d0bf4774c803ed6f9a2c1ea2093531d6cff74fc2bf806881d2c9c7a3f",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/arithmos-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "755137a7c9c32c39ca0898ce498325cb13096422e830b3517af0ccdd251e6b4e",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/arithmos-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "3131c54634080d316a74abf63cf5ff3b6dd62e605fe3a70bec180390af1e2a77",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/daybreak-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d891694995e91741e8b0fb42e36fb64eebd50d9723717f3fc2708d7789012f71",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/daybreak-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "6f7a55c36b8122f8184af19d92e1f912388b2d82927fc15e770649fa6edd063b",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/dukelume-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "62a8daad9c3261cb6186cdb751d02221e01b2c192f9b1e6613344e1035a6835c",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/dukelume-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "7f14ab3b4c603cd5c34ad3a1402fd5842317cf0792068f08c20ad2b15a2d491c",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/ingredients-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "1c3c07bb5eeac5a8f29880ffc57be51fea49709e0e3e8f410b70cf2560962d27",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/ingredients-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "24dab71c9863ecd773e7e0aa5d8e70e2e739fa015d1d43eb8dac3643980429a3",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/ingredients-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "7105f41e5c3036e83c7cd87db0edb248e4ec5a9b0da872dc0c43beeaaa2a0f5e",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/ingredients-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "b1861c71d8351f2d28abd3c397313bfdd81e1f18d2a4534d20244a5744149f89",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/lezzgo2-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "6d7bf555cb54dc2b914d06d2bff368fe498ba2b082a148f5e30216c0c91aefb2",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/lezzgo2-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "c861e4160571b27308dc29c4c850152d7e4f523abdd7d2a49fa029ec4cb0821e",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "11ab42acfbe842f4b729c2b2970dbc2bbe4a4884cd3bdb20edf88612a1dfa281",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "c87a267fddc1d99a3f22400645528e7ed310c2ce9a44bcac59f577f7c2510857",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-azimuth-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "cae95832a8a9c76d8506c06f4a9b2506de2c03c005492aa4e9f28d80d93349c0",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-azimuth-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "e6155d6e35e9393f68664986a1e58dbb1b4546a7823acf9b2fae0da36cb0696e",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-azimuth-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "9b90e480698e63efd26fe8a27f169f17df395825547ebd85b9964dc22efabca7",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-azimuth-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "82842dd8748ef382fe063abd7391f2dc05a8d3b94a77dffd60a532bcf8322f4c",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-azimuth-gallery-393.jpg",
+    "width": 393,
+    "height": 896,
+    "sha256": "864c5ddeadd4d1c411e1cda050868f9980f96f5e200d142cd84e855a8acc656a",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-azimuth-gallery-430.jpg",
+    "width": 430,
+    "height": 883,
+    "sha256": "5d8512295887e17557fd447c5146cd5158d74e89fbaead09b794b64bb5a7e852",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-breaker-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "sha256": "9df049f414dece9b8565539777e04effb02f047031abe186b3414ac66d584a07",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-breaker-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "ef9ff06f64d25ca9095bfac4afcc8fb36866b428ee4681d26dac3603007990a0",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-breaker-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "201f6d5239f16c122330a542aa134f6333ba8c889795abde1782b1c9e70dd289",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/pulse-breaker-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "4724da487cca6bb40b46fd302f036cffca6056f87c04e5aa2c48fdc1d2cd3146",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/quantara-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "d7254a6ae6c269e32c4c87944346bf0032000a5f229f9fd6278af731f9cda2fd",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/quantara-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "742e1e948a388109cd71f062608419aaef4b963c0b4beaaffe8e12309dc1803e",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/sianelara-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "61212951994a3df8c3c60d90828ea03dc4a5118f34f4861a1356216dfb79b696",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/sianelara-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "2358bb6dd95e3995c84bd740d39cfa68443e2c10a04b78f52aaf1277ace60221",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/soma-393.jpg",
+    "width": 393,
+    "height": 852,
+    "sha256": "31d7d4bbd57fb824857b8081f036a6b0f1fb6c60534de74843fc5570e4b8e1a2",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/products/soma-430.jpg",
+    "width": 430,
+    "height": 932,
+    "sha256": "b4a0ff8fcb000ff13a77fab0d7733a17e0318ab29c21a91aaa38f8cdee700953",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/selected-1024.jpg",
+    "width": 1024,
+    "height": 1452,
+    "sha256": "dfbb378e4a4a1748af86fa96028e3a2c5513b30fbb981e1467e477a06365bccf",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/selected-1440.jpg",
+    "width": 1440,
+    "height": 2028,
+    "sha256": "009807c54126eb1a171d06bad80e825ba1b3d48e3a2b0fcaac34716f2d3d0c5e",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m06/selected-1920.jpg",
+    "width": 1920,
+    "height": 2694,
+    "sha256": "7c6f4a8731c59fd4dbf5f29e5ee09bd01229a3bb7a2e286b62b2ee361c16aa74",
+    "role": "Actual rendered static source screenshot, DPR1; finite animations settled"
+  }
+]

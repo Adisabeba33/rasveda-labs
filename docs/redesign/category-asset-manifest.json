@@ -1,0 +1,98 @@
+[
+  {
+    "path": "public/images/obsidian/categories/science-480.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "8151b304994a67274b29799b319bdc6ffe543614e53aedde9920a0be1e29e574",
+    "source": "exec-746c912b-758e-478b-b5f2-29312101f1a8.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/science-960.webp",
+    "width": 960,
+    "height": 640,
+    "sha256": "5acf2911d523c7f6452b3a97d5fb14c31d98ac1eaf2f736bb7c608ed62ba47f4",
+    "source": "exec-746c912b-758e-478b-b5f2-29312101f1a8.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/communication-480.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "e4f6b61c8d9648ea23205173d6426bb9726ff0577507826d989aea04175a4b37",
+    "source": "exec-ae9b3287-dcc8-4cbe-891b-69f4a23e4ac0.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/communication-960.webp",
+    "width": 960,
+    "height": 640,
+    "sha256": "661a719c5701d54912eed9fe4db5e2bc3e7363832e91664a91174544dfaac55f",
+    "source": "exec-ae9b3287-dcc8-4cbe-891b-69f4a23e4ac0.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/systems-480.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "be12641d6c5231b5958d9fe01a4e0e2b54eb24cda0785e0d726d81f4c89e4085",
+    "source": "exec-c0645af4-656f-420e-ab0a-64711b52a9b2.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/systems-960.webp",
+    "width": 960,
+    "height": 640,
+    "sha256": "b4c85e0335ffe19753bd905fddc3cb5b44ab3d31d84f31eb5745dbc2b7f491cd",
+    "source": "exec-c0645af4-656f-420e-ab0a-64711b52a9b2.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/navigation-480.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "7b90cc268e3f8c84e269467253f1f425271c08201fc3780e77ceb8eead295c12",
+    "source": "exec-69b61937-c1dd-4580-9e2f-683cd733c301.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/navigation-960.webp",
+    "width": 960,
+    "height": 640,
+    "sha256": "5e6c07d1f279cda425cf6ec621942f8557d5f7b6eebc491a047caf63400a69f9",
+    "source": "exec-69b61937-c1dd-4580-9e2f-683cd733c301.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/entertainment-480.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "d13b42e7957a4f5cdab077cdb79d0144b37952d29d1637f3cbd7d6e473544b79",
+    "source": "exec-c6a51480-2d2b-4927-9b05-6467509db1ab.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/entertainment-960.webp",
+    "width": 960,
+    "height": 640,
+    "sha256": "add50a474ced7b1496daacb55299a279d17f808327968ee0a216123b7365d870",
+    "source": "exec-c6a51480-2d2b-4927-9b05-6467509db1ab.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/culture-480.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "895e9339d4955d2eb4cfc2f46df8c7448dc0440d51cbc6b35628db3029423b4d",
+    "source": "exec-33dd3b11-4f4b-4dcd-a333-c84b44b43811.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  },
+  {
+    "path": "public/images/obsidian/categories/culture-960.webp",
+    "width": 960,
+    "height": 640,
+    "sha256": "d963e7bec210d142d81cdace8db49222d89741d15e4b339b17ce8406cd6dd15e",
+    "source": "exec-33dd3b11-4f4b-4dcd-a333-c84b44b43811.png",
+    "role": "Independent generated decorative category scene, no product UI"
+  }
+]

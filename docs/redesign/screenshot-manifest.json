@@ -1,0 +1,106 @@
+[
+  {
+    "path": "docs/redesign/screenshots/m01/foundation-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 129799,
+    "sha256": "44ca30ed68df34646ac3b68edcef20a00909eddbd98444ac2f9ed6ffb4d6cde5",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m01/foundation-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 167775,
+    "sha256": "7d3cb66de410f2a2492f4740576d9893008b1834af2a08b0dd86b76c5c402d34",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m01/foundation-393.jpg",
+    "width": 393,
+    "height": 852,
+    "bytes": 52838,
+    "sha256": "eb162bf9ad6cf42f8391ed9eddb8a2669cc30fe02319fc5b8eb93c913d6492d3",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m01/foundation-430.jpg",
+    "width": 430,
+    "height": 932,
+    "bytes": 64958,
+    "sha256": "03b418a67eb2cb1402d6b9974707335da23889029b7ebb055725bc176575d216",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/hero-1024.jpg",
+    "width": 1024,
+    "height": 518,
+    "bytes": 114872,
+    "sha256": "5f2239f0fa56b4973833b4bfe5e5421756f94ce328026f332c62a848122018fe",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/hero-1440.jpg",
+    "width": 1440,
+    "height": 728,
+    "bytes": 192490,
+    "sha256": "f6f02a919b826dcbc7aa4893d94aae434120e7ec2ce2f5cdd060afef5e8ece12",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/hero-1920.jpg",
+    "width": 1920,
+    "height": 970,
+    "bytes": 286100,
+    "sha256": "b407ed5821db6fad3a311e07634c2d78c23dc09dd5eb3f56614fc482727459ab",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/home-1024-landscape.jpg",
+    "width": 1024,
+    "height": 768,
+    "bytes": 118926,
+    "sha256": "c5e7ed85e49a6e6876a70d2615c24629159b7569290c2c3ca93b3dd03950b97c",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/home-1024.jpg",
+    "width": 1024,
+    "height": 900,
+    "bytes": 148543,
+    "sha256": "e57856edf46cdbe599ce54cd9e99ea6b36c4950de165ee8061d26b18b86af5ac",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/home-1440.jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 189829,
+    "sha256": "cdc25609bc83a50f0b6aab3993784f5f95f322e870bdaaef26916b06f8ea2b2c",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/home-1920.jpg",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 264558,
+    "sha256": "b644f25bff05933ba1351fde2aa71fe9771ae6d62c0bfb689030b92434cc100f",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/home-393.jpg",
+    "width": 393,
+    "height": 852,
+    "bytes": 60884,
+    "sha256": "ff07d9ed5f8fbcf4afcc51b1045bddc5b28746a9a53e6e72f4d82f7f108de663",
+    "kind": "actual Chromium screenshot; unscaled"
+  },
+  {
+    "path": "docs/redesign/screenshots/m02/home-430.jpg",
+    "width": 430,
+    "height": 932,
+    "bytes": 69933,
+    "sha256": "6497b16a4c8a24382ac04f9712296789be6e9a3622fa81b93a18f4541df92cdc",
+    "kind": "actual Chromium screenshot; unscaled"
+  }
+]

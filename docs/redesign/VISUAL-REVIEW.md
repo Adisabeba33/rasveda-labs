@@ -1,3 +1,13 @@
+# Publication checkpoint — M07
+
+The source was published for owner review under explicit main authorization.
+Public home/Azimuth/return navigation and primary-domain home verified in browser.
+Existing1440/1920/393/430 captures remain M06 local evidence; no new public viewport
+capture or final pixel-perfect acceptance is claimed. See RELEASE-07.md for live
+HTTP checks, deployment evidence and unavailable Lighthouse measurement.
+
+---
+
 # Current visual review — M06
 
 MILESTONE-06.md records current changes/checks and remaining differences. Inspected

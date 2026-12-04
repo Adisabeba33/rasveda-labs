@@ -134,3 +134,9 @@ Finite motion, reduced-motion/fallback checks, cube edge blending and a genuine
 Ingredient.help UI gallery are implemented. See docs/redesign/MILESTONE-06.md for
 actual captures and validation. Next is isolated Vercel Preview and measured QA;
 production/domain remain unchanged. Six further UI gallery sets remain missing.
+
+## Live Obsidian edition
+
+Published from main for owner review: https://rasveda.dev/ and
+https://rasveda-labs-obsidian.vercel.app/. PR35 merged as23fd6f5.
+See docs/redesign/RELEASE-07.md for live verification and remaining quality gates.

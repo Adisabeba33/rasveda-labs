@@ -1,0 +1,8 @@
+{
+  "published_commit": "23fd6f5b811be677c823b63b488f1af14c90f165",
+  "lighthouse_version": "13.7.0",
+  "valid_scores": null,
+  "executor_browser_error": "ERR_CERT_AUTHORITY_INVALID through executor HTTPS proxy; no bypass used",
+  "pagespeed_api_error": "Shared API daily quota exhausted",
+  "targets_measured": false
+}

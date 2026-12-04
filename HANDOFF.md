@@ -1,3 +1,33 @@
+# CURRENT — Published for owner review / Milestone07
+
+4 December 2026 (America/New_York). Owner authorized main publication for review
+and requested completion. PR35 merged; published source:
+23fd6f5b811be677c823b63b488f1af14c90f165.
+Primary URL:https://rasveda.dev/; Vercel:https://rasveda-labs-obsidian.vercel.app/.
+GitHub Pages succeeded; Vercel GitHub commit status succeeded. Original backup
+4ce9585 remains. Earlier no-publication text below describes historical phases.
+
+## Verified / changed
+
+vercel.json added by a separate source-preparation commit05be278, then merged
+with the redesign via PR35. Build outputs home+11 products.507 static references
+and syntax checks pass.21 live HTTP checks match exact published source bytes:
+all12 HTML routes,4 CSS,3 JS,2 Hero images. Public browser verified homepage,
+Azimuth and portfolio return; primary domain also shows Obsidian with11 projects.
+Publication/evidence:docs/redesign/RELEASE-07.md and release/live-http-checks.json.
+No domain/DNS changes, no deleted projects or invented UI gallery material.
+
+## Remaining quality work / next concrete task
+
+Full Lighthouse targets remain unmeasured:bundled Chrome proxy certificate error;
+Google PageSpeed shared quota exhausted. No bypass and no false scores. Repeat
+Lighthouse on the public URLs from a normal trusted environment. Six genuine UI
+gallery sets/Arithmos mark and public demo remain open as documented in M06/M05.
+Owner should review the live site on real phones/Desktop and report differences.
+Publication complete; no claim of final pixel-perfect or whole-spec acceptance.
+
+---
+
 # CURRENT — Obsidian Luxury Edition / Milestone06
 
 4 December 2026 (America/New_York). Branch redesign/obsidian-luxury, draft PR35.

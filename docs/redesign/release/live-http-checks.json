@@ -1,0 +1,153 @@
+{
+  "url": "https://rasveda-labs-obsidian.vercel.app/",
+  "commit": "23fd6f5b811be677c823b63b488f1af14c90f165",
+  "checks": [
+    {
+      "path": "index.html",
+      "success": true,
+      "bytes": 34312,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "4e360b947823c862732dce6c45f46eab7737799a1f20944b29686eb2c3ec512c"
+    },
+    {
+      "path": "brands/arithmos.html",
+      "success": true,
+      "bytes": 7402,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "7c49366cf3cf399731842c1255d56b6c17e6c5a6e7939b38ca5381557dada08b"
+    },
+    {
+      "path": "brands/daybreak.html",
+      "success": true,
+      "bytes": 14218,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "4afcac9cf6c659050c889745245a1a7082c1ec7ffe80741675ba05dab8eda2c7"
+    },
+    {
+      "path": "brands/dukelume.html",
+      "success": true,
+      "bytes": 22550,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "12717c916cf35a26eaacf2fca87a37ef62bd00c22be9714dca568daa04989613"
+    },
+    {
+      "path": "brands/ingredients.html",
+      "success": true,
+      "bytes": 33525,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "cddec7576eeffb0fd8de17d99d20e51d0a5901afeb69c2232390c7840ae54924"
+    },
+    {
+      "path": "brands/lezzgo2.html",
+      "success": true,
+      "bytes": 15559,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "182ff10e632611c9b4174d2f6023aafccebec2a41bf7a2ddfb5fa794e9ba4e96"
+    },
+    {
+      "path": "brands/pulse-azimuth.html",
+      "success": true,
+      "bytes": 8492,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "92c1f9c321e35712d9ff1a4cb39b981ea145dc5cacc3eb2ba9cb9909fe164d7b"
+    },
+    {
+      "path": "brands/pulse-breaker.html",
+      "success": true,
+      "bytes": 14315,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "02c4ad5cba2761fa85f4135f77c6c173872c6c278ef6463b440bc43a670e5f73"
+    },
+    {
+      "path": "brands/pulse.html",
+      "success": true,
+      "bytes": 13723,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "eaa9b48f691bc7683af149636815308f9fab665bebf8ae3bdf3f75bd6a553bbd"
+    },
+    {
+      "path": "brands/quantara.html",
+      "success": true,
+      "bytes": 20232,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "6bf7cca7d53b590a516ca14f0cd9db137caf522f2c0af6ac93c95e0bb4caf5ad"
+    },
+    {
+      "path": "brands/sianelara.html",
+      "success": true,
+      "bytes": 25544,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "2369560f9aa671f56a79a543819684c1fcb038cabff8603b7d500fe4f8fa3f51"
+    },
+    {
+      "path": "brands/soma.html",
+      "success": true,
+      "bytes": 22124,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "4d156b96563e2e9858c10797b8b2799b9a04111953eb5cfcd1566fcd32499785"
+    },
+    {
+      "path": "styles/obsidian/home.css",
+      "success": true,
+      "bytes": 10225,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "05447091531ce6ead56daaa25bb17746d2ab0818c63011707d99fb7568f00047"
+    },
+    {
+      "path": "styles/obsidian/mobile.css",
+      "success": true,
+      "bytes": 10811,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "7b01d4d212d2467b03476600ede7110a1aeb20c8b288b229fcbd2146b72a09f6"
+    },
+    {
+      "path": "styles/obsidian/product.css",
+      "success": true,
+      "bytes": 10841,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "fbd40dd1b647a583b3f4328c2e774083bb5fc74d9c9cd292ae6b8216c02c99e7"
+    },
+    {
+      "path": "styles/obsidian/polish.css",
+      "success": true,
+      "bytes": 2382,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "94a0f4012ca072b66fa50b344247513de5bec568bfeaa5d47c97222c24e6a90b"
+    },
+    {
+      "path": "scripts/main.js",
+      "success": true,
+      "bytes": 3095,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "bcdb4cc7dd19d7051e86177b46ef6f5a9acb3f90426f2d7175189ae4cecd02d8"
+    },
+    {
+      "path": "scripts/product.js",
+      "success": true,
+      "bytes": 2353,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "ae6b2b0778879120e6cfd1020e2bae43a91b5aad6e8b26f2c4fffe86ce504ebb"
+    },
+    {
+      "path": "scripts/motion.js",
+      "success": true,
+      "bytes": 1994,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "7615ab785a12c4c0f324b4f3f06ff83cc0c540dbda9f5b143d1573ad92327a2a"
+    },
+    {
+      "path": "public/images/obsidian/hero/orbital-1200.webp",
+      "success": true,
+      "bytes": 83848,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "6eca3099bce02b201afd997341ae3ab4892f513b5fd23e8dba507b1851618143"
+    },
+    {
+      "path": "public/images/obsidian/hero/sphere-430.webp",
+      "success": true,
+      "bytes": 15992,
+      "same_as_commit_23fd6f5": true,
+      "sha256": "266f123d11880881f3c7f5513144d2b3dd11d4d12f711616bb4ec19bbf53c3e9"
+    }
+  ]
+}

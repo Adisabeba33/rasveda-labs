@@ -120,3 +120,10 @@ Mobile homepage categories/filters, compact portfolio, craft and mountain closin
 are implemented on the redesign branch. See docs/redesign/MILESTONE-04.md for
 actual screenshots, tests and remaining differences. Common product pages are
 next (M05). Production is unchanged.
+
+## Obsidian product-page checkpoint (M05)
+
+All eleven routes use the common luxury product-page system. Genuine available
+galleries, current factual summaries/stages and retained case narratives are
+integrated. See docs/redesign/MILESTONE-05.md for121+44 browser checks, actual
+screenshots and missing gallery material. Homepage and production are unchanged.

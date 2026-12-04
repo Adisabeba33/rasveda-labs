@@ -1,0 +1,21 @@
+[
+  {
+    "path": "assets/azimuth-original-favicon.svg",
+    "sha256": "1dd4114369e8e199cb8768074632337189374915a9d0ea4f37c093f1f22064f1",
+    "role": "Unchanged original product asset; see m05-source-evidence.json"
+  },
+  {
+    "path": "public/images/obsidian/products/azimuth-controls.webp",
+    "sha256": "49609738bd18ec46698908b25ee9f7047f4d0a79b7786e68e126e73648359a93",
+    "role": "Unchanged original product asset; see m05-source-evidence.json",
+    "width": 1080,
+    "height": 2340
+  },
+  {
+    "path": "public/images/obsidian/products/azimuth-sensors.webp",
+    "sha256": "f3962efb2cacdf1a7476d0b44263bb1e0744de1f6d1c7f905b5a8f14cd9de3fe",
+    "role": "Unchanged original product asset; see m05-source-evidence.json",
+    "width": 1080,
+    "height": 2340
+  }
+]

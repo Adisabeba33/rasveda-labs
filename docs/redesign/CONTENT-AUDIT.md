@@ -1,3 +1,15 @@
+# Current M05 source update
+
+Source evidence:m05-source-evidence.json; current page facts:product-page-catalog.json.
+All11 README hashes are unchanged from M03. Code checks resolve Daybreak voice
+(stale README) and Quantara development-branch implementation. Breaker0.5.1 notes
+supersede old campaign/bonus counts. See MILESTONE-05.md for full boundaries.
+Current common introductions are source-backed; retained long-form narratives
+are explicitly earlier design notes, not certification of every legacy claim.
+Original11 HTML files are archived unchanged. Missing galleries are recorded.
+
+---
+
 # Current M03 content update —4 December2026
 
 All11 project READMEs freshly read; source blob SHAs saved in

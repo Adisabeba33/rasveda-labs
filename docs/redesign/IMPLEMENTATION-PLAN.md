@@ -16,13 +16,14 @@ publication is necessary to establish the design foundation.
 
 ## Current state and next concrete task
 
-M01–M03 complete within documented scope. M04 homepage mobile compositions are
-implemented:categories/filters, compact11-project grid, craft and mountain closing.
-Actual11-size QA and393/430 visual review saved. See MILESTONE-04.md.
+M01–M04 complete within documented scope. M05 common Screen03 product shell
+implemented for all11 routes, with real available galleries, facts and retained
+case narratives. See MILESTONE-05.md for121+44 browser checks, missing7 gallery
+sets and remaining visual differences.
 
-Next is M05: common product-page luxury shell/Screen03, original marks, verified
-real galleries and current feature/status audit for all11 products. M06 refinement
-and M07 isolated Vercel Preview/Lighthouse remain. Production unchanged.
+Next:M06 reference refinement/material edge blending and restrained motion,
+reduced-motion QA and genuine gallery-material follow-up. M07 isolated Vercel
+Preview and measured Lighthouse remain. Production unchanged.
 
 ## Content and image dependencies
 

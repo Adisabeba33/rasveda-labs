@@ -15,7 +15,7 @@ errors = []
 checked = 0
 baseline = json.loads((BASE / 'baseline-files.json').read_text())
 # Explicit M02 edits; all other inherited files must stay byte-identical.
-intentional = {'HANDOFF.md', 'README.md', 'index.html', 'scripts/main.js'}
+intentional = {'HANDOFF.md', 'README.md', 'index.html', 'scripts/main.js'} | {str(p.relative_to(ROOT)) for p in (ROOT/'brands').glob('*.html') if str(p.relative_to(ROOT)) in baseline}
 for name, digest in baseline.items():
     if name in intentional:
         continue
@@ -95,9 +95,20 @@ for path, p in pages.items():
 for path in sorted((ROOT / 'styles').rglob('*.css')):
     for match in re.finditer(r'''url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)''', path.read_text()):
         check(path, next(value for value in match.groups() if value is not None).strip())
-for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()) + json.loads((BASE / 'category-asset-manifest.json').read_text()):
+for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()) + json.loads((BASE / 'category-asset-manifest.json').read_text()) + json.loads((BASE / 'm05-asset-manifest.json').read_text()):
     path = ROOT / entry['path']
     if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != entry['sha256']:
         errors.append(f'Artwork manifest mismatch: {entry["path"]}')
-print(json.dumps({'baseline_files_preserved': len(baseline)-len(intentional), 'intentional_baseline_updates': sorted(intentional), 'approved_hero_preserved': True, 'legacy_case_studies_preserved': 9, 'html_pages':len(pages), 'local_references_checked':checked, 'errors': errors}, indent=2))
+# M05 archives preserve every pre-reconstruction case exactly; old anchor destinations survive.
+for path in sorted((ROOT/'brands').glob('*.html')):
+    prior = subprocess.check_output(['git','show','d9a10b62ecaa719f783005045946502183a6b4de:brands/'+path.name],cwd=ROOT)
+    archived = BASE/'archive/cases-before-m05'/path.name
+    if archived.read_bytes()!=prior:errors.append('Case archive changed: '+path.name)
+    old=Page(path);old.feed(prior.decode())
+    new=pages[path.resolve()]
+    if not old.ids <= new.ids:errors.append('Product anchors removed: '+path.name+': '+str(old.ids-new.ids))
+    for href in old.destinations:
+        if urlsplit(href).netloc in {'fonts.googleapis.com','fonts.gstatic.com'} or urlsplit(href).path.endswith('.css'):continue
+        if href not in new.destinations:errors.append('Product link removed: '+path.name+': '+href)
+print(json.dumps({'baseline_files_preserved': len(baseline)-len(intentional), 'intentional_baseline_updates': sorted(intentional), 'approved_hero_preserved': True, 'legacy_case_studies_archived_and_retained': 9, 'html_pages':len(pages), 'local_references_checked':checked, 'errors': errors}, indent=2))
 sys.exit(bool(errors))

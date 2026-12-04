@@ -1,3 +1,16 @@
+# Current visual review — M05
+
+See MILESTONE-05.md for current Screen03 comparison, genuine-image provenance,
+fixes and remaining differences. Actual screenshots:m05-screenshot-manifest.json
+and screenshots/m05. Compared mobile-reference.jpeg directly with final Azimuth
+393/gallery and1440 split; also inspected Arithmos393, Breaker430, PULSE393,
+Ingredient430. Final caption moved off slogan. Every11 route has real393/430
+captures; Azimuth/Arithmos/Breaker have1440/1920. Seven further UI galleries and
+Arithmos original mark are missing; no placeholder screenshots were invented.
+Whole-site acceptance still requires M06/M07 and owner approval.
+
+---
+
 # Current visual review — M04
 
 See MILESTONE-04.md for the final current comparison, fixes and honest remaining

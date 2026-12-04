@@ -1,3 +1,45 @@
+# CURRENT — Obsidian Luxury Edition / Milestone05
+
+4 December 2026 (America/New_York). Branch redesign/obsidian-luxury, draft PR35.
+Common product-page implementation complete for all eleven routes; specific
+missing gallery material and final visual differences remain explicitly documented.
+Production/main/domain unchanged. Previous stable checkpoint:
+d9a10b62ecaa719f783005045946502183a6b4de.
+Latest verified M05 source commit: recorded in the next checkpoint update.
+
+## Implemented / changed files
+
+All11 brands/*.html, shared product.css and product.js:Screen03 cinematic intro,
+original available marks, current source-backed summaries/stages/actions, actual
+galleries where available, native-dialog image viewer, compact menu, real return
+links. All prior narratives retained with historical context and exact source
+archives; old anchors and destinations preserved. Added two genuine Azimuth
+renderer images and original website favicon, manifests/provenance/catalog,
+QA script, screenshots/m05 and MILESTONE-05.md. Homepage/M04 source unchanged.
+
+## Verification / findings / differences
+
+121 page/viewport checks across11 routes x11 sizes pass; final44 pass follows
+caption-overlap fix.15 interaction groups and4 no-JS routes pass.470 local refs,
+13 primary pages,33 unchanged baseline files and11 exact case archives verified.
+Actual393/430 for all11,1440/1920 for3 lead products. Azimuth directly compared
+with reference Screen03; selected other pages visually reviewed. Code/source
+presence is not independent acceptance of the underlying products.
+Breaker counts corrected; Daybreak voice confirmed in code despite old README;
+Quantara development branch inspected; Arithmos PWA/native distinction retained.
+Source details, files/checks/fixes and remaining differences:MILESTONE-05.md.
+Missing7 verified product UI gallery sets; Arithmos approved logo/public URL.
+No invented screenshots/demo/marks, no final pixel-perfect/Lighthouse claim.
+
+## Next concrete task
+
+M06 Motion & Polish:direct visual reference refinement, material edge blending,
+subtle motion/hover and reduced-motion checks; follow up genuine gallery material
+without inventing it. Preserve homepage approval and current factual content.
+M07 Vercel Preview/real performance measurements/owner approval remain.
+
+---
+
 # Current progress — Milestone04
 
 4 December 2026 (America/New_York). Branch redesign/obsidian-luxury, draft PR35.

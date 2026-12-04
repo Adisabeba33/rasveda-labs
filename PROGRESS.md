@@ -4,7 +4,7 @@
 M02 header/hero implementation and scoped QA complete; final owner acceptance
 and whole-site reconstruction remain pending. Production/main/domain unchanged.
 Previous stable checkpoint: f808f8994a15c5f7737d3e7b86fcc1c9e089cbbf.
-Latest verified M02 source commit: recorded in the next checkpoint update.
+Latest verified M02 source commit: fe9fdb1e78ab167d19336fb3f421e2c4e29b4943.
 
 ## Implemented / changed files
 

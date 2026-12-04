@@ -7,7 +7,7 @@ M02-next-task advice below. One primary milestone per session remains the rule.
 Repository Adisabeba33/rasveda-labs. Branch redesign/obsidian-luxury; draft PR35.
 Recovery: backup/pre-obsidian-2026-12-03 →4ce958504fc22848e94624a4c9419fb5f9ad2997.
 Previous stable checkpoint f808f8994a15c5f7737d3e7b86fcc1c9e089cbbf.
-Latest verified M02 source commit: recorded in the next checkpoint update.
+Latest verified M02 source commit: fe9fdb1e78ab167d19336fb3f421e2c4e29b4943.
 No production deployment/main merge/domain change before owner approval.
 
 ## Current implementation

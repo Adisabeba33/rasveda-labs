@@ -1,3 +1,15 @@
+## Contact update · 6 December 2026
+
+Owner requested rasvedalabs@gmail.com everywhere contacts appear. Updated visible
+addresses and all mailto links on the homepage and all11 product pages, including
+Pitch us, Join the Lab and retained Duke & Lume contact content. Subject parameters
+are preserved. Updated current contact documentation and existing QA expectations;
+historical source archives remain unchanged. Checks: static reference/preservation
+verifier, JavaScript syntax and complete active-page email inventory. Previous
+stable commit:a26e5ab91292f26736c15245a9e6f601617aae42. Main publication is authorized
+by the owner's earlier publication approval and this contact-change request.
+Next: verify the deployed contact links on both public domains.
+
 # CURRENT — Published for owner review / Milestone07
 
 4 December 2026 (America/New_York). Owner authorized main publication for review

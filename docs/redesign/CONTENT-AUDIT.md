@@ -82,8 +82,8 @@ not a reason to mark untouched products verified today.
 - Sample Arithmos graph is conceptual marketing imagery, not a screenshot of
   implemented financial modules. Label it conceptual if used; prefer real UI.
 - No Watch Reel without an actual reel. No fake screenshots/demo buttons.
-- Existing contact: mailto:hello@rasveda.com. Preserve it; domain difference is
-  pre-existing and mailbox deliverability has not been tested by sending mail.
+- Owner-confirmed contact (6 December 2026): mailto:rasvedalabs@gmail.com.
+  All active contact links use it; no test email has been sent.
 - Sample social icons are not verified destinations. Only add confirmed URLs.
 
 `existing-external-links.json` preserves all20 unique external href/src references

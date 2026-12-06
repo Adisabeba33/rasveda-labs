@@ -116,8 +116,8 @@ try {
    assert(await page.locator('.company-background').evaluate(el=>el.open));
    assert(await page.locator('#philosophy').isVisible());
    report.interactions.push('Preserved About anchor opens company disclosure');
-   assert((await page.getByRole('link',{name:'Pitch us',exact:true}).last().getAttribute('href')).startsWith('mailto:hello@rasveda.com?subject='));
-   assert((await page.getByRole('link',{name:'Join the Lab',exact:true}).getAttribute('href')).startsWith('mailto:hello@rasveda.com?subject='));
+   assert((await page.getByRole('link',{name:'Pitch us',exact:true}).last().getAttribute('href')).startsWith('mailto:rasvedalabs@gmail.com?subject='));
+   assert((await page.getByRole('link',{name:'Join the Lab',exact:true}).getAttribute('href')).startsWith('mailto:rasvedalabs@gmail.com?subject='));
    await page.emulateMedia({reducedMotion:'reduce'});
    const duration=await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--obs-duration').trim());
    assert.equal(duration,'0ms');report.interactions.push('Reduced motion token resolves to 0ms');

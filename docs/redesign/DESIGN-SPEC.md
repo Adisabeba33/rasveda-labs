@@ -90,9 +90,8 @@ validated; legacy site stays at9 until that content migration.
 | What's Next | Sunrise mountain blends to black; New ideas are always in the lab; Pitch us / Join the Lab; existing logo and real contacts/footer |
 
 No reel, demo, screenshot gallery, social profile or store button without real
-material/URL. Existing contact is hello@rasveda.com, not a confirmed rasveda.dev
-mailbox. No existing social links, contact form, legal pages or integrations were
-found in site HTML. Preserve existing contact and document missing destinations;
+material/URL. Owner-confirmed contact (6 December 2026): rasvedalabs@gmail.com. No existing social links, contact form, legal pages or integrations were
+found in site HTML. Use this address for all contact actions and document missing destinations;
 do not invent legal/company registration claims or submit messages during QA.
 Conceptual device images must be labeled as software visualizations on product
 pages; a radio/compass sculpture is not evidence of a hardware manufacturing business.

@@ -75,8 +75,12 @@ for name in ['styles/obsidian/home.css','scripts/main.js']:
 # Main philosophy/approach/contact copy is moved, not rewritten.
 philosophy = original[original.index('    <!-- PHILOSOPHY -->'):original.index('    <!-- BRANDS -->')]
 if philosophy not in current: errors.append('Original philosophy HTML changed')
+# Owner-approved contact migration; historical archives remain byte-identical.
+def current_contact(value):
+    return value.replace('hello@rasveda.com', 'rasvedalabs@gmail.com')
+
 remaining = original[original.index('    <!-- APPROACH -->'):original.index('  </main>')].replace('id="approach"', 'id="approach-background"').replace('id="contact"','id="contact-background"')
-if remaining not in current: errors.append('Original approach/contact HTML changed')
+if current_contact(remaining) not in current: errors.append('Original approach/contact HTML changed')
 
 old_page = Page(ROOT / 'index.html')
 old_page.feed(original)
@@ -86,7 +90,7 @@ if not old_page.ids <= new_page.ids:
 for href in set(old_page.destinations):
     if urlsplit(href).netloc in {'fonts.googleapis.com', 'fonts.gstatic.com'}:
         continue  # Home fonts are now served locally.
-    if href not in new_page.links:
+    if current_contact(href) not in new_page.links:
         errors.append(f'Original homepage reference removed: {href}')
 
 for path, p in pages.items():
@@ -109,6 +113,6 @@ for path in sorted((ROOT/'brands').glob('*.html')):
     if not old.ids <= new.ids:errors.append('Product anchors removed: '+path.name+': '+str(old.ids-new.ids))
     for href in old.destinations:
         if urlsplit(href).netloc in {'fonts.googleapis.com','fonts.gstatic.com'} or urlsplit(href).path.endswith('.css'):continue
-        if href not in new.destinations:errors.append('Product link removed: '+path.name+': '+href)
+        if current_contact(href) not in new.destinations:errors.append('Product link removed: '+path.name+': '+href)
 print(json.dumps({'baseline_files_preserved': len(baseline)-len(intentional), 'intentional_baseline_updates': sorted(intentional), 'approved_hero_preserved': True, 'legacy_case_studies_archived_and_retained': 9, 'html_pages':len(pages), 'local_references_checked':checked, 'errors': errors}, indent=2))
 sys.exit(bool(errors))

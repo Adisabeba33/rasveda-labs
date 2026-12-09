@@ -1,0 +1,14 @@
+[
+  {
+    "path": "public/images/obsidian/toolbox/caliber-interface.webp",
+    "sha256": "d4d7d845a980ef216122e05290fb480d29ecf80a02cd21f928428d87baf8e895",
+    "source": "Actual Caliber 0.4.0 Classic capture, Adisabeba33/Caliber-, docs/reviews/classic-0.4.0-390.png; original Git blob 7dfd2f3bf2ea43538d2f998f59c34b7f9f8aec8d",
+    "processing": "PNG to WebP quality93; no interface alteration"
+  },
+  {
+    "path": "public/images/obsidian/toolbox/level-interface.webp",
+    "sha256": "0c655c6f93ef2ac9b95b1c7f61af96f6f9132f1ab0d7b8da20067b01cc2ae0d5",
+    "source": "Actual public test build https://rasveda-level.vercel.app/ on 6 December 2026; JS index-BvDPLhT0.js, CSS index-D5pBk09X.css. Chromium rendered the unconnected interface through trusted curl response replay because direct browser HTTPS transport failed. No simulated sensor values.",
+    "processing": "PNG to WebP quality93; no interface alteration"
+  }
+]

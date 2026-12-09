@@ -1,3 +1,12 @@
+# Toolbox addition — 6 December 2026
+
+New collection page and portfolio exhibit follow the existing Obsidian system.
+Actual1440/1920/393/430 captures, inspected compositions, fixes and limitations:
+[TOOLBOX.md](TOOLBOX.md), screenshots/toolbox/. No new pixel-perfect or Lighthouse
+claim. All11 existing projects and approved Hero artwork are retained.
+
+---
+
 # Publication checkpoint — M07
 
 The source was published for owner review under explicit main authorization.

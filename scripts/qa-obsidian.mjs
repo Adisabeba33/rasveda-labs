@@ -39,7 +39,7 @@ try {
   assert(metrics.fonts.every(f=>f.status!=='error'),`font loading failure at ${width}`);
   assert(await page.evaluate(family=>document.fonts.check(`400 24px "${family}"`)&&document.fonts.check(`italic 400 24px "${family}"`)&&document.fonts.check('400 16px "Obsidian Sans"'),foundation?'Obsidian Serif':'Obsidian Display'),`required font not ready at ${width}`);
   if(!foundation){
-   assert.equal(await page.locator('.exhibit').count(),11);
+   assert.equal(await page.locator('.exhibit').count(),12);
    for(const image of await page.locator('.exhibit__art,.direction img,.lab-craft img,.lab-next img').all()){if(await image.isVisible()){await image.scrollIntoViewIfNeeded();await image.evaluate(img=>img.decode());}}
    await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
   }
@@ -109,9 +109,9 @@ try {
     for(const el of await visible.all()) assert.equal(await el.getAttribute('data-domain'),domain);
     assert.equal(await link.getAttribute('aria-current'),'true');
     await page.getByRole('button',{name:'Show all projects',exact:true}).click();
-    assert.equal(await visible.count(),11);
+    assert.equal(await visible.count(),12);
    }
-   report.interactions.push('All six category filters and Show all work; eleven projects retained');
+   report.interactions.push('All six category filters and Show all work; twelve projects including Toolbox');
    await page.locator('.mobile-chapters a[href="#philosophy"]').click();
    assert(await page.locator('.company-background').evaluate(el=>el.open));
    assert(await page.locator('#philosophy').isVisible());

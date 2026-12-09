@@ -1,3 +1,20 @@
+# CURRENT — Toolbox collection
+
+## Toolbox · 6 December 2026
+
+Added Toolbox as one portfolio collection, with Level and Caliber inside; retained
+all11 existing projects. New route:brands/toolbox.html. New scoped toolbox.css,
+2 actual interface WebPs, source manifest, focused browser QA and6 screenshots.
+Updated homepage exhibit/directory/count/metadata and existing QA count/intentional
+new-route handling. Details and extension instructions:docs/redesign/TOOLBOX.md.
+Verified10 widths360–1920, mobile flows/menu/return, no-JS, images and44px actions;
+static verifier537 references/14 pages/33 unchanged baseline files. Fixed mobile
+hit area and image-caption spacing. No unverified Caliber launch link or Level
+accuracy claim. Stable prior commit:3e92f14ddb3e84bf523a1929f932e7334a210e3e.
+Next: verify published Toolbox on rasveda.dev and Vercel; owner visual review.
+
+---
+
 # CURRENT — Contact email update
 
 ## Contact update · 6 December 2026

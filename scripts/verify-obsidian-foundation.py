@@ -67,7 +67,7 @@ current = (ROOT / 'index.html').read_text()
 header = '  <header class="site-header"'
 old_top = m02[m02.index(header):m02.index('    <!-- PHILOSOPHY -->')]
 new_top = current[current.index(header):current.index('    <!-- MOBILE WORK')]
-if old_top.replace('<dt>9</dt><dd>Projects', '<dt>11</dt><dd>Projects') != new_top:
+if old_top.replace('<dt>9</dt><dd>Projects', '<dt>12</dt><dd>Projects') != new_top:
     errors.append('Approved header/hero changed beyond project count')
 for name in ['styles/obsidian/home.css','scripts/main.js']:
     saved = subprocess.check_output(['git','show','98b4c11aa22a7af589c4b4642fdde3577705734b:'+name], cwd=ROOT)
@@ -99,12 +99,14 @@ for path, p in pages.items():
 for path in sorted((ROOT / 'styles').rglob('*.css')):
     for match in re.finditer(r'''url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)''', path.read_text()):
         check(path, next(value for value in match.groups() if value is not None).strip())
-for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()) + json.loads((BASE / 'category-asset-manifest.json').read_text()) + json.loads((BASE / 'm05-asset-manifest.json').read_text()) + json.loads((BASE / 'm06-asset-manifest.json').read_text()):
+for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()) + json.loads((BASE / 'category-asset-manifest.json').read_text()) + json.loads((BASE / 'm05-asset-manifest.json').read_text()) + json.loads((BASE / 'm06-asset-manifest.json').read_text()) + json.loads((BASE / 'toolbox-assets.json').read_text()):
     path = ROOT / entry['path']
     if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != entry['sha256']:
         errors.append(f'Artwork manifest mismatch: {entry["path"]}')
 # M05 archives preserve every pre-reconstruction case exactly; old anchor destinations survive.
 for path in sorted((ROOT/'brands').glob('*.html')):
+    if path.name == 'toolbox.html':
+        continue  # New collection page has no inherited case-study archive.
     prior = subprocess.check_output(['git','show','d9a10b62ecaa719f783005045946502183a6b4de:brands/'+path.name],cwd=ROOT)
     archived = BASE/'archive/cases-before-m05'/path.name
     if archived.read_bytes()!=prior:errors.append('Case archive changed: '+path.name)

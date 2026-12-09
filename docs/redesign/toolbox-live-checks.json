@@ -1,0 +1,132 @@
+{
+  "verified_at": "2026-12-09T16:03:45.820945+00:00",
+  "source_commit": "ae5bb6070cc367ee2f9b40646fa7bf204738c877",
+  "checks": [
+    {
+      "url": "https://rasveda.dev/",
+      "status": 200,
+      "source_match": true,
+      "sha256": "48e094681de1e041506fc9f2873509d90a097d13aa338027ab220424dd87d3d1"
+    },
+    {
+      "url": "https://rasveda.dev/brands/toolbox.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "78d64cc73d3715eabbb6e30699d48cd56003ba5118fdb320c4daea050a1b5656"
+    },
+    {
+      "url": "https://rasveda.dev/styles/obsidian/toolbox.css",
+      "status": 200,
+      "source_match": true,
+      "sha256": "64a22be376d5013b21f1b95f6f9f04877e1f470463a36d0f542eaf4d9184ac19"
+    },
+    {
+      "url": "https://rasveda.dev/public/images/obsidian/toolbox/level-interface.webp",
+      "status": 200,
+      "source_match": true,
+      "sha256": "0c655c6f93ef2ac9b95b1c7f61af96f6f9132f1ab0d7b8da20067b01cc2ae0d5"
+    },
+    {
+      "url": "https://rasveda.dev/public/images/obsidian/toolbox/caliber-interface.webp",
+      "status": 200,
+      "source_match": true,
+      "sha256": "d4d7d845a980ef216122e05290fb480d29ecf80a02cd21f928428d87baf8e895"
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/",
+      "status": 200,
+      "source_match": true,
+      "sha256": "48e094681de1e041506fc9f2873509d90a097d13aa338027ab220424dd87d3d1"
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/brands/toolbox.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "78d64cc73d3715eabbb6e30699d48cd56003ba5118fdb320c4daea050a1b5656"
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/styles/obsidian/toolbox.css",
+      "status": 200,
+      "source_match": true,
+      "sha256": "64a22be376d5013b21f1b95f6f9f04877e1f470463a36d0f542eaf4d9184ac19"
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/public/images/obsidian/toolbox/level-interface.webp",
+      "status": 200,
+      "source_match": true,
+      "sha256": "0c655c6f93ef2ac9b95b1c7f61af96f6f9132f1ab0d7b8da20067b01cc2ae0d5"
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/public/images/obsidian/toolbox/caliber-interface.webp",
+      "status": 200,
+      "source_match": true,
+      "sha256": "d4d7d845a980ef216122e05290fb480d29ecf80a02cd21f928428d87baf8e895"
+    },
+    {
+      "url": "https://rasveda.dev/brands/arithmos.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "3ebd1a163ab4bb52ca9331179bf0e4a2abd1850bd8b7300ce59fe6ba1cd679d5"
+    },
+    {
+      "url": "https://rasveda.dev/brands/daybreak.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "192df4f862a4bdf8165e1cea3ca598c194d010df65c79c1673c66dec928f2039"
+    },
+    {
+      "url": "https://rasveda.dev/brands/dukelume.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "98307294cf6d5f632ac0e549eafeb12e624fafc17f29f8e14a3491a955b5bf67"
+    },
+    {
+      "url": "https://rasveda.dev/brands/ingredients.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "7b70976cc9bc0101e9e9b324b950dc9be4b5a83988af5513f0f4501fc022cc45"
+    },
+    {
+      "url": "https://rasveda.dev/brands/lezzgo2.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "667c11965e75f213a79d763169a0143c82e2d25094b3ac10b85aa48cac66dde5"
+    },
+    {
+      "url": "https://rasveda.dev/brands/pulse-azimuth.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "f0b55061eb387bb250798200250a624773f79f48f2e169a3d499b9a22a13ad04"
+    },
+    {
+      "url": "https://rasveda.dev/brands/pulse-breaker.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "943db5f688b73f9875fa13f964136bd28aab197d5b2b5d9da3135f8a527d1ce7"
+    },
+    {
+      "url": "https://rasveda.dev/brands/pulse.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "ca957d6f956dbf791938d462bcf7a3e5aef8e6038562f5c4681604da5ab45f6b"
+    },
+    {
+      "url": "https://rasveda.dev/brands/quantara.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "693e0fc2953bb24fc21fbaa0027a52df7dc754732d1f6a855bdc859838f69eb0"
+    },
+    {
+      "url": "https://rasveda.dev/brands/sianelara.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "03a21071de23157d464eb4f905740e32c521427dc33b4d68b835fb23d748dec8"
+    },
+    {
+      "url": "https://rasveda.dev/brands/soma.html",
+      "status": 200,
+      "source_match": true,
+      "sha256": "be9a44a72b5b77438217f5b714f4e99fc1e644f389868421f7076409dd4a3b40"
+    }
+  ]
+}

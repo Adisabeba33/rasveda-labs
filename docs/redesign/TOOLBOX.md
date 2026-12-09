@@ -58,3 +58,11 @@ Caliber public deployment is unavailable in its current README; replace the enqu
 action with a verified URL when published. Level hardware accuracy remains under
 validation in its own project. This site task does not implement either product.
 Publish current source, verify both public domains, then owner review.
+
+## Publication · 9 December 2026
+
+Source ae5bb6070cc367ee2f9b40646fa7bf204738c877 is published on main; Vercel and
+GitHub Pages both succeeded. Verified live browser navigation on rasveda.dev:
+collection → Caliber anchor → portfolio → Toolbox exhibit → collection. HTTP
+comparisons for both domains and all retained product routes:toolbox-live-checks.json.
+Current task is complete; next step is owner review and future collection additions.

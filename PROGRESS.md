@@ -1,3 +1,18 @@
+## Toolbox publication · 9 December 2026
+
+Published source ae5bb6070cc367ee2f9b40646fa7bf204738c877 on main. Vercel status and
+GitHub Pages deployment both succeeded. Live browser verified the primary-domain
+collection, Caliber anchor, return to portfolio and reopening via its exhibit.
+Production URL: https://rasveda.dev/brands/toolbox.html.
+10-viewport local QA and actual1440/1920/393/430 captures are retained in
+screenshots/toolbox. HTTP source comparison:toolbox-live-checks.json.
+Implementation complete for this request. Next:owner review; add future actual
+instruments following TOOLBOX.md. Caliber still has no public deployment in its
+current README; its contact action is intentional. No outstanding site-code work
+for Toolbox; prior whole-site Lighthouse/material limitations remain documented.
+
+---
+
 ## Toolbox · 6 December 2026
 
 Added Toolbox as one portfolio collection, with Level and Caliber inside; retained

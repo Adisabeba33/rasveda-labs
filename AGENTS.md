@@ -25,3 +25,8 @@ next concrete task. Keep a committed, recoverable checkpoint before ending.
   visual acceptance. Required final viewport captures:1440,1920,393,430.
 - Respect reduced motion, keyboard navigation,44px targets and readable contrast.
 - No final/pixel-perfect/Lighthouse claim without the corresponding measured evidence.
+
+- Owner correction, 10 December 2026: preserve the established photographic
+  banners, product cinema artwork and portfolio grid. Never replace them with
+  square logo JPEGs. Product logos belong inside their pages with seamless
+  integration; a visible black square or pasted-on image is unacceptable.

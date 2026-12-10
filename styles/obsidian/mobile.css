@@ -114,6 +114,8 @@
  .exhibit__category { display:none; }
  .exhibit__mobile-category { display:block; color:var(--obs-gold); font:400 8px/1.4 var(--obs-sans); text-transform:uppercase; letter-spacing:.1em; margin:0; }
  .exhibit--ingredients h3 { font-size:clamp(17px,4.9vw,21px); }
+ .exhibit--pulse h3 { max-width:110px; }
+ .exhibit--toolbox h3 { max-width:45%; }
  .footer-directory { flex:1; }
  .footer-directory>summary { display:list-item; min-height:44px; cursor:pointer; font:400 12px/1.4 var(--obs-sans); color:var(--obs-platinum); padding:0 0 12px; }
  .footer-directory h4 { display:none; }

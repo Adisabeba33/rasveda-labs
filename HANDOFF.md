@@ -1,3 +1,28 @@
+# CURRENT — Original artwork restored
+
+## Artwork restoration · 10 December 2026
+
+The owner rejected the square-logo presentation and requested the previous site
+visuals back. Restored original Azimuth/PTT photographs, Toolbox interface preview,
+product cinema images and original small page marks from 667590c. Removed the
+branding layout overrides and all five square-logo insertions from active pages.
+Current product names, routes, contact details and launch URLs are retained.
+Only mobile title wrapping accommodates the longer names within the original grid.
+The supplied JPEGs remain reference assets; this rollback does not present a new
+integrated-logo design. Future marks belong inside pages without a visible square.
+
+Checks:537 local references/14 pages,33 baseline files, exact source image attributes
+on all four restored pages,12 responsive page checks at393/430/1440/1920 plus the
+existing10-viewport Toolbox checks. No overflow, failed images or JS errors. Actual
+captures and reports:docs/redesign/screenshots/restore-artwork/. Visual review
+confirmed the photographs, original two-column mobile PTT row, Toolbox UI scene
+and removal of the pasted square blocks. The previous technical checks did not
+constitute owner design acceptance. Pre-restoration published checkpoint:561896e.
+Main publication is authorized by the owner's standing instruction and this live
+rollback request. Next:owner review of the restored site after deployment checks.
+
+---
+
 # CURRENT — Rasveda product branding
 
 ## Product branding · 10 December 2026

@@ -27,9 +27,12 @@ The portfolio contains twelve entries, including Rasveda Toolbox and its digital
 | **[Rasveda Toolbox](brands/toolbox.html)** | Digital instrument collection: Rasveda Level and Rasveda Caliber |
 
 Rasveda Level is the sensor-based level and inclinometer; Rasveda Caliber is the
-construction and engineering calculator. Current approved product logos are
-`assets/rasveda-{level,caliber,azimuth,toolbox,ptt}-logo.jpg`. Names and artwork were
-updated on 10 December 2026; existing project URLs remain compatible.
+construction and engineering calculator. Owner-supplied logo reference files are retained in
+`assets/rasveda-{level,caliber,azimuth,toolbox,ptt}-logo.jpg`. The photographic
+banners and prior page artwork were restored after owner feedback on 10 December
+2026. These square references are not displayed as banners or pasted into pages.
+Future logo integration belongs inside product pages without a visible square
+background. Current product names and existing URLs remain compatible.
 
 **Games**
 

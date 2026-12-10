@@ -1,0 +1,114 @@
+{
+  "browser": "158.0.8127.0",
+  "baseline": "667590c2596d5b82de1a002ba12b17d34a223a08",
+  "pages": [
+    {
+      "file": "index.html",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "images": "decoded",
+      "squareLogoInsertions": 0,
+      "errors": []
+    }
+  ]
+}

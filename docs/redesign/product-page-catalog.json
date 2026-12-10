@@ -1,6 +1,6 @@
 {
   "azimuth": {
-    "icon": "azimuth-original-favicon.svg",
+    "icon": "rasveda-azimuth-logo.jpg",
     "category": "Android instrument",
     "tagline": "Find your direction.",
     "desc": "A native Android compass and sensor instrument, designed for the phone you already carry.",
@@ -68,7 +68,7 @@
     ]
   },
   "pulse": {
-    "icon": "pulse-icon.png",
+    "icon": "rasveda-ptt-logo.jpg",
     "category": "Communication",
     "tagline": "Your people. One frequency.",
     "desc": "Hold the button and your people hear you. Internet push-to-talk, a pager, a team map and public waves in one application.",
@@ -79,7 +79,7 @@
       "Channel maps and SOS with the required access-code controls.",
       "Public conversations, radio and optional speaker video."
     ],
-    "note": "PULSE is software using an internet connection. Browser audio routing, background behavior and video support depend on the device. The radio-like scene is conceptual, not manufactured equipment.",
+    "note": "Rasveda PTT is software using an internet connection. Browser audio routing, background behavior and video support depend on the device.",
     "gallery": []
   },
   "soma": {

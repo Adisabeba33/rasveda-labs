@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Rasveda Level",
+    "path": "assets/rasveda-level-logo.jpg",
+    "source": "A521119A-CE46-4FE9-B015-6FD8581602B4(1).jpeg",
+    "provenance": "Owner supplied in the 10 December 2026 branding update; original JPEG copied byte-for-byte.",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 321497,
+    "sha256": "207d078167af442ac8cefdf61d397004a36fcbaf66dbbf72924dff923319470d"
+  },
+  {
+    "name": "Rasveda Caliber",
+    "path": "assets/rasveda-caliber-logo.jpg",
+    "source": "2C92F7DF-9D53-47D2-986A-9B3878A1D5CB.jpeg",
+    "provenance": "Owner supplied in the 10 December 2026 branding update; original JPEG copied byte-for-byte.",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 328535,
+    "sha256": "3c3ac99aef13240a4cadaaa2efe59ce19de59485c03c92e1967f86f639a26414"
+  },
+  {
+    "name": "Rasveda Azimuth",
+    "path": "assets/rasveda-azimuth-logo.jpg",
+    "source": "FCC7B7E4-61C9-4F8A-B137-A3F33AC08E82.jpeg",
+    "provenance": "Owner supplied in the 10 December 2026 branding update; original JPEG copied byte-for-byte.",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 279561,
+    "sha256": "789e812a09314acc953597c8368e6a2763092f11969612c92a4aa1d589e1e09a"
+  },
+  {
+    "name": "Rasveda Toolbox",
+    "path": "assets/rasveda-toolbox-logo.jpg",
+    "source": "596C8D66-7F8E-43A2-9D7E-A45F65D0BEE7(1).jpeg",
+    "provenance": "Owner supplied in the 10 December 2026 branding update; original JPEG copied byte-for-byte.",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 235925,
+    "sha256": "112c2bdfaed7fa5142edee484e3d47a68c92cc41959944b3092a0902fe8b7b35"
+  },
+  {
+    "name": "Rasveda PTT",
+    "path": "assets/rasveda-ptt-logo.jpg",
+    "source": "F6B7B7A7-6EBB-42D3-8325-A010DA2105E6(1).jpeg",
+    "provenance": "Owner supplied in the 10 December 2026 branding update; original JPEG copied byte-for-byte.",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 198423,
+    "sha256": "722288c89d9ee121cb122d281324163d796fcefa9fb5c1f55197ccf82c6770dd"
+  }
+]

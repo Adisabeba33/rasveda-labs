@@ -1,3 +1,32 @@
+# CURRENT — Rasveda product branding
+
+## Product branding · 10 December 2026
+
+Owner requested the five supplied logos and corresponding names on the Rasveda
+website: Rasveda Level, Rasveda Caliber, Rasveda Azimuth, Rasveda Toolbox and
+Rasveda PTT. Added five byte-identical owner JPEGs and branding-assets.json.
+Updated index.html, brands/{pulse,pulse-azimuth,toolbox}.html, current catalogs,
+README and scoped styles/obsidian/branding.css. Original marks, routes and product
+launch destinations remain available; actual interface galleries are retained.
+
+Checks: 529 local references/14 pages, 33 baseline files, approved homepage hero,
+all five source checksums, JavaScript syntax and diff whitespace pass. Actual
+Chromium 158 browser checks: 28 page/viewport combinations (360,393,430,768,1024,
+1440,1920), logo-side mobile card navigation, menu Escape, gallery viewing and
+no-JS product content. Existing Toolbox QA passes all 10 viewports and its flows.
+Captures/reports: docs/redesign/screenshots/branding/. Desktop/mobile captures
+were visually reviewed; square logos use contain without cropping. Mobile PTT
+now uses a full-width row to accommodate its complete name and mark.
+
+Implementation checkpoint: dcd765772ee9cae7335a0aae53d66cd2902fb054.
+Previous published source: 667590c. Automatic approval review rejected the direct
+main push because it triggers production deployment and requires owner approval.
+Remote main was verified unchanged. Changes are prepared for a review branch/PR;
+next: obtain explicit owner approval to merge and publish, then verify both domains.
+Details and name/asset mapping: docs/redesign/BRANDING-2026-12-10.md.
+
+---
+
 # CURRENT — Toolbox published
 
 ## Toolbox publication · 9 December 2026

@@ -9,7 +9,7 @@ intersection of sensory experience, science and everyday wellbeing.
 
 ## Portfolio
 
-The portfolio contains eleven projects presented in three families on the home page.
+The portfolio contains twelve entries, including Rasveda Toolbox and its digital instruments.
 
 **Technology & consumer ventures**
 
@@ -18,12 +18,18 @@ The portfolio contains eleven projects presented in three families on the home p
 | **LezzGo2** | Live-map social |
 | **SŌMA** | Sensory sommelier |
 | **Ingredient.help** | Scan & verdict — food, cosmetics, pet food |
-| **PULSE** | Social walkie-talkie — live voice, pager, team map & radio |
+| **Rasveda PTT** | Social walkie-talkie — live voice, pager, team map & radio |
 | **Daybreak** | Voice & AI planner |
 | **Quantara** | Market intelligence |
 | **Sianelara** | Institute of Meaning |
-| **Pulse Azimuth** | Android compass & sensor instrument · in development |
+| **Rasveda Azimuth** | Android compass & sensor instrument · in development |
 | **Arithmos** | Personal finance PWA beta · native foundation in development |
+| **[Rasveda Toolbox](brands/toolbox.html)** | Digital instrument collection: Rasveda Level and Rasveda Caliber |
+
+Rasveda Level is the sensor-based level and inclinometer; Rasveda Caliber is the
+construction and engineering calculator. Current approved product logos are
+`assets/rasveda-{level,caliber,azimuth,toolbox,ptt}-logo.jpg`. Names and artwork were
+updated on 10 December 2026; existing project URLs remain compatible.
 
 **Games**
 

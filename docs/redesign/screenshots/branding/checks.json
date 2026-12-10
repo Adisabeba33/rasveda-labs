@@ -1,0 +1,237 @@
+{
+  "browser": "158.0.8127.0",
+  "transport": "file:// static source",
+  "pages": [
+    {
+      "file": "index.html",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/toolbox.html",
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/toolbox.html",
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/toolbox.html",
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/toolbox.html",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/toolbox.html",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/toolbox.html",
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse-azimuth.html",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/pulse.html",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "file": "brands/toolbox.html",
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "images": "decoded",
+      "errors": []
+    }
+  ],
+  "flows": [
+    "Mobile azimuth logo-side click opens pulse-azimuth",
+    "Mobile pulse logo-side click opens pulse",
+    "Mobile toolbox logo-side click opens toolbox",
+    "Azimuth screenshot viewer and Escape",
+    "Three changed product routes retain no-JavaScript content, story and anchors"
+  ]
+}

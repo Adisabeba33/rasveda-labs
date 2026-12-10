@@ -18,11 +18,13 @@ Captures/reports: docs/redesign/screenshots/branding/. Desktop/mobile captures
 were visually reviewed; square logos use contain without cropping. Mobile PTT
 now uses a full-width row to accommodate its complete name and mark.
 
-Implementation checkpoint: dcd765772ee9cae7335a0aae53d66cd2902fb054.
-Previous published source: 667590c. Automatic approval review rejected the direct
-main push because it triggers production deployment and requires owner approval.
-Remote main was verified unchanged. Changes are prepared for a review branch/PR;
-next: obtain explicit owner approval to merge and publish, then verify both domains.
+Published source: 4d9da514af6ed266e546053d39d06741678e1609 (PR36).
+The owner explicitly approved merging and publishing on 10 December 2026.
+Vercel production and GitHub Pages workflow45 both succeeded. All20 live HTTP
+checks on rasveda.dev and rasveda-labs-obsidian.vercel.app match the source bytes:
+homepage, three changed product pages, branding.css and all five logo JPEGs.
+Evidence: docs/redesign/branding-live-checks.json. Previous source:667590c.
+Implementation and publication are complete. Next:owner visual review.
 Details and name/asset mapping: docs/redesign/BRANDING-2026-12-10.md.
 
 ---

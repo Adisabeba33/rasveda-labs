@@ -99,7 +99,7 @@ for path, p in pages.items():
 for path in sorted((ROOT / 'styles').rglob('*.css')):
     for match in re.finditer(r'''url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)''', path.read_text()):
         check(path, next(value for value in match.groups() if value is not None).strip())
-for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()) + json.loads((BASE / 'category-asset-manifest.json').read_text()) + json.loads((BASE / 'm05-asset-manifest.json').read_text()) + json.loads((BASE / 'm06-asset-manifest.json').read_text()) + json.loads((BASE / 'toolbox-assets.json').read_text()):
+for entry in json.loads((BASE / 'asset-manifest.json').read_text()) + json.loads((BASE / 'product-asset-manifest.json').read_text()) + json.loads((BASE / 'category-asset-manifest.json').read_text()) + json.loads((BASE / 'm05-asset-manifest.json').read_text()) + json.loads((BASE / 'm06-asset-manifest.json').read_text()) + json.loads((BASE / 'toolbox-assets.json').read_text()) + json.loads((BASE / 'branding-assets.json').read_text()):
     path = ROOT / entry['path']
     if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != entry['sha256']:
         errors.append(f'Artwork manifest mismatch: {entry["path"]}')

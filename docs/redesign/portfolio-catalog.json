@@ -1,7 +1,7 @@
 [
   {
     "key": "azimuth",
-    "name": "Pulse Azimuth",
+    "name": "Rasveda Azimuth",
     "slug": "pulse-azimuth",
     "category": "Intelligent navigation<br>Android software",
     "stage": "Android development build",
@@ -33,7 +33,7 @@
   },
   {
     "key": "pulse",
-    "name": "PULSE",
+    "name": "Rasveda PTT",
     "slug": "pulse",
     "category": "Human communication<br>Walkie-talkie app",
     "stage": "Web prototype",

@@ -1,0 +1,90 @@
+{
+  "base": "file:///workspace/scratch/637a6bc39f4f/rasveda-labs/index.html",
+  "browser": "158.0.8127.0",
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "instruments": 2,
+      "images": "decoded",
+      "errors": []
+    }
+  ],
+  "flows": [
+    "Mobile category → Toolbox → Caliber anchor; menu Escape; portfolio return",
+    "No-JavaScript content and instrument anchors; reduced-motion layout"
+  ]
+}

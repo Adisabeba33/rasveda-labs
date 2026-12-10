@@ -10,7 +10,7 @@ const require=createRequire(resolve(runtime,'qa-loader.cjs'));
 const {chromium}=require('playwright-core');
 const {default:binary}=await import(pathToFileURL(require.resolve('@sparticuz/chromium')).href);
 const base=process.env.TOOLBOX_QA_URL||'http://127.0.0.1:8765/';
-const out=resolve('docs/redesign/screenshots/toolbox');await mkdir(out,{recursive:true});
+const out=resolve(process.env.TOOLBOX_QA_OUTPUT||'docs/redesign/screenshots/toolbox');await mkdir(out,{recursive:true});
 const browser=await chromium.launch({args:binary.args,executablePath:await binary.executablePath(),headless:true});
 const report={base,browser:browser.version(),viewports:[],flows:[]};
 try{
@@ -32,7 +32,7 @@ try{
    await page.getByRole('link',{name:'Back to the portfolio',exact:true}).click();assert(page.url().endsWith('#brands'));
    assert.equal(await page.locator('.exhibit').count(),12);assert.equal(await page.locator('.hero__stats dt').first().innerText(),'12');
    await page.locator('[data-direction="navigation"]').click();assert(await page.locator('[data-project="toolbox"]').isVisible());assert.equal(await page.locator('.exhibit:not([hidden])').count(),2);
-   await page.getByRole('link',{name:'Explore Toolbox instruments',exact:true}).click();assert(page.url().endsWith('/brands/toolbox.html'));
+   await page.getByRole('link',{name:'Explore Rasveda Toolbox instruments',exact:true}).click();assert(page.url().endsWith('/brands/toolbox.html'));
    report.flows.push('Mobile category → Toolbox → Caliber anchor; menu Escape; portfolio return');
   }
   if([393,1440].includes(width)){

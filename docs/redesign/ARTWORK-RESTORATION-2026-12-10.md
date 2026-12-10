@@ -45,4 +45,11 @@ composition are restored. Current full product names remain, with natural line
 wrapping. Technical checks establish correct restoration, not owner acceptance
 of the rejected branding work or approval of a future logo treatment.
 
-Next:verify main deployment and public source bytes, then owner visual review.
+## Publication
+
+Published restoration:52a665ca13f374f2ca3429dec3f3fbc52fb89a5c.
+Vercel and GitHub Pages workflow47 succeeded. All20 public HTTP checks on both
+domains match the restored source bytes:home, three product pages, shared styles
+and the original photographs/interfaces. Evidence:artwork-restoration-live-checks.json.
+
+The restoration is complete. Next:owner visual review.

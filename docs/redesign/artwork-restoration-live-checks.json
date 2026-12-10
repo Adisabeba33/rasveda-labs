@@ -1,0 +1,166 @@
+{
+  "checked_at": "2026-12-10T19:46:58.723547+00:00",
+  "source_commit": "52a665ca13f374f2ca3429dec3f3fbc52fb89a5c",
+  "checks": [
+    {
+      "url": "https://rasveda.dev/",
+      "status": 200,
+      "bytes": 35706,
+      "expected_sha256": "676d2f43dba9d9aedac6d764b20b5eaae1e6b057873fb935387de936ac184da0",
+      "actual_sha256": "676d2f43dba9d9aedac6d764b20b5eaae1e6b057873fb935387de936ac184da0",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/brands/pulse.html",
+      "status": 200,
+      "bytes": 13793,
+      "expected_sha256": "68b2a487bd97bcab98de2a2a7546974960b1fdeb9719e32ac82e6e2d8220fbb8",
+      "actual_sha256": "68b2a487bd97bcab98de2a2a7546974960b1fdeb9719e32ac82e6e2d8220fbb8",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/brands/pulse-azimuth.html",
+      "status": 200,
+      "bytes": 8508,
+      "expected_sha256": "761cd7e30b9df9cf191b801fa09bf21fdb061413017e6fd3e7b08435e6cb8c73",
+      "actual_sha256": "761cd7e30b9df9cf191b801fa09bf21fdb061413017e6fd3e7b08435e6cb8c73",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/brands/toolbox.html",
+      "status": 200,
+      "bytes": 7796,
+      "expected_sha256": "05722549d2309573cbf014ae2d5b3d38b2ac35c8b4aeddd3eeee92ef5d53991b",
+      "actual_sha256": "05722549d2309573cbf014ae2d5b3d38b2ac35c8b4aeddd3eeee92ef5d53991b",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/styles/obsidian/mobile.css",
+      "status": 200,
+      "bytes": 10893,
+      "expected_sha256": "affffe3df542590e4be8d47cbbfa8538e40c2d09780a361f0f731907a5ca98b7",
+      "actual_sha256": "affffe3df542590e4be8d47cbbfa8538e40c2d09780a361f0f731907a5ca98b7",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/styles/obsidian/product.css",
+      "status": 200,
+      "bytes": 10841,
+      "expected_sha256": "fbd40dd1b647a583b3f4328c2e774083bb5fc74d9c9cd292ae6b8216c02c99e7",
+      "actual_sha256": "fbd40dd1b647a583b3f4328c2e774083bb5fc74d9c9cd292ae6b8216c02c99e7",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/public/images/obsidian/products/azimuth-1200.webp",
+      "status": 200,
+      "bytes": 75094,
+      "expected_sha256": "9586badb38e3ddc0deefd0ad7d4837731b58bf902e46b5b3af3c1a1b4bd6be27",
+      "actual_sha256": "9586badb38e3ddc0deefd0ad7d4837731b58bf902e46b5b3af3c1a1b4bd6be27",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/public/images/obsidian/products/pulse-960.webp",
+      "status": 200,
+      "bytes": 32256,
+      "expected_sha256": "f21d65a7106e273349d5725a47d29887b947f659cef51ba160de897b46e25f24",
+      "actual_sha256": "f21d65a7106e273349d5725a47d29887b947f659cef51ba160de897b46e25f24",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/public/images/obsidian/toolbox/level-interface.webp",
+      "status": 200,
+      "bytes": 111960,
+      "expected_sha256": "0c655c6f93ef2ac9b95b1c7f61af96f6f9132f1ab0d7b8da20067b01cc2ae0d5",
+      "actual_sha256": "0c655c6f93ef2ac9b95b1c7f61af96f6f9132f1ab0d7b8da20067b01cc2ae0d5",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda.dev/public/images/obsidian/toolbox/caliber-interface.webp",
+      "status": 200,
+      "bytes": 48998,
+      "expected_sha256": "d4d7d845a980ef216122e05290fb480d29ecf80a02cd21f928428d87baf8e895",
+      "actual_sha256": "d4d7d845a980ef216122e05290fb480d29ecf80a02cd21f928428d87baf8e895",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/",
+      "status": 200,
+      "bytes": 35706,
+      "expected_sha256": "676d2f43dba9d9aedac6d764b20b5eaae1e6b057873fb935387de936ac184da0",
+      "actual_sha256": "676d2f43dba9d9aedac6d764b20b5eaae1e6b057873fb935387de936ac184da0",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/brands/pulse.html",
+      "status": 200,
+      "bytes": 13793,
+      "expected_sha256": "68b2a487bd97bcab98de2a2a7546974960b1fdeb9719e32ac82e6e2d8220fbb8",
+      "actual_sha256": "68b2a487bd97bcab98de2a2a7546974960b1fdeb9719e32ac82e6e2d8220fbb8",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/brands/pulse-azimuth.html",
+      "status": 200,
+      "bytes": 8508,
+      "expected_sha256": "761cd7e30b9df9cf191b801fa09bf21fdb061413017e6fd3e7b08435e6cb8c73",
+      "actual_sha256": "761cd7e30b9df9cf191b801fa09bf21fdb061413017e6fd3e7b08435e6cb8c73",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/brands/toolbox.html",
+      "status": 200,
+      "bytes": 7796,
+      "expected_sha256": "05722549d2309573cbf014ae2d5b3d38b2ac35c8b4aeddd3eeee92ef5d53991b",
+      "actual_sha256": "05722549d2309573cbf014ae2d5b3d38b2ac35c8b4aeddd3eeee92ef5d53991b",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/styles/obsidian/mobile.css",
+      "status": 200,
+      "bytes": 10893,
+      "expected_sha256": "affffe3df542590e4be8d47cbbfa8538e40c2d09780a361f0f731907a5ca98b7",
+      "actual_sha256": "affffe3df542590e4be8d47cbbfa8538e40c2d09780a361f0f731907a5ca98b7",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/styles/obsidian/product.css",
+      "status": 200,
+      "bytes": 10841,
+      "expected_sha256": "fbd40dd1b647a583b3f4328c2e774083bb5fc74d9c9cd292ae6b8216c02c99e7",
+      "actual_sha256": "fbd40dd1b647a583b3f4328c2e774083bb5fc74d9c9cd292ae6b8216c02c99e7",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/public/images/obsidian/products/azimuth-1200.webp",
+      "status": 200,
+      "bytes": 75094,
+      "expected_sha256": "9586badb38e3ddc0deefd0ad7d4837731b58bf902e46b5b3af3c1a1b4bd6be27",
+      "actual_sha256": "9586badb38e3ddc0deefd0ad7d4837731b58bf902e46b5b3af3c1a1b4bd6be27",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/public/images/obsidian/products/pulse-960.webp",
+      "status": 200,
+      "bytes": 32256,
+      "expected_sha256": "f21d65a7106e273349d5725a47d29887b947f659cef51ba160de897b46e25f24",
+      "actual_sha256": "f21d65a7106e273349d5725a47d29887b947f659cef51ba160de897b46e25f24",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/public/images/obsidian/toolbox/level-interface.webp",
+      "status": 200,
+      "bytes": 111960,
+      "expected_sha256": "0c655c6f93ef2ac9b95b1c7f61af96f6f9132f1ab0d7b8da20067b01cc2ae0d5",
+      "actual_sha256": "0c655c6f93ef2ac9b95b1c7f61af96f6f9132f1ab0d7b8da20067b01cc2ae0d5",
+      "matches_published_source": true
+    },
+    {
+      "url": "https://rasveda-labs-obsidian.vercel.app/public/images/obsidian/toolbox/caliber-interface.webp",
+      "status": 200,
+      "bytes": 48998,
+      "expected_sha256": "d4d7d845a980ef216122e05290fb480d29ecf80a02cd21f928428d87baf8e895",
+      "actual_sha256": "d4d7d845a980ef216122e05290fb480d29ecf80a02cd21f928428d87baf8e895",
+      "matches_published_source": true
+    }
+  ]
+}

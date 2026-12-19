@@ -38,7 +38,7 @@ try{
   if(mode==='no-observer')await context.addInitScript(()=>{delete window.IntersectionObserver;});
   if(mode==='no-animate')await context.addInitScript(()=>{Element.prototype.animate=undefined;});
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)));await page.goto(pathToFileURL(resolve(root,'index.html')).href,{waitUntil:'networkidle'});
-  await page.locator('#brands').scrollIntoViewIfNeeded();assert.equal(await page.locator('.exhibit').first().evaluate(e=>getComputedStyle(e).opacity),'1');assert.equal(await page.locator('.exhibit').count(),11);assert.deepEqual(errors,[]);report.cases.push({mode,content:'eleven visible projects',errors});await context.close();
+  await page.locator('#brands').scrollIntoViewIfNeeded();assert.equal(await page.locator('.exhibit').first().evaluate(e=>getComputedStyle(e).opacity),'1');assert.equal(await page.locator('.exhibit').count(),13);assert.deepEqual(errors,[]);report.cases.push({mode,content:'thirteen visible projects',errors});await context.close();
  }
  for(const reducedMotion of ['no-preference','reduce']){
   const context=await browser.newContext({viewport:{width:393,height:852},reducedMotion});const page=await context.newPage();await page.goto(pathToFileURL(resolve(root,'brands/ingredients.html')).href,{waitUntil:'networkidle'});

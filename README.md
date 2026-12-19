@@ -9,7 +9,7 @@ intersection of sensory experience, science and everyday wellbeing.
 
 ## Portfolio
 
-The portfolio contains twelve entries, including Rasveda Toolbox and its digital instruments.
+The portfolio contains thirteen entries, including Rasveda Toolbox and its digital instruments.
 
 **Technology & consumer ventures**
 
@@ -39,6 +39,7 @@ background. Current product names and existing URLs remain compatible.
 | Brand | Category |
 |-------|----------|
 | **[Pulse Breaker](https://pulse-breaker-six.vercel.app)** | Portrait arcade · Playable beta version |
+| **[Rooftop Open](brands/rooftop-open.html)** | Single-player 3D tennis · [Play the web prototype](https://rally-edge-pied.vercel.app/) |
 
 **Art & culture**
 

@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/rooftop-open-mark.svg",
+    "role": "Existing game emblem paths with the square tile omitted",
+    "width": 520,
+    "height": 964,
+    "bytes": 701,
+    "sha256": "9d46bd76fdffe9b6b7914d85235cb307affa6b538fad0893741640f1677a6e3b"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/aurora-fjord-430.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 430,
+    "height": 932,
+    "bytes": 72082,
+    "sha256": "7a1463309482191d55c53775ce1d008f7fa2eafa8601966566a2b6d2e9299b32"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/aurora-fjord-860.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 860,
+    "height": 1864,
+    "bytes": 221366,
+    "sha256": "4cea687d7c2ee596734bf86129916b60e1d30c41b7b20b65768421e78bf32bed"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/court-1200.webp",
+    "role": "Generated cover art",
+    "width": 1200,
+    "height": 400,
+    "bytes": 61998,
+    "sha256": "5c2701917bcce4725df07e485b78690ca3363f30d6e312997bba611967b26b09"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/court-1920.webp",
+    "role": "Generated cover art",
+    "width": 1920,
+    "height": 640,
+    "bytes": 136640,
+    "sha256": "06429958be19c13769d42c12aacd252c726f40b937294ed1dd65d03663ec4770"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/court-720.webp",
+    "role": "Generated cover art",
+    "width": 720,
+    "height": 240,
+    "bytes": 24840,
+    "sha256": "e7af867f4c6f9befcdb9976f6a4dc1a0b34daa039c053448fec307efd769cfc6"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/marina-blue-430.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 430,
+    "height": 932,
+    "bytes": 61968,
+    "sha256": "9a80dbe240c43a66ddbf9f001abe3ddfc21f9ff2924f1940e5bbbf6dd0a1b43a"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/marina-blue-860.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 860,
+    "height": 1864,
+    "bytes": 193502,
+    "sha256": "8b923f18836046c6075b8c767d4b14560bd041945ae8d31b29a59ddffafc50d6"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/ocean-dome-430.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 430,
+    "height": 932,
+    "bytes": 74196,
+    "sha256": "3036d12e72f42923a9eabff2b64f8826b8f37d178713abf6781b89c2301732fa"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/ocean-dome-860.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 860,
+    "height": 1864,
+    "bytes": 214998,
+    "sha256": "c7628a12f9e444f4db9ee00740f05faae2cfde6ef4e4971b9885bb43708fa36d"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/saturn-orbit-430.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 430,
+    "height": 932,
+    "bytes": 51024,
+    "sha256": "986aa7f58b1bd8c02ec09a07a0c3d1071344369dd57aa3bba68c83e3dca94ce0"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/saturn-orbit-860.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 860,
+    "height": 1864,
+    "bytes": 152100,
+    "sha256": "7dc037902b3bc1e87b15d8e5d2fee3d733829424524090833f0e7fbca094c79c"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/scarlet-canyon-430.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 430,
+    "height": 932,
+    "bytes": 77788,
+    "sha256": "0cbf5cce4d1b0f726609e48cfabfeaa917a42a3e361b6fa9ef15d97ceff97c38"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/scarlet-canyon-860.webp",
+    "role": "Gameplay screenshot from Rooftop Open 0.45.0",
+    "width": 860,
+    "height": 1864,
+    "bytes": 240678,
+    "sha256": "7ea5945c29699eaedc5b46ee0ed5c6c78f12a0ada4825e9a2bcf113d30f74819"
+  },
+  {
+    "path": "public/images/obsidian/rooftop-open/social.jpg",
+    "role": "Generated cover art",
+    "width": 1200,
+    "height": 630,
+    "bytes": 141702,
+    "sha256": "58171ae8eccef7860d105acf9ea60507bda4f0e08be67ebf3b1aafafb9907eae"
+  }
+]

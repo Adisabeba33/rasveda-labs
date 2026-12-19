@@ -1,3 +1,19 @@
+## Rooftop Open · 19 December 2026
+
+Added the studio’s single-player tennis game to the featured grid, the mobile
+entertainment filter and the directory. The portfolio now lists 13 projects.
+The game launches at https://rally-edge-pied.vercel.app/ from the directory
+and brands/rooftop-open.html. Verified the public version and started Watch Demo.
+Prior stable site commit 4292165835933c0375a069274ad87721df9eab99.
+
+The product page uses the original emblem without a tile, separate cover art
+and five screenshots of the game. See docs/redesign/ROOFTOP-OPEN.md for source
+files, capture provenance, visual review, checks and limits. All 13 viewport
+checks passed. Next step after publishing is to verify the public portfolio
+link, enlarged screenshots and game launch on rasveda.dev.
+
+---
+
 ## Artwork restoration · 10 December 2026
 
 The owner rejected the square-logo presentation and requested the previous site

@@ -1,0 +1,101 @@
+{
+  "browser": "143.0.7499.0",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 680,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 760,
+      "height": 980,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 700,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "screenshots": 5,
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "interactions": [
+    "Six filters, reset and both games",
+    "Card opens, both Play links, screenshots, touch or keyboard navigation, Escape, career disclosure and return",
+    "No-JS links and expandable scoring text"
+  ]
+}

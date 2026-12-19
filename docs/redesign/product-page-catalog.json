@@ -212,5 +212,41 @@
         "The Long Field · original portfolio artwork"
       ]
     ]
+  },
+  "rooftop-open": {
+    "icon": "rooftop-open-mark.svg",
+    "category": "3D tennis by Rasveda Labs",
+    "tagline": "Draw your shot. Own the rally.",
+    "desc": "We built Rooftop Open for quick singles matches on your phone. Bend a swipe to pull your opponent wide, then drive down the line. Take on computer rivals across eight courts, from Marina Blue to Saturn Orbit.",
+    "stage": "Playable web prototype",
+    "features": [
+      "Classic · Move with your left thumb and draw the shot with your right. Short on time? Get within reach and tap your half to block the ball back down the middle.",
+      "Arcade · Your player runs to the ball. You choose the shot. Lift your finger as the timing bar turns gold, then aim for crystals to pick up special powers.",
+      "Adaptive rivals · Keep driving into the same corner and your opponent may start covering it early. Try a drop shot on the other side to catch them out.",
+      "Academy & tournaments · Practice serves, footwork and spin across 12 lessons. Beat the coach in the final exam to enter an eight-player Classic or Arcade Cup."
+    ],
+    "note": "Open the game in your browser and hold your phone upright. You can play without signing up or installing an app. This browser saves your career, equipment and recent matches on this device.",
+    "gallery": [
+      [
+        "public/images/obsidian/rooftop-open/scarlet-canyon-860.webp",
+        "Scarlet Canyon · Classic · First serve"
+      ],
+      [
+        "public/images/obsidian/rooftop-open/marina-blue-860.webp",
+        "Marina Blue · Arcade · Swipe to aim"
+      ],
+      [
+        "public/images/obsidian/rooftop-open/aurora-fjord-860.webp",
+        "Aurora Fjord · Classic · Return guide"
+      ],
+      [
+        "public/images/obsidian/rooftop-open/ocean-dome-860.webp",
+        "Ocean Dome · Arcade · Shot timing"
+      ],
+      [
+        "public/images/obsidian/rooftop-open/saturn-orbit-860.webp",
+        "Saturn Orbit · Demo · Rally in orbit"
+      ]
+    ]
   }
 }

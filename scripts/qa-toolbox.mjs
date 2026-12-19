@@ -30,7 +30,7 @@ try{
    await page.locator('.toolbox-index a[href="#caliber"]').click();assert(page.url().endsWith('#caliber'));
    await page.locator('.product-menu summary').click();assert(await page.locator('.product-menu').evaluate(e=>e.open));await page.keyboard.press('Escape');assert(!(await page.locator('.product-menu').evaluate(e=>e.open)));
    await page.getByRole('link',{name:'Back to the portfolio',exact:true}).click();assert(page.url().endsWith('#brands'));
-   assert.equal(await page.locator('.exhibit').count(),12);assert.equal(await page.locator('.hero__stats dt').first().innerText(),'12');
+   assert.equal(await page.locator('.exhibit').count(),13);assert.equal(await page.locator('.hero__stats dt').first().innerText(),'13');
    await page.locator('[data-direction="navigation"]').click();assert(await page.locator('[data-project="toolbox"]').isVisible());assert.equal(await page.locator('.exhibit:not([hidden])').count(),2);
    await page.getByRole('link',{name:'Explore Rasveda Toolbox instruments',exact:true}).click();assert(page.url().endsWith('/brands/toolbox.html'));
    report.flows.push('Mobile category → Toolbox → Caliber anchor; menu Escape; portfolio return');

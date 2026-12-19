@@ -24,7 +24,7 @@ try{
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),width,`${item.slug} overflow ${width}`);
    for(const image of await page.locator('.product-intro img,.product-gallery img').all()){await image.scrollIntoViewIfNeeded();await image.evaluate(i=>i.decode());}
    await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
-   if([393,430].includes(width)||([1440,1920].includes(width)&&['azimuth','arithmos','breaker','ingredients'].includes(item.key))){
+   if([393,430].includes(width)||([1440,1920].includes(width)&&['azimuth','arithmos','breaker','rooftop-open','ingredients'].includes(item.key))){
     await settleMotion(page);await page.screenshot({path:resolve(out,`${item.slug}-${width}.jpg`),type:'jpeg',quality:92});
     if(item.key==='azimuth'&&[393,430].includes(width)){
      const end=await page.locator('.product-gallery').evaluate(el=>el.getBoundingClientRect().bottom+scrollY);
@@ -51,13 +51,13 @@ try{
      await page.keyboard.press('Escape');assert(!(await dialog.isVisible()));assert(await images.first().evaluate(el=>el===document.activeElement));
      report.interactions.push(`${item.slug}: real image viewer, keyboard/Escape/focus restoration`);
     }
-    await page.getByRole('link',{name:'Back to the portfolio',exact:true}).last().click();assert(page.url().endsWith('#brands'));assert.equal(await page.locator('.exhibit').count(),11);
-    report.interactions.push(`${item.slug}: menu and return to eleven projects`);
+    await page.getByRole('link',{name:'Back to the portfolio',exact:true}).last().click();assert(page.url().endsWith('#brands'));assert.equal(await page.locator('.exhibit').count(),13);
+    report.interactions.push(`${item.slug}: menu and return to thirteen projects`);
    }
    await context.close();
   }
  }
- for(const slug of ['pulse-azimuth','arithmos','pulse-breaker','soma']){
+ for(const slug of ['pulse-azimuth','arithmos','pulse-breaker','rooftop-open','soma']){
   const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:393,height:852}});const p=await context.newPage();await p.goto(pathToFileURL(resolve(root,`brands/${slug}.html`)).href,{waitUntil:'load'});
   await p.locator('.product-story>summary').click();assert(await p.locator('.story-content').isVisible());
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),393);

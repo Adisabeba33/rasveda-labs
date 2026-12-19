@@ -16,6 +16,32 @@ const browser = await chromium.launch({ executablePath:process.env.CHROMIUM_PATH
 const report = { browser:browser.version(), viewports:[], interactions:[] };
 const capture = (el, name) => el.screenshot({ path:resolve(out, name + '.jpg'), type:'jpeg', quality:85 });
 const widthOfPage = page => page.evaluate(() => document.documentElement.scrollWidth);
+async function checkShots(page, touch) {
+  const study = page.getByRole('radiogroup', { name:'Compare two swipes from above' });
+  const drive = study.getByRole('radio', { name:'Straight swipe' });
+  const spin = study.getByRole('radio', { name:'Curved swipe' });
+  const check = async (active, inactive) => {
+    for (const container of ['svg','.shot-caption']) {
+      assert(await study.locator(container + ' .' + active + '-path').isVisible());
+      assert(await study.locator(container + ' .' + inactive + '-path').isHidden());
+    }
+  };
+  assert(await spin.isChecked());
+  await check('spin','drive');
+  const initial = await study.boundingBox();
+  if (touch) await study.locator('label[for="shot-drive"]').tap();
+  else {
+    await spin.focus();
+    await page.keyboard.press('ArrowLeft');
+  }
+  assert(await drive.isChecked());
+  await check('drive','spin');
+  assert.equal((await study.boundingBox()).height, initial.height);
+  if (touch) await study.locator('label[for="shot-spin"]').tap();
+  else await page.keyboard.press('ArrowRight');
+  assert(await spin.isChecked());
+  await check('spin','drive');
+}
 try {
   for (const [width,height] of sizes) {
     const page = await browser.newPage({ viewport:{width,height}, hasTouch:width<=760, reducedMotion:'reduce' });
@@ -62,7 +88,7 @@ try {
       await Promise.all([...document.images].filter(i=>i.src).map(i=>i.decode()));
     });
     assert.equal(await widthOfPage(page), width);
-    const small = await page.locator('a:visible,summary:visible,button:visible').evaluateAll(nodes =>
+    const small = await page.locator('a:visible,summary:visible,button:visible,.shot-compare label:visible').evaluateAll(nodes =>
       nodes.filter(n=>n.getBoundingClientRect().height < 44).map(n=>n.textContent));
     assert.deepEqual(small, [], 'Targets at width ' + width);
     if (record) await page.screenshot({ path:resolve(out,'product-' + width + '.jpg'), fullPage:true, type:'jpeg', quality:85 });
@@ -83,6 +109,13 @@ try {
     }
     await page.keyboard.press('Escape');
     await page.locator('dialog').waitFor({state:'hidden'});
+    await checkShots(page, width <= 760);
+    for (const mode of ['classic','arcade']) {
+      assert.equal(await page.locator('#' + mode + ' li:visible').count(), 4);
+    }
+    assert.match(await page.locator('#classic').innerText(), /Power Serve/);
+    assert.match(await page.locator('#arcade').innerText(), /20 coins and 20 XP/);
+    assert.match(await page.locator('#arcade').innerText(), /Arcade Cup/);
     await page.locator('.product-story summary').click();
     assert.equal(await widthOfPage(page), width);
     await page.locator('.product-back').click();
@@ -93,13 +126,18 @@ try {
     await page.close();
   }
   report.interactions.push('Card opens, both Play links, screenshots, touch or keyboard navigation, Escape, career disclosure and return');
+  report.interactions.push('Classic and Arcade guides, swipe comparison by keyboard and touch with stable caption height');
   const page = await browser.newPage({ viewport:{width:393,height:852}, javaScriptEnabled:false });
   await page.goto(new URL('brands/rooftop-open.html',base).href);
-  await page.locator('.product-story summary').click();
+  await page.evaluate(() => document.fonts.ready);
+  await checkShots(page, false);
+  await page.keyboard.press('Tab');
+  assert(await page.locator('.product-story summary').evaluate(el => el === document.activeElement));
+  await page.keyboard.press('Enter');
   assert(await page.locator('.story-content').isVisible());
   assert.equal(await page.locator('.gallery-image[href]').count(), 5);
   assert.equal(await page.locator('.product-primary').first().getAttribute('href'), prototype);
-  report.interactions.push('No-JS links and expandable scoring text');
+  report.interactions.push('No-JS links, shot comparison and expandable scoring text');
   await writeFile(resolve(out, 'checks.json'), JSON.stringify(report, null, 2) + '\n');
   console.log(report);
 } finally { await browser.close(); }

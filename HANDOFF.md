@@ -1,5 +1,22 @@
 # CURRENT — Rooftop Open
 
+## Rooftop Open gameplay guide · 19 December 2026
+
+Expanded brands/rooftop-open.html with the studio’s approach to drawing a
+shot, two paths sampled from the game, Classic controls, Arcade tactics,
+career rewards and Cup qualification. Prior stable site revision
+ae61aa44540d815bb45d3d7e16f5afb0f966cc6d. The game and homepage are unchanged.
+
+Updated the scoped rooftop-open.css, product-page-catalog.json and
+scripts/qa-rooftop-open.mjs. Reviewed the guide in two columns on desktop
+and a single column on phones. The five original screenshots and both game
+links remain in place. See docs/redesign/ROOFTOP-OPEN.md for the model,
+checks and capture locations. No assets are missing. Physical devices were
+outside the browser checks. Next step is to verify both shot paths and the
+two mode sections on the live page.
+
+---
+
 ## Rooftop Open · 19 December 2026
 
 Added the studio’s single-player tennis game to the featured grid, the mobile

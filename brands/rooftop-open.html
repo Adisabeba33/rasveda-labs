@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="../styles/obsidian/tokens.css">
   <link rel="stylesheet" href="../styles/obsidian/product.css?v=obsidian-m05">
   <link rel="stylesheet" href="../styles/obsidian/polish.css?v=obsidian-m06">
-  <link rel="stylesheet" href="../styles/obsidian/rooftop-open.css?v=1">
+  <link rel="stylesheet" href="../styles/obsidian/rooftop-open.css?v=2">
 </head>
 <body class="product-page product-page--rooftop">
   <a class="product-skip" href="#main">Skip to content</a>
@@ -48,7 +48,7 @@
         <p class="product-kicker"><img src="../assets/rooftop-open-mark.svg" width="26" height="48" alt="">3D tennis by Rasveda Labs</p>
         <h1 id="product-title">Rooftop Open</h1>
         <p class="product-tagline">Draw your shot. Own the rally.</p>
-        <p class="product-description">We built Rooftop Open for quick singles matches on your phone. Bend a swipe to pull your opponent wide, then drive down the line. Take on computer rivals across eight courts, from Marina Blue to Saturn Orbit.</p>
+        <p class="product-description">We built Rooftop Open for quick singles matches on your phone. Bend a swipe to pull your opponent wide, then drive down the line. Take on adaptive computer rivals across eight courts, from Marina Blue to Saturn Orbit.</p>
         <p class="product-stage">Playable web prototype</p>
         <div class="product-actions">
           <a class="product-primary" href="https://rally-edge-pied.vercel.app/" target="_blank" rel="noopener noreferrer">Play prototype <span aria-hidden="true">↗</span></a>
@@ -94,23 +94,128 @@
       <p class="gallery-hint">Select a screenshot to see the full court.</p>
     </section>
 
-    <section class="product-features" aria-labelledby="gameplay">
-      <p class="product-kicker">On the court</p>
-      <h2 id="gameplay">How to play</h2>
+    <section class="product-features shot-study" aria-labelledby="gameplay" id="how-to-play">
+      <div>
+        <p class="product-kicker">Our take on tennis</p>
+        <h2 id="gameplay">One target, two shots</h2>
+        <p>In Classic, you can run left with one thumb while the other draws a shot to the right. We designed the controls so you can even change direction mid-swipe. Where you lift your finger sets the target. Aim beyond the line and the ball can go out.</p>
+        <p>Switch between two shots from our game’s physics model. Both land on the gold spot. The shape of your swipe changes the flight and the bounce. Follow the dotted arrow to see where the ball goes next.</p>
+      </div>
+      <div class="shot-compare" role="radiogroup" aria-label="Compare two swipes from above">
+        <input type="radio" name="shot-path" id="shot-drive" aria-describedby="drive-note">
+        <label for="shot-drive">Straight swipe</label>
+        <input type="radio" name="shot-path" id="shot-spin" aria-describedby="spin-note" checked>
+        <label for="shot-spin">Curved swipe</label>
+        <svg viewBox="0 0 540 262" aria-hidden="true" focusable="false" fill="none">
+          <g stroke="var(--obs-titanium)" stroke-width="1.5">
+            <path fill="var(--obs-charcoal)" d="M32.3 21.3h475.4v219.4H32.3z"/>
+            <path d="M32.3 48.7h475.4M32.3 213.3h475.4M142 48.7v164.6M398 48.7v164.6M142 131h256M32.3 131h6M507.7 131h-6"/>
+            <path stroke-width="3" d="M270 10v242"/>
+          </g>
+          <!-- Top view of two balanced returns, sampled from the game's shot model. -->
+          <g stroke="var(--obs-gold)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <g class="drive-path">
+              <path d="M66 115H430"/>
+              <path stroke-dasharray="1 9" d="M430 115h48.8"/>
+              <path d="M470 108l9 7-9 7"/>
+            </g>
+            <g class="spin-path">
+              <polyline points="66,115 88.8,103.7 111.5,92.9 134.3,82.9 157,74.1 179.8,66.9 202.5,61.6 225.3,58.3 248,57.2 270.8,58.3 293.5,61.6 316.3,66.9 339,74.1 361.8,82.9 384.5,92.9 407.3,103.7 430,115"/>
+              <path stroke-dasharray="1 9" d="M430 115l38.8 31.1"/>
+              <path d="M457.4 146l11.4 .1-2.4-11.2"/>
+            </g>
+          </g>
+          <circle cx="66" cy="115" r="7" fill="var(--obs-ivory)"/>
+          <circle cx="430" cy="115" r="14" stroke="var(--obs-gold)" stroke-width="2"/>
+          <circle cx="430" cy="115" r="8" fill="var(--obs-gold)"/>
+        </svg>
+        <div class="shot-caption">
+          <p class="drive-path" id="drive-note"><strong>0.78 s to bounce</strong> A quick, straight drive gives your rival less time to move. The ball carries on down the line.</p>
+          <p class="spin-path" id="spin-note"><strong>0.99 s to bounce</strong> A smooth arc adds sidespin. The ball bends in flight and kicks sideways after the bounce.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-features" id="classic" aria-labelledby="classic-title">
+      <p class="product-kicker">Two-thumb controls</p>
+      <h2 id="classic-title">Classic</h2>
       <ol>
-        <li><span aria-hidden="true">01</span><div><h3>Classic</h3><p>Move with your left thumb and draw the shot with your right. Short on time? Get within reach and tap your half to block the ball back down the middle.</p></div></li>
-        <li><span aria-hidden="true">02</span><div><h3>Arcade</h3><p>Your player runs to the ball. You choose the shot. Lift your finger as the timing bar turns gold, then aim for crystals to pick up special powers.</p></div></li>
-        <li><span aria-hidden="true">03</span><div><h3>Adaptive rivals</h3><p>Keep driving into the same corner and your opponent may start covering it early. Try a drop shot on the other side to catch them out.</p></div></li>
-        <li><span aria-hidden="true">04</span><div><h3>Academy &amp; tournaments</h3><p>Practice serves, footwork and spin across 12 lessons. Beat the coach in the final exam to enter an eight-player Classic or Arcade Cup.</p></div></li>
+        <li>
+          <span aria-hidden="true">01</span>
+          <div>
+            <h3>Find your footing</h3>
+            <p>Steer with the MOVE joystick under your left thumb. Push farther to sprint and release to stop. With the return guide on, plant both feet inside the ring. A shot at full stretch loses pace, depth and spin.</p>
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">02</span>
+          <div>
+            <h3>Time the serve</h3>
+            <p>Tap “Toss the Ball” and swipe into the lit service box diagonally across the net. Your release timing sets the pace. Lift when the meter turns bright gold for a Power Serve that forces a defensive return. Two faults cost you the point.</p>
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">03</span>
+          <div>
+            <h3>Shape the return</h3>
+            <p>For power, choose Drive, swipe fast and straight, then lift in bright gold just before contact. For sidespin, trace one smooth arc to the left or right. Choose Topspin for a higher bounce or Drop to bring your rival forward.</p>
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">04</span>
+          <div>
+            <h3>Turn defense into attack</h3>
+            <p>Scrambling for a wide ball? Tap your half to set up a soft block down the middle. Keep running to get within reach. If you arrive early, you can still replace the block with an aimed swipe before contact.</p>
+          </div>
+        </li>
       </ol>
     </section>
+
+    <section class="product-features" id="arcade" aria-labelledby="arcade-title">
+      <p class="product-kicker">One-thumb controls</p>
+      <h2 id="arcade-title">Arcade</h2>
+      <ol>
+        <li>
+          <span aria-hidden="true">01</span>
+          <div>
+            <h3>A quick match</h3>
+            <p>Got a few minutes? Arcade takes you straight into a race to seven at full speed. Your player chases the ball and gets back into position. You get to pick a corner, bend the shot and chase a power-up with one thumb.</p>
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">02</span>
+          <div>
+            <h3>Race for a crystal</h3>
+            <p>Four returns in, a crystal appears. Do you drive into the open corner or try to hit the crystal before your rival does? Thunder speeds up your next shot. Chain three curves with Vortex and the last one bends up to 50% more.</p>
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">03</span>
+          <div>
+            <h3>Coins and career XP</h3>
+            <p>Land at least one serve or return in bounds and finish a regular match to earn 20 coins and 20 XP, even in defeat. A win adds 10 coins and 25 XP. Spend coins on outfits, rackets and shoes in the Pro Shop.</p>
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">04</span>
+          <div>
+            <h3>Three wins to the cup</h3>
+            <p>The Arcade Cup is a quick knockout tournament. Eight players start in the quarterfinals. Three wins take the title. To unlock both the Arcade and Classic Cups, finish 12 Academy lessons and beat the coach at full speed.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
     <details class="product-story">
-      <summary>Scoring and career progress</summary>
+      <summary>Scoring, rivals and skills</summary>
       <div class="story-content">
         <h3>First to seven</h3>
-        <p>In a regular match, win seven points with a two-point lead. If the seven-minute clock runs out, the leader wins. A tie goes to one deciding point.</p>
+        <p>In both modes, reach seven points with a two-point lead. At 6–6, play on until someone leads by two. If the seven-minute clock runs out, the leader wins. A tie goes to one deciding point.</p>
+        <h3>Set a trap</h3>
+        <p>Computer rivals pick up on your habits. Drive deep into the same corner a few times and watch where your opponent waits for the next shot. Once they start leaning that way, drop the ball just over the net on the opposite side.</p>
         <h3>Build your player</h3>
-        <p>Earn experience as you play. A well-timed drive builds power, a curved return develops spin and chasing down wide shots improves speed. Spend your coins on equipment in the Pro Shop.</p>
+        <p>Both modes award coins and career XP. Each point you win earns another 5 XP. In Arcade, you and your rival get two tries each at a crystal. If it’s floating, land the ball just short and catch the crystal on the rise for 5 extra XP.</p>
+        <p>Even a rally you lose can train your skills. A well-timed drive builds Power, a curved return develops Spin and chasing down a wide ball improves Speed. Choose three of eight skills to take into your next match.</p>
       </div>
     </details>
     <section class="product-status" id="product-status" aria-labelledby="play-title">

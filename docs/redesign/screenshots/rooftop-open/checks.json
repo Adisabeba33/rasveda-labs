@@ -96,6 +96,7 @@
   "interactions": [
     "Six filters, reset and both games",
     "Card opens, both Play links, screenshots, touch or keyboard navigation, Escape, career disclosure and return",
-    "No-JS links and expandable scoring text"
+    "Classic and Arcade guides, swipe comparison by keyboard and touch with stable caption height",
+    "No-JS links, shot comparison and expandable scoring text"
   ]
 }

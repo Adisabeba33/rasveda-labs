@@ -53,3 +53,47 @@ the description. A narrower image and a wider fade now keep the text readable.
 Adjusted the narrow mobile title and gave the header link a 44px minimum.
 The cover is new artwork in the existing style. Physical-device acceptance and
 Lighthouse scores were outside this check.
+
+## Gameplay guide update · 19 December 2026
+
+Replaces the four introductory items with a shot comparison and separate
+Classic and Arcade walkthroughs. The existing screenshots, cover, viewer
+and Play links stay in place. Career details distinguish the regular match
+reward from bonuses. Checked the copy against rally-edge 0.45.0 at
+7b8018e71447be143a266b31c63fbd1c6d010177, including joystick.js, game.js,
+rally-skill.js, physics.js, arcade.js, skills.js, career.js, shop.js,
+rival-memory.js and tournament.js. The game remains a separate project.
+
+### Two example returns
+
+The page uses inline SVG and native radio buttons. It ships no game code.
+The diagram is an overhead illustration of two specific shots. Its times
+describe these examples only. Both returns were in bounds in the game model.
+
+- Use measureSwipe with 17 points spaced uniformly from 0 to 1. For each
+  fraction f, x = 170 − A sin(πf) and y = 600 − 256f. Use A = 0 or 56,
+  a 393 px screen width and 0.22 s duration.
+- In resolveReturn use a drive at 0.95 s, contactTime and contactAge of
+  1 s, balanced stance, target (−0.8, −8) and requested bend 0 or −3.
+  Use makeShot with that return, side 1, Classic, rally 6 and contact
+  position (−0.8, 10.2). The two flight times round to 0.78 and 0.99 s.
+- Use sampleShot at 16 equal intervals up to the first bounce and once
+  0.21 s later. Project to SVG at (270 − 20z, 131 + 20x). The dotted tail
+  shows the immediate rebound. The straight and curved swipes land at
+  the same point. The curve takes the receiver across the court.
+
+### Checks and review
+
+scripts/qa-rooftop-open.mjs covers the two radio options, the diagrams and
+captions, stable height, the controls and rewards sections, gallery and
+links at 13 widths. The no-script check uses arrow keys, Tab and Enter for
+the comparison and scoring disclosure. The product suite covered 48 page
+and viewport pairs, 18 interaction groups and five no-script routes.
+The static verifier checked 578 references on 15 pages.
+
+The updated product captures and checks.json are in screenshots/rooftop-open/.
+On 393 and 430 px screens the diagram sits below the introduction and the
+two guides stack. On 1440 and 1920 px screens the court sits beside the
+explanation and each mode uses the site's numbered two-column layout.
+The caption reserves room for both options to avoid moving the guide below.
+No physical device or Lighthouse claims.

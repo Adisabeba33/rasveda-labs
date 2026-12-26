@@ -1,3 +1,14 @@
+# CURRENT — Brick&Glow
+
+## Brick&Glow rebrand · 26 December 2026
+
+Owner requested the exact name Brick&Glow across the game and studio portfolio.
+Updated the home card, metadata, project page, cross-link from Rooftop Open,
+current catalog and readme. The product page uses the same original
+ball-and-bricks logo as the PWA. No artwork or portfolio layout changed.
+Existing product/game URLs and canonical URLs are unchanged. Updated the
+product’s stated gameplay facts to the 0.8.1 release.
+
 # CURRENT — Rooftop Open
 
 ## Rooftop Open gameplay guide · 19 December 2026
